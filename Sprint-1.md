@@ -10,3 +10,5 @@ This sprint focuses on identifying, analyzing, and defining a software solution 
 
 4. **Analytics Engine and Scenario Definition (MS4):** The sprint concludes with the development of the analytics engine and the definition of functional and quality scenarios to ensure the app’s performance meets both user needs and design constraints.
 
+# Identifying Problems
+
