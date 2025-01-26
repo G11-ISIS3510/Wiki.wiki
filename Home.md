@@ -4,4 +4,6 @@ The table of contents associated with the project is presented below. To facilit
 
 1. [Sprint 1](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-1)
     1. [Identifying Problems](subparagraph1)
+
+# Team Members
  
