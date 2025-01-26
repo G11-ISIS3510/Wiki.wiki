@@ -23,4 +23,4 @@ All the information associated with the interviews conducted and the application
 
 | Member   | Problem | Interview Notes | WHWW Method |
 | -------- | ------- | --------------- | ----------- | 
-| Nicolas Rozo Fajardo | Food waste in Bogota | | |
+| Nicolas Rozo Fajardo | Food waste in Bogota |[Interview](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/INTERVIEW%20-%20NICOLAS%20ROZO.pdf) | |
