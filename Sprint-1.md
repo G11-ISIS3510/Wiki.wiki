@@ -14,3 +14,8 @@ This sprint focuses on identifying, analyzing, and defining a software solution 
 
 After reading and commenting on some of the problems presented in the course padlet, our interest was focused on the following 4 problems.
 
+* Finding available spots on campus
+* Los Andes parking app
+* Food waste in Bogota
+* Campus interactive map application
+
