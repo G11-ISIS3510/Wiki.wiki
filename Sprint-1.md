@@ -20,3 +20,7 @@ After reading and commenting on some of the problems presented in the course pad
 * Campus interactive map application
 
 All the information associated with the interviews conducted and the application of the WHWW (What? How? Why? Who?) method can be found in the following table.
+
+| Member   | Problem | Interview Notes | WHWW Method |
+| -------- | ------- | --------------- | ----------- | 
+
