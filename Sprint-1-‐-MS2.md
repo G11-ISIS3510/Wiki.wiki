@@ -11,7 +11,7 @@ The deliverables associated with the interviews conducted (structure, individual
 
 | Member   | Problem | Interview Structure | Interview Audio | Interview Insights |
 | -------- | ------- | ------------------- | --------------- | -------- |
-| Nicolas Rozo Fajardo | Food waste in Bogota | [Structure](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Interviews%20Structure/INTERVIEW%20STRUCTURE%20-%20FOOD%20WASTE%20IN%20BOGOTA.pdf) | [Audio (Download)](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Interviews%20Audios/INTERVIEW%20AUDIO%20-%20NICOLAS%20ROZO.mp4) | |
+| Nicolas Rozo Fajardo | Food waste in Bogota | [Structure](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Interviews%20Structure/INTERVIEW%20STRUCTURE%20-%20NICOLAS%20ROZO.pdf) | [Audio (Download)](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Interviews%20Audios/INTERVIEW%20AUDIO%20-%20NICOLAS%20ROZO.mp4) | |
 | Laura Calderón Molina | Food waste in Bogota | | | |
 | Danny Camilo Muñoz Sanabria | Los Andes parking app | | | |
 | Julian Contreras | Los Andes parking app | | | |
