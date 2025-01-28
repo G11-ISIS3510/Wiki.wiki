@@ -9,7 +9,7 @@ After reading and commenting on some of the problems presented in the course pad
 
 The deliverables associated with the interviews conducted (structure, individual audio and insights) can be found in the following table.
 
-| Member   | Problem | Interview Structure | Interview Audio | Insights |
+| Member   | Problem | Interview Structure | Interview Audio | Interview Insights |
 | -------- | ------- | ------------------- | --------------- | -------- |
 | Nicolas Rozo Fajardo | Food waste in Bogota | | | |
 | Laura Calderón Molina | Food waste in Bogota | | | |
