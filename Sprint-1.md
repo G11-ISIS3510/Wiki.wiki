@@ -12,6 +12,8 @@ This sprint focuses on identifying, analyzing, and defining a software solution 
 
 # Table of Content
 
-The table of contents associated with the Sprint 1 is presented below.
+The table of contents associated with the Sprint 1 is presented below. Click on the content you wish to consult and you will be redirected to the corresponding page.
+
+
 
 
