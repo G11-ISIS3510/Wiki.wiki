@@ -13,5 +13,7 @@ The deliverables associated with the interviews conducted (structure, individual
 | -------- | ------- | ------------------- | --------------- | -------- |
 | Nicolas Rozo Fajardo | Food waste in Bogota | | | |
 | Laura Calderón Molina | Food waste in Bogota | | | |
-|Johan Alexis Bautista Quinayas|Finding available spots on campus| | | |
+| Danny Camilo Muñoz Sanabria | Los Andes parking app | | | |
+| Julian Contreras | Los Andes parking app | | | |
+| Johan Alexis Bautista Quinayas | Finding available spots on campus | | | |
 | Nicolás Bedoya Figueroa | Campus interactive map application | | | |
