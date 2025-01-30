@@ -22,4 +22,4 @@ The deliverables associated with the interviews conducted (structure, individual
 
 ## 3. Interviews Summary
 
-In order to have a better overview of the interviews conducted and to facilitate access to relevant information, the following audio contains a [summary](a) of the most important points of each interview.
+In order to have a better overview of the interviews conducted and to facilitate access to relevant information, the following audio contains a [summary](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Interviews%20Audios/AUDIO%20SUMMARY.mp3) of the most important points of each interview.
