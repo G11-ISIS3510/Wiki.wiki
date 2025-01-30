@@ -40,6 +40,18 @@ In order to have a better overview of the interviews conducted and to facilitate
 8. Train restaurant employees on sustainable food management practices.
 9. Implement incentives for restaurants that actively reduce food waste.
 
-## 4. Los Andes Parking - Journey Map
+## 5. Los Andes Parking - Journey Map
 
 ![image](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Journey%20Maps/JOURNEY%20MAP%20-%20LOS%20ANDES%20PARKING.png)
+
+### Opportunities for improvement
+
+1. Implement a real-time parking app to show space availability.
+2. Allow users to reserve parking spots in advance through a digital platform.
+3. Optimize the use of reserved parking spaces to increase overall capacity.
+4. Create overflow parking areas closer to main buildings.
+5. Develop incentives for carpooling to reduce the number of vehicles needing spaces.
+6. Train parking attendants to provide better assistance and alternative solutions.
+7. Introduce dynamic pricing to encourage off-peak parking usage.
+8. Use technology, like sensors or cameras, to track and manage space usage efficiently.
+9. Establish designated parking areas for specific groups (e.g., students, faculty, visitors) to streamline access.
