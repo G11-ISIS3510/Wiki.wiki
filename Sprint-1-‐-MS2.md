@@ -22,4 +22,20 @@ The deliverables associated with the interviews conducted (structure, individual
 
 ## 3. Interviews Summary
 
-In order to have a better overview of the interviews conducted and to facilitate access to relevant information, the following audio contains a [summary](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Interviews%20Audios/AUDIO%20SUMMARY.mp3) of the most important points of each interview.
+In order to have a better overview of the interviews conducted and to facilitate access to relevant information, the following audio contains a [summary](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Interviews%20Audios/AUDIO%20SUMMARY.mp3) of the most important points of each interview. After analyzing the interviews, it was decided to delve deeper into the problems of finding parking in Los Andes and reducing food waste in Bogota. The following are the journey maps constructed to obtain a better understanding of each problem.
+
+## 4. Food Waste in Bogota - Journey Map
+
+![image](https://github.com/user-attachments/assets/9d4bad31-4caf-4265-900a-5b751c7838db)
+
+### Opportunities for improvement
+
+1. Offer more attractive discounts on meals that are nearing expiration.
+2. Implement a program to sell unsold but still fresh food at a reduced price.
+3. Establish policies to donate edible food instead of discarding it.
+4. Raise awareness among restaurant staff and customers about food waste and alternative solutions.
+5. Develop partnerships with food rescue organizations to ensure surplus food is repurposed.
+6. Create a "last call" menu with discounted meals before closing time.
+7. Introduce digital platforms or apps that allow customers to purchase leftover meals at lower prices.
+8. Train restaurant employees on sustainable food management practices.
+9. Implement incentives for restaurants that actively reduce food waste.
