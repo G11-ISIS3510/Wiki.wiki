@@ -42,3 +42,4 @@ In order to have a better overview of the interviews conducted and to facilitate
 
 ## 4. Los Andes Parking - Journey Map
 
+![image](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Journey%20Maps/JOURNEY%20MAP%20-%20LOS%20ANDES%20PARKING.png)
