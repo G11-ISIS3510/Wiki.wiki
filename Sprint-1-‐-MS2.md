@@ -26,7 +26,7 @@ In order to have a better overview of the interviews conducted and to facilitate
 
 ## 4. Food Waste in Bogota - Journey Map
 
-![image](https://github.com/user-attachments/assets/9d4bad31-4caf-4265-900a-5b751c7838db)
+![image](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Journey%20Maps/JOURNEY%20MAP%20-%20FOOD%20WASTE%20IN%20BOGOTA.png)
 
 ### Opportunities for improvement
 
@@ -39,3 +39,6 @@ In order to have a better overview of the interviews conducted and to facilitate
 7. Introduce digital platforms or apps that allow customers to purchase leftover meals at lower prices.
 8. Train restaurant employees on sustainable food management practices.
 9. Implement incentives for restaurants that actively reduce food waste.
+
+## 4. Los Andes Parking - Journey Map
+
