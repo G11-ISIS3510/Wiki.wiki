@@ -106,6 +106,7 @@ The main ideas that can be found in the prototype from the brainstorming process
 - **Section of soon to expiration productos**
 - **Loyalty programs (rewards)**
 
-
+## Video Prototype:
+https://www.canva.com/design/DAGd1uMwCpg/R-Ln2WUlP-adyoox-xnrWQ/view?utm_content=DAGd1uMwCpg&utm_campaign=share_your_design&utm_medium=link2&utm_source=shareyourdesignpanel 
 
  
