@@ -102,9 +102,9 @@ The first blueprint we created is based on the Uber Eats app, which helps us hav
 
 The main ideas that can be found in the prototype from the brainstorming process includes:
 
--- **Mystery boxes**
--- **Section of soon to expiration productos**
--- **Loyalty programs (rewards)**
+- **Mystery boxes**
+- **Section of soon to expiration productos**
+- **Loyalty programs (rewards)**
 
 
 
