@@ -107,6 +107,8 @@ The main ideas that can be found in the prototype from the brainstorming process
 - **Loyalty programs (rewards)**
 
 ## Video Prototype:
-https://www.canva.com/design/DAGd1uMwCpg/R-Ln2WUlP-adyoox-xnrWQ/view?utm_content=DAGd1uMwCpg&utm_campaign=share_your_design&utm_medium=link2&utm_source=shareyourdesignpanel 
+.mp4 File: [Food Waste Video](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Food%20Waste%20Educational%20Presentation%20in%20Beige%20Green%20Illustrative%20Style%20(1).mp4)
+
+Public Video Slides: [Canva Slides Video](https://www.canva.com/design/DAGd1uMwCpg/R-Ln2WUlP-adyoox-xnrWQ/view?utm_content=DAGd1uMwCpg&utm_campaign=share_your_design&utm_medium=link2&utm_source=shareyourdesignpanel)
 
  
