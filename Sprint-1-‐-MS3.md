@@ -1,1 +1,38 @@
 ## 1. Brainstorming
+
+Evidences of this process: 
+![Evidence 1](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Brainstorming/BRAINSTORMING%20EVIDENCE%201.jpeg)
+![Evidence2](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Brainstorming/BRAINSTORMING%20EVIDENCE%202.jpeg)
+
+### Description of the Brainstorming Process and Derived Solutions
+
+During the brainstorming stage, the team carried out a collaborative session to generate ideas focused on reducing food waste.
+
+### 1.1 Brainstorming Preparation
+- **Rules:** Encourage idea generation without criticism, allow any proposal regardless of initial feasibility, and prioritize quantity over quality.
+- **Main focus:** To solve the problem of food waste at different stages of the food life cycle (production, distribution, consumption).
+
+### 1.2 Idea Generation (Post-its)
+The participants proposed multiple ideas, organizing them on sticky notes (post-its). Below is a list of the most relevant ideas generated during the session:
+
+- Donate food to people in need or to food banks.
+- Change production policies in restaurants to prevent overproduction.
+- Use food waste for composting or methane production as an energy source.
+- Implement special menus or combos in restaurants and supermarkets with products close to their expiration date.
+- Create loyalty programs with rewards for purchasing discounted, near-expiry products.
+- Provide mystery boxes with near-expiry products at reduced prices.
+
+### 1.3 Idea Evaluation and Grouping
+The team categorized the ideas based on their focus (technology, logistics, policies, incentives). The most promising ideas were selected based on criteria such as potential impact, technical feasibility, and scalability.
+
+### Main solution categories selected:
+- **Technological:** A mobile app with loyalty programs for near-expiry products.
+- **Logistical:** Partnerships with supermarkets and restaurants to manage surplus food.
+- **User Experience:** Mystery boxes with discounted products close to expiration to attract users.
+
+### 1.4 Selection of Final Solutions
+After evaluating the feasibility of the ideas, the team decided to develop a mobile application aimed at reducing food waste. The app connects users with supermarkets and restaurants offering near-expiry products. Key features include:
+
+- **Mystery boxes:** Users can purchase mystery boxes containing near-expiry products at a significantly lower price.
+- **Push notifications:** Automatic alerts notify users when food products near their expiration date.
+- **Loyalty programs:** Users can earn points and rewards by purchasing discounted products, encouraging recurring engagement and sustainable consumption.
