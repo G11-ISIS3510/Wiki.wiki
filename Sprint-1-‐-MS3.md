@@ -36,3 +36,11 @@ After evaluating the feasibility of the ideas, the team decided to develop a mob
 - **Mystery boxes:** Users can purchase mystery boxes containing near-expiry products at a significantly lower price.
 - **Push notifications:** Automatic alerts notify users when food products near their expiration date.
 - **Loyalty programs:** Users can earn points and rewards by purchasing discounted products, encouraging recurring engagement and sustainable consumption.
+
+## 2. Decision  process
+
+## 3. Empathy Maps 
+
+## 4. User Persona
+
+## 5. Description of Solution 
