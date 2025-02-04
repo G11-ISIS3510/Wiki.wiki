@@ -14,8 +14,8 @@ This sprint focuses on identifying, analyzing, and defining a software solution 
 
 The table of contents associated with the Sprint 1 is presented below. Click on the content you wish to consult and you will be redirected to the corresponding page.
 
-1. [Mirco Sprint 2](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-1-%E2%80%90-MS2)
+1. [Micro Sprint 2](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-1-%E2%80%90-MS2)
 
-
+2. [Micro Sprint 3](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-1-%E2%80%90-MS3)
 
 
