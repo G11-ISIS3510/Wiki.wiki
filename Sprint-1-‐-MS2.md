@@ -58,7 +58,8 @@ In order to have a better overview of the interviews conducted and to facilitate
 
 ## 6. Food Waste. Brainstorming 
 
-Evidences of this process: 
+The evidence of the process is presented below.
+
 ![Evidence 1](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Brainstorming/BRAINSTORMING%20EVIDENCE%201.jpeg)
 ![Evidence2](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Brainstorming/BRAINSTORMING%20EVIDENCE%202.jpeg)
 
@@ -107,8 +108,7 @@ The main ideas that can be found in the prototype from the brainstorming process
 - **Loyalty programs (rewards)**
 
 ## Video Prototype:
-.mp4 File: [Food Waste Video](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Food%20Waste%20Educational%20Presentation%20in%20Beige%20Green%20Illustrative%20Style%20(1).mp4)
 
-Public Video Slides: [Canva Slides Video](https://www.canva.com/design/DAGd1uMwCpg/R-Ln2WUlP-adyoox-xnrWQ/view?utm_content=DAGd1uMwCpg&utm_campaign=share_your_design&utm_medium=link2&utm_source=shareyourdesignpanel)
+Finally, in the following [video](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Food%20Waste%20Educational%20Presentation%20in%20Beige%20Green%20Illustrative%20Style%20(1).mp4) you can see a summary of the process and a description of the prototype made. Also, the [slides](https://www.canva.com/design/DAGd1uMwCpg/R-Ln2WUlP-adyoox-xnrWQ/view?utm_content=DAGd1uMwCpg&utm_campaign=share_your_design&utm_medium=link2&utm_source=shareyourdesignpanel) used are presented. 
 
  
