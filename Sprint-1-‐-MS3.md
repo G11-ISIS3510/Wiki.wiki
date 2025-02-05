@@ -1,6 +1,7 @@
 ## 1. Brainstorming
 
-Evidences of this process: 
+The evidence of the process is presented below.
+
 ![Evidence 1](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Brainstorming/BRAINSTORMING%20EVIDENCE%201.jpeg)
 ![Evidence2](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Brainstorming/BRAINSTORMING%20EVIDENCE%202.jpeg)
 
@@ -37,13 +38,13 @@ After evaluating the feasibility of the ideas, the team decided to develop a mob
 - **Push notifications:** Automatic alerts notify users when food products near their expiration date.
 - **Loyalty programs:** Users can earn points and rewards by purchasing discounted products, encouraging recurring engagement and sustainable consumption.
 
-## 2. Decision  process
+## 2. Decision  Process
 
 ## 3. Empathy Maps 
 
 | Member | Empathy Map |
 | -------- | ------- |
-|Johan Alexis Bautista Quinayas | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Identifying%20Problems/Empathy%20Maps/EM%20-%20JOHAN%20BAUTISTA.pdf) |
+|Johan Alexis Bautista Quinayas | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20JOHAN%20BAUTISTA.pdf) |
 
 ## 4. User Persona
 
