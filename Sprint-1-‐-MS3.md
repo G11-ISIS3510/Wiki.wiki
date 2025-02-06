@@ -45,7 +45,7 @@ After evaluating the feasibility of the ideas, the team decided to develop a mob
 | Member | Empathy Map |
 | -------- | ------- |
 |Johan Alexis Bautista Quinayas | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20JOHAN%20BAUTISTA.pdf) |
-|Julián Contreras Velandia | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20JULIAN%20CONTRERAS.png) |
+|Julián Contreras Velandia | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20JULIAN%20CONTRERAS.pdf) |
 |Nicolas Rozo Fajardo | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20NICOLAS%20ROZO.pdf)|
 |Nicolás Bedoya Figueroa| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20NICOLAS%20BEDOYA.pdf)|
 |Laura Calderón| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20LAURA%20CALDERO%CC%81N.pdf)|
