@@ -31,13 +31,6 @@ The team categorized the ideas based on their focus (technology, logistics, poli
 - **Logistical:** Partnerships with supermarkets and restaurants to manage surplus food.
 - **User Experience:** Mystery boxes with discounted products close to expiration to attract users.
 
-### 1.4 Selection of Final Solutions
-After evaluating the feasibility of the ideas, the team decided to develop a mobile application aimed at reducing food waste. The app connects users with supermarkets and restaurants offering near-expiry products. Key features include:
-
-- **Mystery boxes:** Users can purchase mystery boxes containing near-expiry products at a significantly lower price.
-- **Push notifications:** Automatic alerts notify users when food products near their expiration date.
-- **Loyalty programs:** Users can earn points and rewards by purchasing discounted products, encouraging recurring engagement and sustainable consumption.
-
 ## 2. Decision  Process
 
 To select our idea for the semester, we followed a structured process based on divergence and convergence strategies.
@@ -49,6 +42,12 @@ Initially, we used a divergence strategy to generate and explore multiple ideas,
 ### Convergence Phase
 
 After this group discussion, we decided to focus on food waste in Bogota, as we identified that it was a problem with a high social impact and that there was an opportunity to develop a viable technological solution. After making this decision, we applied a brainstorming technique to define what specific aspect of the problem we wanted to address. Through this process, we came up with the idea of an application that connects restaurants and supermarkets with surplus or expiring products with customers interested in saving money and reducing food waste.
+
+After evaluating the feasibility of the ideas, the team decided to develop a mobile application aimed at reducing food waste. The app connects users with supermarkets and restaurants offering near-expiry products. Key features include:
+
+- **Mystery boxes:** Users can purchase mystery boxes containing near-expiry products at a significantly lower price.
+- **Push notifications:** Automatic alerts notify users when food products near their expiration date.
+- **Loyalty programs:** Users can earn points and rewards by purchasing discounted products, encouraging recurring engagement and sustainable consumption.
 
 Our selection process ensured that we made an informed decision aligned with our values and objectives. By combining divergence and convergence strategies, we achieved a solution with high impact and feasibility within the time and resources available for the semester.
 
