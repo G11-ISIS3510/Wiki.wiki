@@ -97,6 +97,6 @@ Many times when a user buys a product that is close to its expiration date or th
 
 ### Customized Recommendations 
 
-
+The application will have personalized recommendations based on your tastes and purchases. That is, the application will recommend restaurants, supermarkets and products to the user based on their past purchases and feedback given by the user about their purchases.
 
 ### Balance of savings and earnings
