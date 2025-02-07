@@ -100,3 +100,10 @@ Many times when a user buys a product that is close to its expiration date or th
 The application will have personalized recommendations based on your tastes and purchases. That is, the application will recommend restaurants, supermarkets and products to the user based on their past purchases and feedback given by the user about their purchases.
 
 ### Balance of savings and earnings
+
+The application will present the user with graphs indicating how much money has been saved by purchasing discounted food. Likewise, for businesses, graphs will be presented that allow the user to inquire about how much investment was recovered thanks to the use of the application and how much money was not lost.
+
+### Carbon Footprint Calculation
+
+The application will inform the user of the decrease in their carbon footprint that takes place thanks to their participation in the reduction of food waste. These statistics will be provided interactively and using meaningful metrics, such as comparisons against vehicles.
+
