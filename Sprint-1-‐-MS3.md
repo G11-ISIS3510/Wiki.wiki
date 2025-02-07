@@ -72,5 +72,6 @@ Here are the links to visualize the personas made.
 | ------- | ------------ | --------------- |
 |Johan Alexis Bautista Quinayas & Danny Camilo Muñoz|Supermarket/Restaurant Owner|[User Persona](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/User%20Personas/UP%20-%20Business%20Owner.svg)|
 |Laura Calderón & Nicolás Bedoya| Worker/Possible client or ally|[User Persona](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/User%20Personas/UP%20-%20Worker%20%3APossible%20client%20or%20ally.pdf)|
+|Nicolas Rozo Fajardo & Julian Contreras Velandia|[User Persona](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/User%20Personas/UP%20-%20University%20Student.pdf)|
 
 ## 5. Description of Solution 
