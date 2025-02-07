@@ -83,4 +83,10 @@ Successful models like Too Good To Go in other countries have demonstrated the v
 
 More specifically, our solution is based on the construction of a mobile application whose objective is to be a marketplace for restaurant food as well as supermarket products that were not sold or are close to their expiration date. In this application businesses can offer their products with discounts and users can generate reservations to pick them up and enjoy them. In order to improve the user and business experience in the application and incorporate innovative ideas to control food waste, the following main functionalities are proposed.
 
-* 
+### Mistery Boxes
+
+### Due Dates Reminder
+
+### Consumption Tips
+
+### 
