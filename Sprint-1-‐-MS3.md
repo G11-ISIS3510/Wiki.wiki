@@ -61,6 +61,7 @@ Our selection process ensured that we made an informed decision aligned with our
 |Nicolas Rozo Fajardo | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20NICOLAS%20ROZO.pdf)|
 |Nicolás Bedoya Figueroa| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20NICOLAS%20BEDOYA.pdf)|
 |Laura Calderón| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20LAURA%20CALDERO%CC%81N.pdf)|
+|Danny Camilo Muñoz Sanabria| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20DANNY%20MU%C3%91OZ.pdf)|
 
 ## 4. User Persona
 
