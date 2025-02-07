@@ -42,9 +42,13 @@ After evaluating the feasibility of the ideas, the team decided to develop a mob
 
 To select our idea for the semester, we followed a structured process based on divergence and convergence strategies.
 
-**Divergence phase:** Initially, we used a divergence strategy to generate and explore multiple ideas, without discarding any right away. During this phase, we had a chatty discussion in which each team member presented the results of their interviews and shared their views to evaluate the different options. The ideas considered were: finding available places on campus, an app for the Los Andes parking lot, food waste in Bogota, and an interactive map app for the campus.
+### Divergence Phase
 
-**Convergence phase:** After this group discussion, we decided to focus on food waste in Bogota, as we identified that it was a problem with a high social impact and that there was an opportunity to develop a viable technological solution. After making this decision, we applied a brainstorming technique to define what specific aspect of the problem we wanted to address. Through this process, we came up with the idea of an application that connects restaurants and supermarkets with surplus or expiring products with customers interested in saving money and reducing food waste.
+Initially, we used a divergence strategy to generate and explore multiple ideas, without discarding any right away. During this phase, we had a chatty discussion in which each team member presented the results of their interviews and shared their views to evaluate the different options. The ideas considered were: finding available places on campus, an app for the Los Andes parking lot, food waste in Bogota, and an interactive map app for the campus.
+
+### Convergence Phase
+
+After this group discussion, we decided to focus on food waste in Bogota, as we identified that it was a problem with a high social impact and that there was an opportunity to develop a viable technological solution. After making this decision, we applied a brainstorming technique to define what specific aspect of the problem we wanted to address. Through this process, we came up with the idea of an application that connects restaurants and supermarkets with surplus or expiring products with customers interested in saving money and reducing food waste.
 
 Our selection process ensured that we made an informed decision aligned with our values and objectives. By combining divergence and convergence strategies, we achieved a solution with high impact and feasibility within the time and resources available for the semester.
 
