@@ -44,7 +44,7 @@ To select our idea for the semester, we followed a structured process based on d
 
 ### Divergence Phase
 
-Initially, we used a divergence strategy to generate and explore multiple ideas, without discarding any right away. During this phase, we had a chatty discussion in which each team member presented the results of their interviews and shared their views to evaluate the different options. The ideas considered were: finding available places on campus, an app for the Los Andes parking lot, food waste in Bogota, and an interactive map app for the campus.
+Initially, we used a divergence strategy to generate and explore multiple ideas, without discarding any right away. During this phase, we had a chatty discussion in which each team member presented the results of their interviews and shared their views to evaluate the different options. The ideas considered were: finding available places on campus, an app for Los Andes parking lot, food waste in Bogota, and an interactive map app for the campus.
 
 ### Convergence Phase
 
