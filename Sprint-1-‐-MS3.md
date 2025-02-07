@@ -75,3 +75,8 @@ Here are the links to visualize the personas made.
 |Nicolas Rozo Fajardo & Julian Contreras Velandia|University Student |[User Persona](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/User%20Personas/UP%20-%20University%20Student.pdf)|
 
 ## 5. Description of Solution 
+
+Food waste is a significant issue in Bogotá, where large amounts of edible food are discarded daily despite the existence of widespread food insecurity. According to local reports, a considerable percentage of food produced and distributed in the city goes to waste due to inefficiencies in supply chains, lack of awareness, and the absence of structured mechanisms to connect businesses with surplus food to potential consumers.
+At the same time, many people in Bogotá are looking for affordable ways to purchase food, especially in a context where inflation and economic challenges have increased the cost of living. However, there are currently very few accessible solutions that allow consumers to take advantage of surplus food at a lower price while helping reduce food waste.
+
+Successful models like Too Good To Go in other countries have demonstrated the viability of an approach that connects businesses with surplus food to consumers willing to buy it at discounted prices. Given the increasing awareness of sustainability and the growing need for cost-saving alternatives, Bogotá presents a strong opportunity for a similar solution. By implementing a platform that facilitates this connection, it is possible to simultaneously reduce waste, support local businesses in managing their excess inventory, and provide consumers with an affordable and sustainable way to access food.
