@@ -52,7 +52,9 @@ After this group discussion, we decided to focus on food waste in Bogota, as we 
 
 Our selection process ensured that we made an informed decision aligned with our values and objectives. By combining divergence and convergence strategies, we achieved a solution with high impact and feasibility within the time and resources available for the semester.
 
-## 3. Empathy Maps 
+## 3. Empathy Maps
+
+Here are the links to visualize the empathy maps made. 
 
 | Member | Empathy Map |
 | -------- | ------- |
@@ -64,5 +66,10 @@ Our selection process ensured that we made an informed decision aligned with our
 |Danny Camilo Muñoz Sanabria| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20DANNY%20MU%C3%91OZ.pdf)|
 
 ## 4. User Persona
+
+Here are the links to visualize the personas made.
+
+| Members | Persona Made | Persona Diagram |
+| ------- | ------------ | --------------- |
 
 ## 5. Description of Solution 
