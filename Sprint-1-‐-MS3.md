@@ -85,10 +85,18 @@ More specifically, our solution is based on the construction of a mobile applica
 
 ### Mistery Boxes
 
+The application will allow restaurants to offer mystery boxes which can be purchased by users. These boxes will contain a variety of products unknown to the user which will be revealed only until they are picked up. In this way, an experience of intrigue is generated in the user which can be useful in situations such as meetings as friends and allows the movement or sale of all products offered by the restaurant.
+
 ### Due Dates Reminder
+
+In order for restaurants and supermarkets to sell their products, they must upload the expiration date of the products. From this information, when a customer buys a product, the application will generate reminders from time to time to remind the user about his purchase and prevent the product from being damaged. These reminders will take place both in the application and in the user's notifications.
 
 ### Consumption Tips
 
+Many times when a user buys a product that is close to its expiration date or that is no longer completely fresh, he or she encounters problems when preparing it for consumption, for example, when french fries are prepared and become mushy. To avoid this, depending on the user's purchases, the application will provide tips on how to preserve and consume food correctly to ensure a good experience for the user.
+
 ### Customized Recommendations 
+
+
 
 ### Balance of savings and earnings
