@@ -89,4 +89,6 @@ More specifically, our solution is based on the construction of a mobile applica
 
 ### Consumption Tips
 
-### 
+### Customized Recommendations 
+
+### Balance of savings and earnings
