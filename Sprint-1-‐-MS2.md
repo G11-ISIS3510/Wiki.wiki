@@ -96,7 +96,7 @@ After evaluating the feasibility of the ideas, the team decided to develop a mob
 - **Push notifications:** Automatic alerts notify users when food products near their expiration date.
 - **Loyalty programs:** Users can earn points and rewards by purchasing discounted products, encouraging recurring engagement and sustainable consumption.
 
-## 6. Food Waste. Prototype
+## 6. Food Waste Prototype
 
 The first blueprint we created is based on the Uber Eats app, which helps us have a better idea of how we would like to implement it in the future. Although this is not a final draft, it's a basic idea to guide ourselves. In the page FoodWaste of Figma you can find the prototype:
 [Prototype](https://www.figma.com/design/Ms0L1DmeiKthKekkV4STFP/FoodWaste?node-id=702-3465&t=YIAQKWQa4Ud6Rynx-1)
