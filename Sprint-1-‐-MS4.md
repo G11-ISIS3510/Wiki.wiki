@@ -27,5 +27,5 @@ Here are the Problems-Alternative-Solutions Diagram associated with the problem 
 
 |#|Problem|Alternative|Solution|
 |-|-------|-----------|--------|
-|1|       |           |        |
-|2|       |           |        |
+|1|Restaurants and supermarkets discard large quantities of unsold food daily, despite it beign safe for consumption. This constributes to food insecurity and environmental damage|Businesses donate food occasionally, but the process is informal and inconsistent. Some attempt to reduce waste by limiting stock, but this can lead to shortages|A mobile app that allows businesses to sell surplus food at discounted prices, preventing waste while offering affordable meals to consumers|
+|2|Consumers are unaware of discounted food options near them, missing opportunities to buy surplus items at lower prices|Some people look for discounts in stores, but this is time-consuming and unreliable. Others rely on word-of-mouth, which is inconsistent|A real-time notification system in the app informs users of available surplus food nearby, making it easy to access affordable meals |
