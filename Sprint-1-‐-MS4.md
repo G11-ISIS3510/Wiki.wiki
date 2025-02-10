@@ -20,3 +20,7 @@ This solution not only tackles food waste but also supports local businesses, pr
 ## 3. Analytics Persona
 
 In the following [link](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/User%20Personas/UP%20-%20Analytics%20Persona.pdf) you can consult the corresponding Analytics Persona for the problem defined.
+
+## 4. Problems-Alternative-Solutions Diagram
+
+Here are the Problems-Alternative-Solutions Diagram associated with the problem defined above.
