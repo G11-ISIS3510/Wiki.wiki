@@ -31,3 +31,16 @@ Here are the Problems-Alternative-Solutions Diagram associated with the problem 
 |2|Consumers are unaware of discounted food options near them, missing opportunities to buy surplus items at lower prices|Some people look for discounts in stores, but this is time-consuming and unreliable. Others rely on word-of-mouth, which is inconsistent|A real-time notification system in the app informs users of available surplus food nearby, making it easy to access affordable meals |
 |3|Restaurants and supermarkets struggle to recover losses from unsold food, impacting their financial sustainability|Some businesses offer last-minute discounts, but this depends on customer visits and doesn’t always work|The app provides a dedicated platform for businesses to sell surplus food, helping them recover costs while reducing waste|
 |4|Consumers looking for affordable meal options may struggle to find nutritious food at a low cost|Some rely on fast food or pre-packaged meals, which are often unhealthy. Others skip meals due to budget constraints|The app offers discounted surplus food options, making nutritious meals more accessible to low-income individuals|
+
+## 5. Context Canvas
+
+To do
+
+## 6. Business Questions
+
+To do
+
+## 7. Visualization Data Map
+
+To do
+
