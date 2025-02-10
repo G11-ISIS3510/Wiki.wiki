@@ -16,3 +16,7 @@ Key features of the app include:
 * **Carbon Footprint Insights:** Interactive statistics show users the environmental impact of their actions, such as CO₂ savings compared to vehicle emissions.
 
 This solution not only tackles food waste but also supports local businesses, promotes sustainable consumption, and offers a budget-friendly alternative for consumers.
+
+## 3. Analytics Persona
+
+In the following [link](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/User%20Personas/UP%20-%20Analytics%20Persona.pdf) you can consult the corresponding Analytics Persona for the problem defined.
