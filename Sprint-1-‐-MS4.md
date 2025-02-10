@@ -45,10 +45,16 @@ The defined business questions are presented below, together with the explanatio
 
 - **What is the average response time for loading the main surplus food listing page?**
 
-> This question focuses on measuring app performance (loading time), using internal telemetry data. It is used solely by the development team to monitor stability and speed rather than being presented to users.
+> This is a Type 1 question because it focuses on measuring app performance (specifically loading time) using internal telemetry data. It is used solely by the development team to monitor stability and speed rather than being presented to users.
 
 ### 6.2. Type 2 Questions
 ***
+
+- **What restaurants and supermarkets have been the most liked or positively reviewed this week?**
+
+> This is a type 2 question because it looks to improve the user experience through highlighting in the list the restaurants and supermarkets that gets a lot of likes and positive reviews, these will be shown depending on the area in which the user is located. Consequently, the user will get to know, go or try a restaurant/supermarket that has a great offer. This question's answer is related to the user context by location, it uses the user interactions with a restaurant, uses the system internal information and will help the user find a restaurant/supermarket that he/she might like.
+
+
 
 ### 6.3. Type 3 Questions
 ***
