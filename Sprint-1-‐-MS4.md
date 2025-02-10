@@ -38,8 +38,14 @@ To do
 
 ## 6. Business Questions
 
+The defined business questions are presented below, together with the explanation of their classification.
+
 ### 6.1. Type 1 Questions
 ***
+
+- **What is the average response time for loading the main surplus food listing page?**
+
+> This question focuses on measuring app performance (loading time), using internal telemetry data. It is used solely by the development team to monitor stability and speed rather than being presented to users.
 
 ### 6.2. Type 2 Questions
 ***
