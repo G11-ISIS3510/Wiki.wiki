@@ -65,6 +65,10 @@ The defined business questions are presented below, together with the explanatio
 
 > This is a type 3, as it examines usage patterns of different filtering options within the app. By identifying the most frequently used filters, businesses can determine which aspects of the search functionality provide the most value to users. These insights help prioritize development efforts, such as improving popular filters or refining the user interface for better accessibility. Conversely, if certain filters are rarely used, the business might consider modifying or removing them to simplify the user experience and reduce interface clutter. The data for this analysis would come from internal tracking of user interactions with filtering features over time.
 
+- **Which app features (such as Mystery Boxes, Savings & Earnings Tracker, etc) are used less than once per week on average per user?**
+
+> This is a type 3 question because it helps the business evaluate the future of specific app features by analyzing internal usage data. By identifying features with low engagement the business can determine which elements may need improvements, repositioning, or potential removal. This insight allows for strategic decision-making on optimizing the overall feature set, ensuring that the app remains streamlined, user-friendly, and aligned with user needs. Additionally, understanding usage patterns can help prioritize development efforts, enhance underutilized features, or reallocate resources to areas with higher engagement.
+
 ### 6.4. Type 4 Questions
 ***
 
