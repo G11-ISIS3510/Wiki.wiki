@@ -38,7 +38,15 @@ To do
 
 ## 6. Business Questions
 
-To do
+### 6.1. Type 1 Questions
+***
+
+### 6.2. Type 2 Questions
+***
+
+
+
+
 
 ## 7. Visualization Data Map
 
