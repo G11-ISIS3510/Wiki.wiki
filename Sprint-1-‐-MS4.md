@@ -58,6 +58,10 @@ The defined business questions are presented below, together with the explanatio
 
 > This is a type 2 question because it looks to improve the user experience through highlighting in the list the restaurants and supermarkets that gets a lot of likes and positive reviews, these will be shown depending on the area in which the user is located. Consequently, the user will get to know, go or try a restaurant/supermarket that has a great offer. This question's answer is related to the user context by location, it uses the user interactions with a restaurant, uses the system internal information and will help the user find a restaurant/supermarket that he/she might like.
 
+- **What percentage of customized recommendations to users end up in purchases?**
+
+> This is a type 2 question because because it seeks to improve the user experience by evaluating whether the personalized recommendations made by the application satisfy the user's tastes. Knowing the relationship between recommendations and purchases allows to know if the recommended restaurants or supermarkets are of interest to the user or if, on the contrary, adjustments should be made to meet their needs or tastes.
+
 ### 6.3. Type 3 Questions
 ***
 
