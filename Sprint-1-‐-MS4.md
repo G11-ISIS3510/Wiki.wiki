@@ -27,3 +27,5 @@ Here are the Problems-Alternative-Solutions Diagram associated with the problem 
 
 |#|Problem|Alternative|Solution|
 |-|-------|-----------|--------|
+|1|       |           |        |
+|2|       |           |        |
