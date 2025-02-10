@@ -16,5 +16,6 @@ The table of contents associated with the Sprint 1 is presented below. Click on 
 
 1. [Micro Sprint 2](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-1-%E2%80%90-MS2)
 2. [Micro Sprint 3](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-1-%E2%80%90-MS3)
+2. [Micro Sprint 4](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-1-%E2%80%90-MS4)
 
 
