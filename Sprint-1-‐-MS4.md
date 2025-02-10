@@ -44,9 +44,14 @@ To do
 ### 6.2. Type 2 Questions
 ***
 
+### 6.3. Type 3 Questions
+***
 
+### 6.4. Type 4 Questions
+***
 
-
+### 6.5. Type 5 Questions
+***
 
 ## 7. Visualization Data Map
 
