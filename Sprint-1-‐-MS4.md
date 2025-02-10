@@ -35,6 +35,8 @@ Here are the Problems-Alternative-Solutions Diagram associated with the problem 
 |6| People are not always aware of the environmental impact of food waste and how their choices can make a difference|Environmental campaigns exist, but many people do not actively engage with them. The vast majority of people ignore their environmental impact| The app provides users with insights on their CO₂ savings and the positive impact of their purchases, encouraging sustainable behavior|
 |7|Consumers often forget about near expiration food they have purchased, leading to waste at home|Some use reminders or manually track expiration dates, but this requires effort and is often neglected|The app includes an expiration date reminder feature that notifies users about their purchased food, reducing household waste|
 |8|Many consumers lack knowledge on how to store or prepare near-expiration food to maximize its usability|Some rely on online searches or cooking guides, but these are not personalized or does not take into account the specific characteristic of near expiration food|The app provides personalized storage and preparation tips to help users make the most of near-expiration food|
+|9|People with dietary restrictions or allergies may be hesitant to buy surplus food due to lack of ingredient transparency|Some manually check labels in stores, but this is inconvenient. In the case of restaurants, checking is more difficult because the food is alredy made|The app provides ingredient details and filtering options, allowing users to select surplus food that meets their dietary needs|
+|10|
 
 ## 5. Context Canvas
 
