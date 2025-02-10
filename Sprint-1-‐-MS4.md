@@ -24,3 +24,6 @@ In the following [link](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%20
 ## 4. Problems-Alternative-Solutions Diagram
 
 Here are the Problems-Alternative-Solutions Diagram associated with the problem defined above.
+
+|#|Problem|Alternative|Solution|
+|-|-------|-----------|--------|
