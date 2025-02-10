@@ -66,6 +66,10 @@ The defined business questions are presented below, together with the explanatio
 
 > This is a type 2 question because it tracks user behavior over time to improve recommendations. If users frequently return to certain places they rated highly, the system can prioritize those recommendations. Additionally, it helps identify loyalty patterns and user preferences, enhancing the experience by suggesting places they are more likely to enjoy.
 
+- **Which restaurant or supermarket categories are gaining popularity among users in the last three months?**
+
+> This is a type 2 question because it tracks evolving user preferences over time. By analyzing which categories (e.g., vegan restaurants, organic supermarkets) are trending, the system can adjust recommendations accordingly. This ensures that users are shown options that align with emerging interests, enhancing engagement.
+
 ### 6.3. Type 3 Questions
 ***
 
