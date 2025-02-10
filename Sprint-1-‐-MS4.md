@@ -54,10 +54,16 @@ The defined business questions are presented below, together with the explanatio
 
 > This is a type 2 question because it looks to improve the user experience through highlighting in the list the restaurants and supermarkets that gets a lot of likes and positive reviews, these will be shown depending on the area in which the user is located. Consequently, the user will get to know, go or try a restaurant/supermarket that has a great offer. This question's answer is related to the user context by location, it uses the user interactions with a restaurant, uses the system internal information and will help the user find a restaurant/supermarket that he/she might like.
 
-
-
 ### 6.3. Type 3 Questions
 ***
+
+- **What are the most common navigation paths users take within the app?**
+
+> This is a type 3 question, as it aims to understand user behavior within the app to optimize features and enhance the user experience. By analyzing navigation patterns, businesses can determine which features are most frequently used, identify less intuitive or problematic pathways, and pinpoint where users tend to drop off. These insights enable informed decisions regarding feature placement, refining the user journey, and modifying or removing underutilized features. The ultimate objective is to improve the app’s usability and efficiency, ensuring it effectively meets user needs.
+
+- **Which filtering options are most frequently used by user?**
+
+> This is a type 3, as it examines usage patterns of different filtering options within the app. By identifying the most frequently used filters, businesses can determine which aspects of the search functionality provide the most value to users. These insights help prioritize development efforts, such as improving popular filters or refining the user interface for better accessibility. Conversely, if certain filters are rarely used, the business might consider modifying or removing them to simplify the user experience and reduce interface clutter. The data for this analysis would come from internal tracking of user interactions with filtering features over time.
 
 ### 6.4. Type 4 Questions
 ***
