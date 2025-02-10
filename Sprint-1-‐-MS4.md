@@ -47,6 +47,10 @@ The defined business questions are presented below, together with the explanatio
 
 > This is a type 1 question because it focuses on measuring app performance (specifically loading time) using internal telemetry data. It is used solely by the development team to monitor stability and speed rather than being presented to users.
 
+- **What features are causing the app to crash unexpectedly?**
+
+> This is a type 1 question because it concerns the monitoring of the app's performance. In this case it relates to bugs causing the app to crash, that should be revised and fixed. The data for type of question is collected internally.
+
 ### 6.2. Type 2 Questions
 ***
 
@@ -72,8 +76,16 @@ The defined business questions are presented below, together with the explanatio
 ### 6.4. Type 4 Questions
 ***
 
+- **What are the most common categories of surplus food items listed by restaurants and supermarkets on the app**
+
+> This is a type 4 question because it focuses on gathering information about which food catergories are the most commonly listed, information that can be sold to businesses to identify which products are not commonly sold and from this they can make decisions regarding their supply chain and inventory management. In addition, the main source of this information comes from the restaurants and supermarkets, which are the ones that publish or offer in the application.
+
 ### 6.5. Type 5 Questions
 ***
+
+- **Which of the app's features are the most used?**
+
+> This is a hybrid type 2 and type 3 question. It relates to user experience by identifying the most popular features, allowing for improvements that enhance app navigation. Simultaneously, it seeks to understand which features should be updated or removed to optimize usability. This analysis evaluates each feature’s effectiveness based on usage and user satisfaction.
 
 ## 7. Visualization Data Map
 
