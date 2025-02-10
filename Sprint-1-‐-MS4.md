@@ -45,7 +45,7 @@ The defined business questions are presented below, together with the explanatio
 
 - **What is the average response time for loading the main surplus food listing page?**
 
-> This is a Type 1 question because it focuses on measuring app performance (specifically loading time) using internal telemetry data. It is used solely by the development team to monitor stability and speed rather than being presented to users.
+> This is a type 1 question because it focuses on measuring app performance (specifically loading time) using internal telemetry data. It is used solely by the development team to monitor stability and speed rather than being presented to users.
 
 ### 6.2. Type 2 Questions
 ***
