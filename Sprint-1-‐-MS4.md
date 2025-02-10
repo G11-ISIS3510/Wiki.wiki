@@ -62,6 +62,10 @@ The defined business questions are presented below, together with the explanatio
 
 > This is a type 2 question because because it seeks to improve the user experience by evaluating whether the personalized recommendations made by the application satisfy the user's tastes. Knowing the relationship between recommendations and purchases allows to know if the recommended restaurants or supermarkets are of interest to the user or if, on the contrary, adjustments should be made to meet their needs or tastes.
 
+- **How often do users return to a restaurant or supermarket they previously rated positively?**
+
+> This is a type 2 question because it tracks user behavior over time to improve recommendations. If users frequently return to certain places they rated highly, the system can prioritize those recommendations. Additionally, it helps identify loyalty patterns and user preferences, enhancing the experience by suggesting places they are more likely to enjoy.
+
 ### 6.3. Type 3 Questions
 ***
 
