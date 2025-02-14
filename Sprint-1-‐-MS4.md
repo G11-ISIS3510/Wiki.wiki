@@ -42,7 +42,7 @@ Here are the Problems-Alternative-Solutions Diagram associated with the problem 
 
 ## 5. Context Canvas
 
-Sprint 1/Defining Solution/CONTEXT CANVAS.jpg
+![](Sprint 1/Defining Solution/CONTEXT CANVAS.jpg)
 
 
 ## 6. Business Questions
