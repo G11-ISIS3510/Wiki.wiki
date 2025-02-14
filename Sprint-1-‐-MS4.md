@@ -42,8 +42,9 @@ Here are the Problems-Alternative-Solutions Diagram associated with the problem 
 
 ## 5. Context Canvas
 
-![CONTEXT CANVAS](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/CONTEXT%20CANVAS.jpg)
+In case you want to better visualize the diagram please click on the following [link](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/CONTEXT%20CANVAS.jpg)
 
+![CONTEXT CANVAS](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/CONTEXT%20CANVAS.jpg)
 
 ## 6. Business Questions
 
