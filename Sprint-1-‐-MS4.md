@@ -42,7 +42,7 @@ Here are the Problems-Alternative-Solutions Diagram associated with the problem 
 
 ## 5. Context Canvas
 
-![ContexCanvas drawio](https://github.com/user-attachments/assets/61c6473f-3d85-4d25-8555-cbc934e2db16)
+Sprint 1/Defining Solution/CONTEXT CANVAS.jpg
 
 
 ## 6. Business Questions
