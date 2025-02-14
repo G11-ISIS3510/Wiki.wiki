@@ -111,5 +111,7 @@ The defined business questions are presented below, together with the explanatio
 
 ## 7. Visualization Data Map
 
-To do
+In case you want to better visualize the diagram please click on the following [link](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/VD%20MAP.jpg)
+
+![VD MAP](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/VD%20MAP.jpg)
 
