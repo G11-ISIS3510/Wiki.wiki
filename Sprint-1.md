@@ -149,6 +149,8 @@ The defined business questions are presented below, together with the explanatio
 
 > This is a type 3 question because it helps the business evaluate the future of specific app features by analyzing internal usage data. By identifying features with low engagement the business can determine which elements may need improvements, repositioning, or potential removal. This insight allows for strategic decision-making on optimizing the overall feature set, ensuring that the app remains streamlined, user-friendly, and aligned with user needs. Additionally, understanding usage patterns can help prioritize development efforts, enhance underutilized features, or reallocate resources to areas with higher engagement.
 
+- **To do**
+
 ### 8.4. Type 4 Questions
 ***
 
@@ -156,11 +158,15 @@ The defined business questions are presented below, together with the explanatio
 
 > This is a type 4 question because it focuses on gathering information about which food catergories are the most commonly listed, information that can be sold to businesses to identify which products are not commonly sold and from this they can make decisions regarding their supply chain and inventory management. In addition, the main source of this information comes from the restaurants and supermarkets, which are the ones that publish or offer in the application.
 
+- **To do**
+
 ### 8.5. Type 5 Questions
 ***
 
 - **Which of the app's features are the most used?**
 
 > This is a hybrid type 2 and type 3 question. It relates to user experience by identifying the most popular features, allowing for improvements that enhance app navigation. Simultaneously, it seeks to understand which features should be updated or removed to optimize usability. This analysis evaluates each feature’s effectiveness based on usage and user satisfaction.
+
+- **To do**
 
 
