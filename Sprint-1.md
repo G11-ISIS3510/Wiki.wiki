@@ -149,7 +149,9 @@ The defined business questions are presented below, together with the explanatio
 
 > This is a type 3 question because it helps the business evaluate the future of specific app features by analyzing internal usage data. By identifying features with low engagement the business can determine which elements may need improvements, repositioning, or potential removal. This insight allows for strategic decision-making on optimizing the overall feature set, ensuring that the app remains streamlined, user-friendly, and aligned with user needs. Additionally, understanding usage patterns can help prioritize development efforts, enhance underutilized features, or reallocate resources to areas with higher engagement.
 
-- **To do**
+- **How frequently do users abandon the checkout process before completing a purchase?**
+
+> This is a Type 3 question because it helps the business understand potential friction points in the checkout process. If users frequently abandon their purchases, it may indicate usability issues, unnecessary complexity, or a lack of trust in the payment system. Identifying these trends allows the business to make informed decisions about improving the checkout flow, simplifying steps, or providing incentives to encourage users to complete their purchases. The data source for this question would be internal, analyzing user behavior during the checkout process and tracking drop-off rates.
 
 ### 8.4. Type 4 Questions
 ***
@@ -158,7 +160,9 @@ The defined business questions are presented below, together with the explanatio
 
 > This is a type 4 question because it focuses on gathering information about which food catergories are the most commonly listed, information that can be sold to businesses to identify which products are not commonly sold and from this they can make decisions regarding their supply chain and inventory management. In addition, the main source of this information comes from the restaurants and supermarkets, which are the ones that publish or offer in the application.
 
-- **To do**
+- **What are the most frequently searched cuisines or food preferences within the app?**
+
+> This is a Type 4 question because it collects information on user preferences and trends, which can be useful for businesses looking to tailor their offerings. By understanding which cuisines or food types are in high demand, restaurants and supermarkets can adjust their menus or stock accordingly. This data can also be monetized by providing insights to businesses that want to align their inventory or promotions with user demand. The main source of this information comes from users' search activity within the app.
 
 ### 8.5. Type 5 Questions
 ***
