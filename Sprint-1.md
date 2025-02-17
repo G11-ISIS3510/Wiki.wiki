@@ -188,7 +188,10 @@ To do
 |#|Scenario name|Quality attributes|App status and context|Changes in the context|System reaction|
 |-|-------|--------|--------|--------|--------|
 |1|High user traffick during peak hours|Scalability| Many users are buying food during dinner hours |The app experiencies an increase in concurrent users|The system auto scales to maintin quick responses to the user |
-|2|Connection loss during purchase|Reliablity|A user is finalizing a purchase|The user loses internet conection before finalizing the transaction|The app saves the purchase information locally and notifies the user about the connection loss, once the user restores the connection the app retries finalizing the transaction|
+|2|Connection loss during purchase|Reliablity, resilence|A user is finalizing a purchase|The user loses internet conection before finalizing the transaction|The app saves the purchase information locally and notifies the user about the connection loss, once the user restores the connection the app retries finalizing the transaction|
+|2|Connection loss while navigating the app|Resilence, connectivity|The user browsing the app|The user loses internet connection|The app displays the products information that has already been downloaded, when te connection is restored, the app updates the data without interrupting the user|
+|3|Exiting the app after adding products to the shopping cart|Usability|A user adds products to the shopping cart|The user closes the app before completing the purchase|The shopping cart information is saved locally in order that when the app is reopened, the products remain in the cart|
+|4|Changing from Wifi to mobile data|Connectivity|A user is browsing the application|The user moves from Wifi to mobile data or vice versa|The app switches between networks without interrupting the user or losing session data|
 
 
 
