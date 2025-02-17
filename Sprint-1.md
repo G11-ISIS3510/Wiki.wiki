@@ -175,4 +175,12 @@ The defined business questions are presented below, together with the explanatio
 
 > This is a hybrid Type 2 and Type 3 question because it provides insights into user decision-making and app usability. If users spend too long browsing before making a purchase, it may indicate difficulty in finding the right items. The business can use this information to improve search functionality, recommendations, and UI design to streamline the purchase process.
 
+## 9. VD Map
 
+To do
+
+## 10. Functional Scenarios
+
+To do
+
+## 11. Quality Scenarios
