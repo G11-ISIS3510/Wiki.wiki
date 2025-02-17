@@ -76,7 +76,18 @@ In case you want to better visualize the diagram please click on the following [
 
 ![CONTEXT CANVAS](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/CONTEXT%20CANVAS.jpg)
 
-## 6. Empathy Maps
+## 6. User and Analytics Personas
+
+Here are the links to visualize the personas made.
+
+| Members | Persona Made | Persona Diagram |
+| ------- | ------------ | --------------- |
+|Johan Alexis Bautista Quinayas & Danny Camilo Muñoz|Supermarket/Restaurant Owner|[Persona](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/User%20Personas/UP%20-%20Business%20Owner.svg)|
+|Laura Calderón & Nicolás Bedoya| Worker/Possible client or ally|[Persona](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/User%20Personas/UP%20-%20Worker.pdf)|
+|Nicolas Rozo Fajardo & Julian Contreras Velandia|University Student |[Persona](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/User%20Personas/UP%20-%20University%20Student.pdf)|
+|Nicolas Rozo Fajardo| Analytics |[Persona](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/User%20Personas/UP%20-%20Analytics%20Persona.pdf) |
+
+## 7. Empathy Maps
 
 Here are the links to visualize the empathy maps made. 
 
