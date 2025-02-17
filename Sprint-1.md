@@ -41,4 +41,12 @@ This solution not only tackles food waste but also supports local businesses, pr
 
 ## Revenue Model
 
+Our revenue model is based on four key strategies: transaction commissions, in-app advertising and data monetization, ensuring financial sustainability while maximizing impact.
 
+First, we implement a commission-based model, charging businesses a percentage fee per transaction for each sale made through the platform. This allows restaurants and supermarkets to recover costs from food that would otherwise go to waste while maintaining a low-risk, pay-as-you-earn approach. The commission structure ensures that the platform remains accessible to all businesses, regardless of size.
+
+Second, we generate revenue through in-app advertising and promotions. Businesses can pay for sponsored placements, featured deals, and targeted promotions to reach more consumers. By offering strategic marketing opportunities within the app, businesses can enhance their visibility, attract more customers, and increase sales.
+
+Finally, we monetize aggregated data and insights by offering anonymized consumer trend reports to businesses. These reports help businesses optimize inventory management, pricing strategies, and promotional efforts based on user behavior and demand patterns. This data-driven approach not only improves business decision-making but also fosters a more efficient and sustainable food supply chain.
+
+By integrating these revenue streams, our platform remains financially viable, benefits businesses and consumers, and actively reduces food waste in Bogotá.
