@@ -188,23 +188,10 @@ To do
 |#|Scenario name|Quality attributes|App status and context|Changes in the context|System reaction|
 |-|-------|--------|--------|--------|--------|
 |1|High user traffick during peak hours|Scalability| Many users are buying food during dinner hours |The app experiencies an increase in concurrent users|The system auto scales to maintin quick responses to the user |
+|2|||||
 
 
 
 
-
-|  name| High user traffick during peak hours |
-| -------- | ------- |
-| Quality attributes | Scalability |
-| App status and context | Many users are buying food during dinner hours |
-| Changes in the context | The app experiencies an increase in concurrent users |
-| System reaction | The system auto scales to maintin quick responses to the user |
-
-| Scenario name| Connection loss while purchasing |
-| -------- | ------- |
-| Quality attributes | Scalability |
-| App status and context | Many users are buying food during dinner hours |
-| Changes in the context | The app experiencies an increase in concurrent users |
-| System reaction | The system auto scales to maintin quick responses to the user |
 
 
