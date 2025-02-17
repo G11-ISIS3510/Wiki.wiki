@@ -18,4 +18,27 @@ The table of contents associated with the Sprint 1 is presented below. Click on 
 2. [Micro Sprint 3](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-1-%E2%80%90-MS3)
 2. [Micro Sprint 4](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-1-%E2%80%90-MS4)
 
+# Sprint 1 - Final Deliverable
+
+## Problem Description
+
+In Bogotá, large amounts of edible food are discarded daily by restaurants, supermarkets, and other food-related businesses due to unsold stock, approaching expiration dates, or the end of shelf life. Despite being safe for consumption, these products are wasted, exacerbating food insecurity in a city where vulnerable populations struggle to access nutritious meals. This inefficiency in the food supply chain not only represents a significant economic loss but also contributes to environmental degradation through increased waste generation, greenhouse gas emissions from decomposing organic matter, and unnecessary resource consumption in food production, transportation, and storage.
+
+## Proposed Solution
+
+To address food waste in Bogotá while providing affordable food options for consumers, we propose a mobile application that acts as a marketplace for unsold restaurant meals and supermarket products nearing expiration. Through this platform, businesses can offer surplus food at discounted prices, and users can reserve and pick up these items, benefiting both parties while reducing waste.
+
+Key features of the app include:
+
+* **Mystery Boxes:** Restaurants can sell surprise food boxes at lower prices, creating an engaging experience for users while ensuring all available food is utilized.
+* **Due Date Reminders:** Users receive notifications reminding them of their purchased items' expiration dates to help prevent waste at home.
+* **Consumption Tips:** Personalized tips on food storage and preparation help users maximize the quality and enjoyment of near-expiration products.
+* **Customized Recommendations:** AI-driven suggestions based on user preferences and past purchases enhance the shopping experience.
+* **Savings & Earnings Tracker:** Users can visualize their total savings, while businesses track recovered investments and reduced losses.
+* **Carbon Footprint Insights:** Interactive statistics show users the environmental impact of their actions, such as CO₂ savings compared to vehicle emissions.
+
+This solution not only tackles food waste but also supports local businesses, promotes sustainable consumption, and offers a budget-friendly alternative for consumers.
+
+## Revenue Model
+
 
