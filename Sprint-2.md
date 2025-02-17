@@ -14,7 +14,7 @@ This sprint focuses on refining, validating, and implementing the proposed mobil
 
 The table of contents associated with the Sprint 2 is presented below. Click on the content you wish to consult and you will be redirected to the corresponding page.
 
-1. [Micro Sprint 5](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-1-%E2%80%90-MS5)
+1. [Micro Sprint 5](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-2-%E2%80%90-MS5)
 
 
 
