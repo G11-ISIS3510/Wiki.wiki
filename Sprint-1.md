@@ -70,7 +70,13 @@ Here are the Problems-Alternative-Solutions Diagram associated with the problem 
 |11|Consumers are concerned about the freshness of surplus food and hesitate to buy it without clear quality indicators|Trusting personal judgment or avoiding surplus food altogether, leading to unnecessary waste|The app provides business reputation scores and user reviews based on past purchases, ensuring transparency and trust in food quality|
 |12|Consumers struggle to find restaurants or supermarkets offering surplus food near their location, making it difficult to take advantage of discounts|Manually searching online or walking around to find deals, which is time-consuming and unreliable|The app includes a location-based map that displays nearby businesses offering surplus food, allowing users to quickly find and reserve discounted meals|
 
-## 5. Empathy Maps
+## 5. Context Canvas
+
+In case you want to better visualize the diagram please click on the following [link](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/CONTEXT%20CANVAS.jpg)
+
+![CONTEXT CANVAS](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/CONTEXT%20CANVAS.jpg)
+
+## 7. Empathy Maps
 
 Here are the links to visualize the empathy maps made. 
 
