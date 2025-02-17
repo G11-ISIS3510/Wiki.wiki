@@ -186,6 +186,7 @@ To do
 ## 11. Quality Scenarios
 
 | Scenario name| High user traffick during peak hours |
+| -------- | ------- |
 | Quality attributes | Scalability |
 | App status and context | Many users are buying food during dinner hours |
 | Changes in the context | The app experiencies an increase in concurrent users |
