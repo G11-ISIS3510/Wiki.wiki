@@ -20,11 +20,11 @@ The table of contents associated with the Sprint 1 is presented below. Click on 
 
 # Sprint 1 - Final Deliverable
 
-## Problem Description
+## 1. Problem Description
 
 In Bogotá, large amounts of edible food are discarded daily by restaurants, supermarkets, and other food-related businesses due to unsold stock, approaching expiration dates, or the end of shelf life. Despite being safe for consumption, these products are wasted, exacerbating food insecurity in a city where vulnerable populations struggle to access nutritious meals. This inefficiency in the food supply chain not only represents a significant economic loss but also contributes to environmental degradation through increased waste generation, greenhouse gas emissions from decomposing organic matter, and unnecessary resource consumption in food production, transportation, and storage.
 
-## Proposed Solution
+## 2. Proposed Solution
 
 To address food waste in Bogotá while providing affordable food options for consumers, we propose a mobile application that acts as a marketplace for unsold restaurant meals and supermarket products nearing expiration. Through this platform, businesses can offer surplus food at discounted prices, and users can reserve and pick up these items, benefiting both parties while reducing waste.
 
@@ -39,7 +39,7 @@ Key features of the app include:
 
 This solution not only tackles food waste but also supports local businesses, promotes sustainable consumption, and offers a budget-friendly alternative for consumers.
 
-## Revenue Model
+## 3. Revenue Model
 
 Our revenue model is based on four key strategies: transaction commissions, in-app advertising and data monetization, ensuring financial sustainability while maximizing impact.
 
@@ -51,7 +51,26 @@ Finally, we monetize aggregated data and insights by offering anonymized consume
 
 By integrating these revenue streams, our platform remains financially viable, benefits businesses and consumers, and actively reduces food waste in Bogotá.
 
-## Empathy Maps
+## 4. Problems-Alternative-Solutions Diagram
+
+Here are the Problems-Alternative-Solutions Diagram associated with the problem defined above.
+
+|#|Problem|Alternative|Solution|
+|-|-------|-----------|--------|
+|1|Restaurants and supermarkets discard large quantities of unsold food daily, despite it beign safe for consumption. This constributes to food insecurity and environmental damage|Businesses donate food occasionally, but the process is informal and inconsistent. Some attempt to reduce waste by limiting stock, but this can lead to shortages|A mobile app that allows businesses to sell surplus food at discounted prices, preventing waste while offering affordable meals to consumers|
+|2|Consumers are unaware of discounted food options near them, missing opportunities to buy surplus items at lower prices|Some people look for discounts in stores, but this is time-consuming and unreliable. Others rely on word-of-mouth, which is inconsistent|A real-time notification system in the app informs users of available surplus food nearby, making it easy to access affordable meals |
+|3|Restaurants and supermarkets struggle to recover losses from unsold food, impacting their financial sustainability|Some businesses offer last-minute discounts, but this depends on customer visits and doesn’t always work|The app provides a dedicated platform for businesses to sell surplus food, helping them recover costs while reducing waste|
+|4|Consumers looking for affordable meal options may struggle to find nutritious food at a low cost|Some rely on fast food or pre-packaged meals, which are often unhealthy. Others skip meals due to budget constraints|The app offers discounted surplus food options, making nutritious meals more accessible to low-income individuals|
+|5|Many consumers hesitate to buy near-expiration food due to concerns about quality or safety|Some rely on personal experience or trust specific brands, but this limits their options. Also, some of the consumers refuse to buy near expiration food|The app provides quality assurance and safety guidelines, educating users on proper food handling and expiration date misconceptions|
+|6| People are not always aware of the environmental impact of food waste and how their choices can make a difference|Environmental campaigns exist, but many people do not actively engage with them. The vast majority of people ignore their environmental impact| The app provides users with insights on their CO₂ savings and the positive impact of their purchases, encouraging sustainable behavior|
+|7|Consumers often forget about near expiration food they have purchased, leading to waste at home|Some use reminders or manually track expiration dates, but this requires effort and is often neglected|The app includes an expiration date reminder feature that notifies users about their purchased food, reducing household waste|
+|8|Many consumers lack knowledge on how to store or prepare near-expiration food to maximize its usability|Some rely on online searches or cooking guides, but these are not personalized or does not take into account the specific characteristic of near expiration food|The app provides personalized storage and preparation tips to help users make the most of near-expiration food|
+|9|People with dietary restrictions or allergies may be hesitant to buy surplus food due to lack of ingredient transparency|Some manually check labels in stores, but this is inconvenient. In the case of restaurants, checking is more difficult because the food is alredy made|The app provides ingredient details and filtering options, allowing users to select surplus food that meets their dietary needs|
+|10|Many times, I know which restaurant I want to eat at, but I don’t know what to order. Sometimes, I want to be surprised by their offerings|Asking friends for recommendations or choosing blindly, which can lead to disappointment or indecision|The app offers Mystery Boxes, where users can purchase surprise food packages at discounted prices, adding excitement to their dining experience while reducing food waste|
+|11|Consumers are concerned about the freshness of surplus food and hesitate to buy it without clear quality indicators|Trusting personal judgment or avoiding surplus food altogether, leading to unnecessary waste|The app provides business reputation scores and user reviews based on past purchases, ensuring transparency and trust in food quality|
+|12|Consumers struggle to find restaurants or supermarkets offering surplus food near their location, making it difficult to take advantage of discounts|Manually searching online or walking around to find deals, which is time-consuming and unreliable|The app includes a location-based map that displays nearby businesses offering surplus food, allowing users to quickly find and reserve discounted meals|
+
+## 5. Empathy Maps
 
 Here are the links to visualize the empathy maps made. 
 
