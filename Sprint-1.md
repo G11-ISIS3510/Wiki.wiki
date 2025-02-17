@@ -171,6 +171,8 @@ The defined business questions are presented below, together with the explanatio
 
 > This is a hybrid type 2 and type 3 question. It relates to user experience by identifying the most popular features, allowing for improvements that enhance app navigation. Simultaneously, it seeks to understand which features should be updated or removed to optimize usability. This analysis evaluates each feature’s effectiveness based on usage and user satisfaction.
 
-- **To do**
+- **What is the average time users spend browsing before making a purchase?**
+
+> This is a hybrid Type 2 and Type 3 question because it provides insights into user decision-making and app usability. If users spend too long browsing before making a purchase, it may indicate difficulty in finding the right items. The business can use this information to improve search functionality, recommendations, and UI design to streamline the purchase process.
 
 
