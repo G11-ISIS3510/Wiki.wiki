@@ -192,4 +192,11 @@ To do
 | Changes in the context | The app experiencies an increase in concurrent users |
 | System reaction | The system auto scales to maintin quick responses to the user |
 
+| Scenario name| Connection loss while purchasing |
+| -------- | ------- |
+| Quality attributes | Scalability |
+| App status and context | Many users are buying food during dinner hours |
+| Changes in the context | The app experiencies an increase in concurrent users |
+| System reaction | The system auto scales to maintin quick responses to the user |
+
 
