@@ -100,4 +100,67 @@ Here are the links to visualize the empathy maps made.
 |Laura Calderón| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20LAURA%20CALDERO%CC%81N.pdf)|
 |Danny Camilo Muñoz Sanabria| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20DANNY%20MU%C3%91OZ.pdf)|
 
+## 8. Business Questions
+
+The defined business questions are presented below, together with the explanation of their classification.
+
+### 8.1. Type 1 Questions
+***
+
+- **What is the average response time for loading the main surplus food listing page?**
+
+> This is a type 1 question because it focuses on measuring app performance (specifically loading time) using internal telemetry data. It is used solely by the development team to monitor stability and speed rather than being presented to users.
+
+- **What features are causing the app to crash unexpectedly?**
+
+> This is a type 1 question because it concerns the monitoring of the app's performance. In this case it relates to bugs causing the app to crash, that should be revised and fixed. The data for type of question is collected internally.
+
+### 8.2. Type 2 Questions
+***
+
+- **What restaurants and supermarkets have been the most liked or positively reviewed this week?**
+
+> This is a type 2 question because it looks to improve the user experience through highlighting in the list the restaurants and supermarkets that gets a lot of likes and positive reviews, these will be shown depending on the area in which the user is located. Consequently, the user will get to know, go or try a restaurant/supermarket that has a great offer. This question's answer is related to the user context by location, it uses the user interactions with a restaurant, uses the system internal information and will help the user find a restaurant/supermarket that he/she might like.
+
+- **What percentage of customized recommendations to users end up in purchases?**
+
+> This is a type 2 question because because it seeks to improve the user experience by evaluating whether the personalized recommendations made by the application satisfy the user's tastes. Knowing the relationship between recommendations and purchases allows to know if the recommended restaurants or supermarkets are of interest to the user or if, on the contrary, adjustments should be made to meet their needs or tastes.
+
+- **How often do users return to a restaurant or supermarket they previously rated positively?**
+
+> This is a type 2 question because it tracks user behavior over time to improve recommendations. If users frequently return to certain places they rated highly, the system can prioritize those recommendations. Additionally, it helps identify loyalty patterns and user preferences, enhancing the experience by suggesting places they are more likely to enjoy.
+
+- **Which restaurant or supermarket categories are gaining popularity among users in the last three months?**
+
+> This is a type 2 question because it tracks evolving user preferences over time. By analyzing which categories (e.g., vegan restaurants, organic supermarkets) are trending, the system can adjust recommendations accordingly. This ensures that users are shown options that align with emerging interests, enhancing engagement.
+
+### 8.3. Type 3 Questions
+***
+
+- **What are the most common navigation paths users take within the app?**
+
+> This is a type 3 question, as it aims to understand user behavior within the app to optimize features and enhance the user experience. By analyzing navigation patterns, businesses can determine which features are most frequently used, identify less intuitive or problematic pathways, and pinpoint where users tend to drop off. These insights enable informed decisions regarding feature placement, refining the user journey, and modifying or removing underutilized features. The ultimate objective is to improve the app’s usability and efficiency, ensuring it effectively meets user needs.
+
+- **Which filtering options are most frequently used by user?**
+
+> This is a type 3, as it examines usage patterns of different filtering options within the app. By identifying the most frequently used filters, businesses can determine which aspects of the search functionality provide the most value to users. These insights help prioritize development efforts, such as improving popular filters or refining the user interface for better accessibility. Conversely, if certain filters are rarely used, the business might consider modifying or removing them to simplify the user experience and reduce interface clutter. The data for this analysis would come from internal tracking of user interactions with filtering features over time.
+
+- **Which app features (such as Mystery Boxes, Savings & Earnings Tracker, etc) are used less than once per week on average per user?**
+
+> This is a type 3 question because it helps the business evaluate the future of specific app features by analyzing internal usage data. By identifying features with low engagement the business can determine which elements may need improvements, repositioning, or potential removal. This insight allows for strategic decision-making on optimizing the overall feature set, ensuring that the app remains streamlined, user-friendly, and aligned with user needs. Additionally, understanding usage patterns can help prioritize development efforts, enhance underutilized features, or reallocate resources to areas with higher engagement.
+
+### 8.4. Type 4 Questions
+***
+
+- **What are the most common categories of surplus food items listed by restaurants and supermarkets on the app**
+
+> This is a type 4 question because it focuses on gathering information about which food catergories are the most commonly listed, information that can be sold to businesses to identify which products are not commonly sold and from this they can make decisions regarding their supply chain and inventory management. In addition, the main source of this information comes from the restaurants and supermarkets, which are the ones that publish or offer in the application.
+
+### 8.5. Type 5 Questions
+***
+
+- **Which of the app's features are the most used?**
+
+> This is a hybrid type 2 and type 3 question. It relates to user experience by identifying the most popular features, allowing for improvements that enhance app navigation. Simultaneously, it seeks to understand which features should be updated or removed to optimize usability. This analysis evaluates each feature’s effectiveness based on usage and user satisfaction.
+
 
