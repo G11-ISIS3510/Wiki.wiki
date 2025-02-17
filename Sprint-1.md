@@ -91,7 +91,7 @@ Here are the links to visualize the personas made.
 
 Here are the links to visualize the empathy maps made. 
 
-| Member | Empathy Map |
+| Scenario name | Empathy Map |
 | -------- | ------- |
 |Johan Alexis Bautista Quinayas | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20JOHAN%20BAUTISTA.pdf) |
 |Julián Contreras Velandia | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20JULIAN%20CONTRERAS.pdf) |
