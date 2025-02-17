@@ -50,3 +50,16 @@ Second, we generate revenue through in-app advertising and promotions. Businesse
 Finally, we monetize aggregated data and insights by offering anonymized consumer trend reports to businesses. These reports help businesses optimize inventory management, pricing strategies, and promotional efforts based on user behavior and demand patterns. This data-driven approach not only improves business decision-making but also fosters a more efficient and sustainable food supply chain.
 
 By integrating these revenue streams, our platform remains financially viable, benefits businesses and consumers, and actively reduces food waste in Bogotá.
+
+## Empathy Maps
+
+Here are the links to visualize the empathy maps made. 
+
+| Member | Empathy Map |
+| -------- | ------- |
+|Johan Alexis Bautista Quinayas | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20JOHAN%20BAUTISTA.pdf) |
+|Julián Contreras Velandia | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20JULIAN%20CONTRERAS.pdf) |
+|Nicolas Rozo Fajardo | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20NICOLAS%20ROZO.pdf)|
+|Nicolás Bedoya Figueroa| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20NICOLAS%20BEDOYA.pdf)|
+|Laura Calderón| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20LAURA%20CALDERO%CC%81N.pdf)|
+|Danny Camilo Muñoz Sanabria| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20DANNY%20MU%C3%91OZ.pdf)|
