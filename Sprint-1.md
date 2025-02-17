@@ -188,7 +188,7 @@ To do
 |#|Scenario name|Quality attributes|App status and context|Changes in the context|System reaction|
 |-|-------|--------|--------|--------|--------|
 |1|High user traffick during peak hours|Scalability| Many users are buying food during dinner hours |The app experiencies an increase in concurrent users|The system auto scales to maintin quick responses to the user |
-|2|||||
+|2|Connection loss during purchase|Reliablity|A user is finalizing a purchase|The user loses internet conection before finalizing the transaction|The app saves the purchase information locally and notifies the user about the connection loss, once the user restores the connection the app retries finalizing the transaction|
 
 
 
