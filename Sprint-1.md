@@ -184,3 +184,11 @@ To do
 To do
 
 ## 11. Quality Scenarios
+
+| Scenario name| Low device RAM memory |
+| Quality attributes | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20JOHAN%20BAUTISTA.pdf) |
+| App status and context | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20JULIAN%20CONTRERAS.pdf) |
+| Changes in the context | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20NICOLAS%20ROZO.pdf)|
+| System reaction | [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20NICOLAS%20BEDOYA.pdf)|
+
+
