@@ -76,7 +76,7 @@ In case you want to better visualize the diagram please click on the following [
 
 ![CONTEXT CANVAS](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/CONTEXT%20CANVAS.jpg)
 
-## 7. Empathy Maps
+## 6. Empathy Maps
 
 Here are the links to visualize the empathy maps made. 
 
@@ -88,3 +88,5 @@ Here are the links to visualize the empathy maps made.
 |Nicolás Bedoya Figueroa| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20NICOLAS%20BEDOYA.pdf)|
 |Laura Calderón| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20LAURA%20CALDERO%CC%81N.pdf)|
 |Danny Camilo Muñoz Sanabria| [Empathy Map](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%201/Defining%20Solution/Empathy%20Maps/EM%20-%20DANNY%20MU%C3%91OZ.pdf)|
+
+
