@@ -192,9 +192,14 @@ To do
 |2|Connection loss while navigating the app|Resilence, connectivity|The user browsing the app|The user loses internet connection|The app displays the products information that has already been downloaded, when te connection is restored, the app updates the data without interrupting the user|
 |3|Exiting the app after adding products to the shopping cart|Usability|A user adds products to the shopping cart|The user closes the app before completing the purchase|The shopping cart information is saved locally in order that when the app is reopened, the products remain in the cart|
 |4|Changing from Wifi to mobile data|Connectivity|A user is browsing the application|The user moves from Wifi to mobile data or vice versa|The app switches between networks without interrupting the user or losing session data|
-
-
-
+|5|Losing connection while doing a search|Connectivity|A user realizes a search in the navigation bar|While during the search, the connection times out|The app automatically retries the search when the connection is restored|
+|6||||||
+|7||||||
+|8||||||
+|9||||||
+|10||||||
+|11||||||
+|12||||||
 
 
 
