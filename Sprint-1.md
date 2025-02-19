@@ -197,9 +197,9 @@ To do
 |7|Low battery|A user is browsing the app|Efficiency|The battery level of the device drops below 10%|The app switches to a low power mode|
 |8|Incorrect user inputs|Usability|A user is creating an account|While creating the user, it enters an invalid character|The app indicates the error and provides a message to guide the user in order to fix it|
 |9|Maintaining the session|Usability|A user stops using the app|After the user stops, he closes the app|The app maintains the session of the user, it doesn't have to log in again until it manually closes the session|
-|10||||||
-|11||||||
-|12||||||
+|10|User not finishing an order|Usability|A user adds products to the shopping cart and continues to checkout|The user exits the app before finalizing the purchase|The app sends a notification so the user finalizes the checkout|
+|11|Logout confirmation|Usability, security|A user taps the logout buttong accidentally|The app is going to end the user's session|The app displays a confirmation button before logging out|
+|12|Multiple presses to a button|Reliablility|A user taps a button multiuple times|The app registers multiple presses|The app disables the button after the first press to prevent multiple requests|
 
 
 
