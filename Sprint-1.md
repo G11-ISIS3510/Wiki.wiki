@@ -193,10 +193,10 @@ To do
 |3|Exiting the app after adding products to the shopping cart|Usability|A user adds products to the shopping cart|The user closes the app before completing the purchase|The shopping cart information is saved locally in order that when the app is reopened, the products remain in the cart|
 |4|Changing from Wifi to mobile data|Connectivity|A user is browsing the application|The user moves from Wifi to mobile data or vice versa|The app switches between networks without interrupting the user or losing session data|
 |5|Losing connection while doing a search|Connectivity|A user realizes a search in the navigation bar|While during the search, the connection times out|The app automatically retries the search when the connection is restored|
-|6||||||
-|7||||||
-|8||||||
-|9||||||
+|6|App crash|Reliablity|A user is browsing the app|The app closes unexpectedly due to an error|When the user opens the app again, it restores the last state and grants the user an option to report the crash|
+|7|Low battery|A user is browsing the app|Efficiency|The battery level of the device drops below 10%|The app switches to a low power mode|
+|8|Incorrect user inputs|Usability|A user is creating an account|While creating the user, it enters an invalid character|The app indicates the error and provides a message to guide the user in order to fix it|
+|9|Maintaining the session|Usability|A user stops using the app|After the user stops, he closes the app|The app maintains the session of the user, it doesn't have to log in again until it manually closes the session|
 |10||||||
 |11||||||
 |12||||||
