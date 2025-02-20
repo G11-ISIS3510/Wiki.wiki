@@ -181,7 +181,21 @@ To do
 
 ## 10. Functional Scenarios
 
-To do
+| #  | Scenario name                        | App status and context                                       | Changes in the context                                 | System reaction |
+|----|-------------------------------------|------------------------------------------------------------|------------------------------------------------------|----------------|
+| 1  | User signs up                       | A new user opens the app for the first time               | The user fills in their personal details and submits the form | The app validates the data, sends a confirmation email, and creates the account |
+| 2  | User browses available offers       | The user is logged in and on the home screen              | The user applies filters to search for food offers nearby | The app updates the list in real time and displays offers matching the criteria |
+| 3  | User selects a food offer           | The user has found an interesting offer                   | The user taps on the offer to see more details      | The app displays offer details, seller information, and pickup instructions |
+| 4  | User purchases a food pack          | The user is ready to buy                                  | The user clicks "Reserve" and proceeds to payment  | The app processes the payment and generates a digital receipt |
+| 5  | Payment fails                       | The user tries to complete a purchase                     | Payment gets declined due to insufficient funds or connection issues | The app notifies the user, suggests alternative payment methods, and allows retrying |
+| 6  | User cancels a reservation          | The user has reserved a food pack                        | The user decides to cancel before the pickup time  | The app asks for a cancellation reason, processes the refund (if applicable), and updates availability |
+| 7  | User arrives for pickup             | The user reaches the restaurant                          | The user checks in and shows the order confirmation | The app verifies the order, marks it as picked up, and requests user feedback |
+| 8  | User forgets to pick up order       | The reservation time expires                             | The user does not show up for pickup               | The app notifies the user about the missed pickup and updates the seller’s inventory |
+| 9  | Seller updates food availability    | A restaurant adds surplus food to the platform          | The seller marks items as sold out                  | The app removes the item from the listing and notifies users who had it in their favorites |
+| 10 | User rates the seller               | The user has successfully picked up an order            | The app prompts the user for a review               | The app stores the rating and updates the seller's overall score |
+| 11 | User requests support               | The user faces an issue with an order                   | The user submits a complaint through the support section | The app logs the request, assigns it to customer service, and provides a tracking number |
+| 12 | User receives loyalty rewards       | The user has completed multiple purchases               | The user reaches a milestone (e.g., 10 purchases)  | The app grants a discount code or a free item as a reward |
+
 
 ## 11. Quality Scenarios
 
