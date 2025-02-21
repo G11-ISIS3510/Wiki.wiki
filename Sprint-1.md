@@ -215,5 +215,7 @@ To do
 |11|Logout confirmation|Usability, security|A user taps the logout buttong accidentally|The app is going to end the user's session|The app displays a confirmation button before logging out|
 |12|Multiple presses to a button|Reliablility|A user taps a button multiuple times|The app registers multiple presses|The app disables the button after the first press to prevent multiple requests|
 
+## 12. Ethics Component
+Youtube Link: https://www.youtube.com/watch?v=QwzvMD5RYiM
 
 
