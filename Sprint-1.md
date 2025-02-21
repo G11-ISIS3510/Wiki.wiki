@@ -183,6 +183,8 @@ In case you want to better visualize the diagram please click on the following [
 
 ## 10. Functional Scenarios
 
+The functional scenarios associated with the application are defined below.
+
 | #  | Scenario name                        | App status and context                                       | Changes in the context                                 | System reaction |
 |----|-------------------------------------|------------------------------------------------------------|------------------------------------------------------|----------------|
 | 1  | User signs up                       | A new user opens the app for the first time               | The user fills in their personal details and submits the form | The app validates the data, sends a confirmation email, and creates the account |
@@ -200,6 +202,8 @@ In case you want to better visualize the diagram please click on the following [
 
 
 ## 11. Quality Scenarios
+
+The quality scenarios associated with the application are defined below.
 
 |#|Scenario name|Quality attributes|App status and context|Changes in the context|System reaction|
 |-|-------|--------|--------|--------|--------|
