@@ -216,6 +216,7 @@ To do
 |12|Multiple presses to a button|Reliablility|A user taps a button multiuple times|The app registers multiple presses|The app disables the button after the first press to prevent multiple requests|
 
 ## 12. Ethics Component
-Youtube Link: https://www.youtube.com/watch?v=QwzvMD5RYiM
+
+The video on ethics made by the group can be found at the following [link](https://www.youtube.com/watch?v=QwzvMD5RYiM)
 
 
