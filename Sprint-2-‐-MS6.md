@@ -39,3 +39,10 @@ The app employs the **Inter** font family, ensuring clarity and readability acro
   - **Size**: 14px - 18px
 
 ### (iii) Icons and Images
+
+- **Icons**: We use minimalist, flat-design icons for intuitive navigation.
+  - Shopping cart, home, profile, and upload icons are easily recognizable.
+  - Icons for discounts and promotions are highlighted to draw attention.
+- **Images**:
+  - High-quality images of food products ensure users see clear and appealing visuals.
+  - Custom illustrations and banners enhance the storytelling aspect of the app.
