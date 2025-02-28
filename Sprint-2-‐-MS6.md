@@ -46,3 +46,43 @@ The app employs the **Inter** font family, ensuring clarity and readability acro
 - **Images**:
   - High-quality images of food products ensure users see clear and appealing visuals.
   - Custom illustrations and banners enhance the storytelling aspect of the app.
+
+### (iv) UI Prototype
+
+The Figma prototype showcases an intuitive and efficient user experience. Key screens include:
+
+- **Home Page**: Displays food categories, nearby stores, and recommended products.
+- **Product Details**: Provides essential product information, including discounts, description, and purchasing options.
+- **Shopping Cart**: Allows users to review and finalize their purchases.
+- **Market Page**: Highlights discounts and products nearing expiration.
+- **Category Detail**: Provides a breakdown of specific product categories with relevant options.
+- **Market Detail**: Detailed information about specific markets and their offerings.
+- **Mystery Boxes**: A special feature where users can purchase surprise food items at discounted prices.
+- **Business Owner Dashboard**: Enables sellers to manage their listings and track sales.
+- **Upload Product Page**: Simplifies the process of adding new items for businesses.
+- **User Selection Page**: Helps users choose between 'User' and 'Business' roles.
+- **Profile Page**: Displays user account details and settings.
+- **Login/Register Page**: Entry point for new and returning users to sign in or create an account.
+- **Scan Page**: Allows users to scan items for quick identification or product uploads.
+- **Successful Page**: Confirms successful purchases or actions within the app.
+
+### (v) Navigational Patterns
+
+Our app follows a structured and seamless navigation system:
+
+- **Bottom Navigation Bar** (persistent across most screens) with key sections:
+  - **Home**: Main marketplace and product discovery.
+  - **Mystery**: A unique feature encouraging surprise food deals.
+  - **Cart**: Quick access to the shopping cart.
+  - **Profile**: User settings and account management.
+
+- **Navigation Flows**:
+  - Tapping on a product takes the user to the detailed product page.
+  - The 'Add to Cart' button updates the shopping cart dynamically.
+  - Users can explore categories and subcategories effortlessly through the **Category Detail** page.
+  - The **Market Detail** page provides insights into specific food providers and offers.
+  - The **Mystery Boxes** section enables users to browse and purchase surprise food deals.
+  - Business owners can upload products via a dedicated **Upload Product** page.
+  - The **Scan** feature allows users to quickly identify or upload products.
+  - The **Successful** page provides confirmation messages for completed transactions.
+
