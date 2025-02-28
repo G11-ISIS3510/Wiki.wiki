@@ -6,41 +6,36 @@ What sets us apart is our commitment to sustainability and data-driven impact. U
 
 ## 2. UI/UX Design Details
 
-**i. Colour Palette**
+### (i) Colour Palette and Its Rationale
 
 Our app follows a modern and user-friendly color scheme that balances functionality with aesthetic appeal:
 
-**ii. Fonts**
+- **Primary Color**: Orange (#FF7F3F) - Represents energy, urgency, and motivation, aligning with our goal of reducing food waste.
+- **Secondary Color**: Dark Blue (#0C0C26) - Adds contrast and a premium feel while maintaining a professional and trustworthy appearance.
+- **Accent Colors**:
+  - Light Gray (#F5F5F5) - Used for backgrounds to enhance readability.
+  - White (#FFFFFF) - Provides contrast and keeps the UI clean.
+  - Green (#4CAF50) - Represents sustainability and eco-friendliness, reinforcing the app's purpose.
 
-The app employs a modern sans-serif font for clarity and readability:
-* Primary Headings (e.g., Product Titles, Section Titles):
-* * Font: Inter
-* * Weight: Extra Bold
-* * Size: 21px - 24px
-* Subheadings (e.g., Location Information, Smaller Titles):
-* * Font: Inter
-* * Weight: Semi Bold
+### (ii) Fonts
 
-Size: 20px
+The app employs the **Inter** font family, ensuring clarity and readability across different screen sizes:
 
-Body Text (e.g., Descriptions, Product Details, Instructions):
+- **Primary Headings (e.g., Product Titles, Section Titles)**:
+  - **Font**: Inter
+  - **Weight**: Extra Bold
+  - **Size**: 21px - 24px
+- **Subheadings (e.g., Location Information, Smaller Titles)**:
+  - **Font**: Inter
+  - **Weight**: Semi Bold
+  - **Size**: 20px
+- **Body Text (e.g., Descriptions, Product Details, Instructions)**:
+  - **Font**: Inter
+  - **Weight**: Regular
+  - **Size**: 12px - 16px
+- **Special UI Elements (e.g., Pricing, Discounts, Small Annotations)**:
+  - **Font**: Inter
+  - **Weight**: Bold
+  - **Size**: 14px - 18px
 
-Font: Inter
-
-Weight: Regular
-
-Size: 12px - 16px
-
-Special UI Elements (e.g., Pricing, Discounts, Small Annotations):
-
-Font: Inter
-
-Weight: Bold
-
-Size: 14px - 18px
-
-* Primary Font: Inter
-* Headings: Bold weight for clear section distinction.
-* Subheadings: Medium weight to guide users.
-* Body Text: Regular weight to ensure readability on different screen sizes.
-
+### (iii) Icons and Images
