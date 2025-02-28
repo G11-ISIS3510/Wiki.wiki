@@ -11,10 +11,10 @@ What sets us apart is our commitment to sustainability and data-driven impact. U
 Our app follows a modern and user-friendly color scheme that balances functionality with aesthetic appeal:
 
 - **Primary Color**: Orange (#FF7F3F) - Represents energy, urgency, and motivation, aligning with our goal of reducing food waste.
-<img width="245" alt="Captura de Pantalla 2025-02-28 a la(s) 8 47 01 a m" src="https://github.com/user-attachments/assets/8abb0016-d5a0-4891-a682-e0d69bb6843e" />
+<img width="180" alt="Captura de Pantalla 2025-02-28 a la(s) 8 47 01 a m" src="https://github.com/user-attachments/assets/8abb0016-d5a0-4891-a682-e0d69bb6843e" />
 
 - **Secondary Color**: Dark Blue (#0C0C26) - Adds contrast and a premium feel while maintaining a professional and trustworthy appearance.
-<img width="254" alt="Captura de Pantalla 2025-02-28 a la(s) 8 47 29 a m" src="https://github.com/user-attachments/assets/61b74d1b-db02-4373-85b0-007e4547b677" />
+<img width="180" alt="Captura de Pantalla 2025-02-28 a la(s) 8 47 29 a m" src="https://github.com/user-attachments/assets/61b74d1b-db02-4373-85b0-007e4547b677" />
 
 ### Other Colors Used:
 - **Green Variations** (Used for the supermarket section):
