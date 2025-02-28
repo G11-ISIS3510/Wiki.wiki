@@ -6,19 +6,15 @@ What sets us apart is our commitment to sustainability and data-driven impact. U
 
 ## 2. UI/UX Design Details
 
-**(i) Colour Palette**
+**i. Colour Palette**
 
 Our app follows a modern and user-friendly color scheme that balances functionality with aesthetic appeal:
 
-**(ii) Fonts**
+**ii. Fonts**
 
 The app employs a modern sans-serif font for clarity and readability:
-
-Primary Font: Inter
-
-Headings: Bold weight for clear section distinction.
-
-Subheadings: Medium weight to guide users.
-
-Body Text: Regular weight to ensure readability on different screen sizes.
+* Primary Font: Inter
+* Headings: Bold weight for clear section distinction.
+* Subheadings: Medium weight to guide users.
+* Body Text: Regular weight to ensure readability on different screen sizes.
 
