@@ -16,12 +16,23 @@ Our app follows a modern and user-friendly color scheme that balances functional
 - **Secondary Color**: Dark Blue (#0C0C26) - Adds contrast and a premium feel while maintaining a professional and trustworthy appearance.
 <img width="254" alt="Captura de Pantalla 2025-02-28 a la(s) 8 47 29 a m" src="https://github.com/user-attachments/assets/61b74d1b-db02-4373-85b0-007e4547b677" />
 
-- **Other Colors Used**:
+### Other Colors Used:
+- **Green Variations** (Used for the supermarket section):
+  - Dark Green (#2E5736) - Used in eco-friendly labels.
+  - Medium Green (#699F5C) - Supports sustainability messaging.
+  - Light Green (#B5D58D) - Soft visual cue for freshness.
+- **Red (#D32F2F)** - Used for alerts and super discounts.
 
-- **Accent Colors**:
-  - Light Gray (#F5F5F5) - Used for backgrounds to enhance readability.
-  - White (#FFFFFF) - Provides contrast and keeps the UI clean.
-  - Green (#4CAF50) - Represents sustainability and eco-friendliness, reinforcing the app's purpose.
+### Accent Colors:
+- **Light Gray (#F5F5F5)** - Used for backgrounds to enhance readability.
+- **White (#FFFFFF)** - Provides contrast and keeps the UI clean.
+- **Green (#4CAF50)** - Represents sustainability and eco-friendliness, reinforcing the app's purpose.
+
+### Typography Colors:
+- **Black (#000000)** - Used for primary text and headings.
+- **White (#FFFFFF)** - Used for contrast and readable UI components.
+- **Green (#2E5736)** - Applied in sections related to sustainability and supermarkets.
+- **Gray (#B0B0B0)** - Used for secondary text, additional information, and subtle UI elements.
 
 ### (ii) Fonts
 
