@@ -13,6 +13,32 @@ Our app follows a modern and user-friendly color scheme that balances functional
 **ii. Fonts**
 
 The app employs a modern sans-serif font for clarity and readability:
+* Primary Headings (e.g., Product Titles, Section Titles):
+* * Font: Inter
+* * Weight: Extra Bold
+* * Size: 21px - 24px
+* Subheadings (e.g., Location Information, Smaller Titles):
+* * Font: Inter
+* * Weight: Semi Bold
+
+Size: 20px
+
+Body Text (e.g., Descriptions, Product Details, Instructions):
+
+Font: Inter
+
+Weight: Regular
+
+Size: 12px - 16px
+
+Special UI Elements (e.g., Pricing, Discounts, Small Annotations):
+
+Font: Inter
+
+Weight: Bold
+
+Size: 14px - 18px
+
 * Primary Font: Inter
 * Headings: Bold weight for clear section distinction.
 * Subheadings: Medium weight to guide users.
