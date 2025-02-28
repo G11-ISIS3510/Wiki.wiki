@@ -19,8 +19,17 @@ Our app follows a modern and user-friendly color scheme that balances functional
 ### Other Colors Used:
 - **Green Variations** (Used for the supermarket section):
   - Dark Green (#2E5736) - Used in eco-friendly labels.
+<img width="200" alt="Captura de Pantalla 2025-02-28 a la(s) 10 55 34 a m" src="https://github.com/user-attachments/assets/f913c413-e48e-4b7a-a10a-fac2f136f707" />
+
+
   - Medium Green (#699F5C) - Supports sustainability messaging.
+<img width="185" alt="Captura de Pantalla 2025-02-28 a la(s) 10 56 09 a m" src="https://github.com/user-attachments/assets/2f19b3a4-b0d0-4e8f-9afd-f934cc7f8623" />
+
+
   - Light Green (#B5D58D) - Soft visual cue for freshness.
+<img width="125" alt="Captura de Pantalla 2025-02-28 a la(s) 10 56 58 a m" src="https://github.com/user-attachments/assets/0e784523-6ecd-41f6-b560-6b9ca8ce0fcf" />
+
+
 - **Red (#D32F2F)** - Used for alerts and super discounts.
 
 ### Accent Colors:
