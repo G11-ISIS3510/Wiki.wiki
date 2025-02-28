@@ -10,4 +10,15 @@ What sets us apart is our commitment to sustainability and data-driven impact. U
 
 Our app follows a modern and user-friendly color scheme that balances functionality with aesthetic appeal:
 
+**(ii) Fonts**
+
+The app employs a modern sans-serif font for clarity and readability:
+
+Primary Font: Inter
+
+Headings: Bold weight for clear section distinction.
+
+Subheadings: Medium weight to guide users.
+
+Body Text: Regular weight to ensure readability on different screen sizes.
 
