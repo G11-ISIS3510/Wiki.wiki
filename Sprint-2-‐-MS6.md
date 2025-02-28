@@ -77,12 +77,4 @@ Our app follows a structured and seamless navigation system:
   - **Profile**: User settings and account management.
 
 - **Navigation Flows**:
-  - Tapping on a product takes the user to the detailed product page.
-  - The 'Add to Cart' button updates the shopping cart dynamically.
-  - Users can explore categories and subcategories effortlessly through the **Category Detail** page.
-  - The **Market Detail** page provides insights into specific food providers and offers.
-  - The **Mystery Boxes** section enables users to browse and purchase surprise food deals.
-  - Business owners can upload products via a dedicated **Upload Product** page.
-  - The **Scan** feature allows users to quickly identify or upload products.
-  - The **Successful** page provides confirmation messages for completed transactions.
-
+  - xx
