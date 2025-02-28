@@ -104,7 +104,7 @@ The Figma prototype showcases an intuitive and efficient user experience. Key sc
 Our app follows a structured and seamless navigation system:
 
 - **Bottom Navigation Bar** (persistent across most screens) with key sections:
-<img width="757" alt="Captura de Pantalla 2025-02-28 a la(s) 8 45 57 a m" src="https://github.com/user-attachments/assets/24d82b20-cb86-4807-a996-9ab778b3e8ee" />
+<img width="489" alt="Captura de Pantalla 2025-02-28 a la(s) 11 01 00 a m" src="https://github.com/user-attachments/assets/51e48bbe-2b03-4b90-8eb3-c7c254f474fa" />
 
   - **Home**: Main marketplace and product discovery.
   - **Mystery**: A unique feature encouraging surprise food deals.
