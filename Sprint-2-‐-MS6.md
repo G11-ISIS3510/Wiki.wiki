@@ -52,6 +52,8 @@ The app employs the **Inter** font family, ensuring clarity and readability acro
 - **Images**:
   - High-quality images of food products ensure users see clear and appealing visuals.
   - Custom illustrations and banners enhance the storytelling aspect of the app.
+<img width="676" alt="Captura de Pantalla 2025-02-28 a la(s) 9 11 13 a m" src="https://github.com/user-attachments/assets/777980cd-3656-4e01-ad8c-de4e0a6423ea" />
+
 
 ### (iv) UI Prototype
 
