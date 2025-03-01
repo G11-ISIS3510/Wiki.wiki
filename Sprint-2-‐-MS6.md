@@ -6,6 +6,8 @@ What sets us apart is our commitment to sustainability and data-driven impact. U
 
 ## 2. UI/UX Design Details
 
+Prototype: [Click here to go prototype](https://www.figma.com/proto/U3kq5a6pG3LblFl2L9tudz/FoodWaste-Mobile-Design?node-id=1-2&p=f&t=n6CzWlSm4bG2aXBu-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2)
+
 ### (i) Colour Palette and Its Rationale
 
 Our app follows a modern and user-friendly color scheme that balances functionality with aesthetic appeal:
