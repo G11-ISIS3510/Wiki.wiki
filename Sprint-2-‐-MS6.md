@@ -111,14 +111,50 @@ In the following section we proceed to explain and show the navigational pattern
   - **Cart**: Quick access to the shopping cart.
   - **Profile**: User settings and account management.
 
-- **Navigation Flows**:
+#### **Navigation Flows**:
+
+**Login and Sign-Up Navigation**
+This navigation flow allows users to either log into the app or create a new account. There are two screens, each one with a button to the other one, this gives two primary options:
+
+- Register Button → Sign-Up Screen: When users select "Register", they are directed to the Sign-Up screen, where they can create an account by filling out their personal details or using third-party authentication (Google or email).
+- Login Button → Login Screen: If users already have an account and select "Login", they are navigated to the Login screen, where they can enter their credentials and access the app.
+Toggle Between Screens
+
+Users can seamlessly switch between the Sign-Up and Login screens using the respective buttons in each view. This ensures an intuitive experience, and users can easily correct their choices if needed.
  
 ![image](https://github.com/user-attachments/assets/a9994967-a3db-4577-9159-e4f93cad4101)
 
+**Login or Sign-Up to Home Page Navigation**
+This flow ensures a smooth transition from the authentication process to the main application experience.
+
+- Login Button → Home Page: Once users enter their credentials correctly on the Login screen and tap "Login", they are directed to the Home Page, where they can start interacting with the app's features.
+
+- Sign-Up Button → Home Page: After successfully creating an account on the Sign-Up screen by filling out the required information or using third-party authentication, users are automatically redirected to the Home Page.
+
 ![image](https://github.com/user-attachments/assets/c0489fdc-9af0-4746-8feb-37e09ee09bf0)
+
+**Product Selection to Product Detail Navigation**
+This flow allows users to explore more details about a specific product after selecting it from the main interface.
+
+- Product Selection → Product Detail Screen: When a user taps on a product card from the Home Page or a product list, they are directed to the Product Detail Screen.
 
 ![image](https://github.com/user-attachments/assets/cf1b6ab5-8a58-4e61-8d15-d2dcec9694b5)
 
+**Back Button: Product Detail to Home Page Navigation**
+- When users tap the back button on the Product Detail Screen, they are navigated back to the Home Page or the previous product list. This allows users to continue browsing without losing their place in the app.
+
 ![image](https://github.com/user-attachments/assets/01fc5d9f-b6b5-4826-b113-e084749a31a7)
 
+**Add to Cart: Product Detail to Cart Summary Navigation**
+When users tap the "Add to Cart" button on the Product Detail Screen, the selected product is added to their cart, and they are redirected to the Cart Summary Screen.
+- The Cart Summary Screen displays all added products, including their name, quantity, price, and total cost. Users can adjust quantities, remove items, or proceed to checkout from this screen.
+
 ![image](https://github.com/user-attachments/assets/e58861e5-fc9e-4b26-b8ac-dcca12a2b5f6)
+
+**Cart Icon: Navbar to Cart Summary Navigation**
+When users tap the cart icon in the navigation bar, they are taken directly to the Cart Summary Screen, where they can review their selected items.
+This provides quick access to the cart from any section of the app, ensuring a seamless shopping experience.
+
+![image](https://github.com/user-attachments/assets/063e711d-400c-4853-8dd5-52bce30a6502)
+
+
