@@ -101,7 +101,7 @@ The Figma prototype showcases an intuitive and efficient user experience. Key sc
 
 ### (v) Navigational Patterns
 
-Our app follows a structured and seamless navigation system:
+In the following section we proceed to explain and show the navigational patterns of our app prototype. The prototype performs more navigational patterns than the displayed here, nevertheless, we will cover only the most relevant. Our app follows a structured and seamless navigation system:
 
 - **Bottom Navigation Bar** (persistent across most screens) with key sections:
 <img width="489" alt="Captura de Pantalla 2025-02-28 a la(s) 11 01 00 a m" src="https://github.com/user-attachments/assets/51e48bbe-2b03-4b90-8eb3-c7c254f474fa" />
@@ -112,4 +112,13 @@ Our app follows a structured and seamless navigation system:
   - **Profile**: User settings and account management.
 
 - **Navigation Flows**:
-  - xx
+ 
+![image](https://github.com/user-attachments/assets/a9994967-a3db-4577-9159-e4f93cad4101)
+
+![image](https://github.com/user-attachments/assets/c0489fdc-9af0-4746-8feb-37e09ee09bf0)
+
+![image](https://github.com/user-attachments/assets/cf1b6ab5-8a58-4e61-8d15-d2dcec9694b5)
+
+![image](https://github.com/user-attachments/assets/01fc5d9f-b6b5-4826-b113-e084749a31a7)
+
+![image](https://github.com/user-attachments/assets/e58861e5-fc9e-4b26-b8ac-dcca12a2b5f6)
