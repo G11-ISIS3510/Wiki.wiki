@@ -2,7 +2,7 @@
 
 Our solution transforms food waste into opportunity by connecting businesses with surplus food to consumers seeking affordable, high-quality meals. By offering unsold restaurant dishes and near-expiration supermarket products at discounted prices, we create a win-win ecosystem where businesses recover losses, consumers save money, and food waste is significantly reduced. Unlike traditional food delivery or discount platforms, our app leverages smart features and Context-Aware Services (CAS) to enhance user experience and maximize impact.
 
-### How Smart Features Generate Value?
+### 1.1. How Smart Features Generate Value?
 
 The integration of AI-driven and data-centric functionalities enriches the user experience by offering:
 
@@ -20,7 +20,7 @@ The integration of AI-driven and data-centric functionalities enriches the user 
 
 These smart features not only improve usability but also encourage responsible consumption by making waste reduction a convenient and engaging process.
 
-### How CAS Features Generate Value?
+### 1.2. How CAS Features Generate Value?
 
 Context-Aware Services (CAS) ensure that the solution dynamically adapts to user behavior, location, and preferences, maximizing efficiency and engagement. Key CAS elements include:
 
@@ -41,3 +41,27 @@ By integrating smart features and CAS functionalities, our solution goes beyond 
 ## 2. UX/UI Design Details
 
 The functional prototype of the application can be found at the following [link](https://www.figma.com/proto/U3kq5a6pG3LblFl2L9tudz/FoodWaste-Mobile-Design?node-id=1-2&p=f&t=n6CzWlSm4bG2aXBu-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2). Additionally, the complete prototype, without visualization,can be found at the following [link](https://www.figma.com/design/U3kq5a6pG3LblFl2L9tudz/FoodWaste-Mobile-Design?node-id=0-1&p=f&t=TJYMRcYvYmGc1tx3-0). Below are the key details related to the application's graphical interface design.
+
+### 2.1. Colour Pallete and Its Rationale
+
+Our application follows a modern and user-friendly color palette that balances functionality with visual appeal. The primary color is orange (#FF7F3F), symbolizing energy, urgency, and motivation, aligning with our goal of reducing food waste. To complement this, the secondary color is dark blue (#0C0C26), which adds contrast and a premium feel while maintaining a professional and trustworthy appearance.
+
+![image](https://github.com/user-attachments/assets/1602ece6-244e-4e32-b9d5-2c0eb64e4a79)
+
+In the supermarket section, various shades of green reinforce the message of sustainability. Dark green (#2E5736) is used for eco-friendly labels, while medium green (#699F5C) supports sustainability messaging. Light green (#B5D58D) serves as a soft visual cue for freshness. Additionally, red (#D32F2F) is strategically applied to alerts and special discounts to grab user attention.
+
+![image](https://github.com/user-attachments/assets/640178f2-8a5e-4c8f-93f6-b998a9e73115)
+
+For accent colors, light gray (#F5F5F5) is used in backgrounds to enhance readability, while white (#FFFFFF) ensures contrast and keeps the interface clean. Green (#4CAF50) further reinforces the app’s eco-friendly identity and commitment to sustainability.
+
+![image](https://github.com/user-attachments/assets/598dcf61-6860-4443-bab5-9647db5dbd9d)
+
+Regarding typography, black (#000000) is used for primary text and headings, while white (#FFFFFF) enhances readability in UI components. Green (#2E5736) highlights sections related to sustainability and supermarkets, and gray (#B0B0B0) is used for secondary text, additional information, and subtle UI elements.
+
+![image](https://github.com/user-attachments/assets/28d60745-c988-4904-9b6f-100cc8d49aef)
+
+### 2.2. Fonts
+
+### 2.3. Icons
+
+## 3.4. Images and Ilustrations
