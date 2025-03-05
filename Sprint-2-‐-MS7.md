@@ -1,4 +1,4 @@
-## Value Proposal of the solution
+## 1. Value Proposal of the solution
 
 Our solution transforms food waste into opportunity by connecting businesses with surplus food to consumers seeking affordable, high-quality meals. By offering unsold restaurant dishes and near-expiration supermarket products at discounted prices, we create a win-win ecosystem where businesses recover losses, consumers save money, and food waste is significantly reduced. Unlike traditional food delivery or discount platforms, our app leverages smart features and Context-Aware Services (CAS) to enhance user experience and maximize impact.
 
