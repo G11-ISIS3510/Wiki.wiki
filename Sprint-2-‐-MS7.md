@@ -133,13 +133,13 @@ This structured prototype ensures a seamless and engaging experience, catering t
 
 In the following section we proceed to explain and show the navigational patterns of our app prototype. The prototype performs more navigational patterns than the displayed here, nevertheless, we will cover only the most relevant. Our app follows a structured and seamless navigation system:
 
-### Bottom Navigation Bar
+### 2.5.1. Bottom Navigation Bar
 
 <img width="489" alt="Captura de Pantalla 2025-02-28 a la(s) 11 01 00 a m" src="https://github.com/user-attachments/assets/51e48bbe-2b03-4b90-8eb3-c7c254f474fa" />
 
 The navigation bar remains persistent across most screens, providing quick access to essential sections. The Home tab serves as the main marketplace for product discovery, while the Mystery tab offers a unique feature that encourages surprise food deals. The Cart allows users to swiftly access their shopping cart, and the Profile section manages user settings and account details, ensuring a seamless and efficient browsing experience.
 
-### Login and Sign-Up Navigation
+### 2.5.2. Login and Sign-Up Navigation
 
 This navigation flow allows users to either log into the app or create a new account. There are two screens, each one with a button to the other one, this gives two primary options:
 
@@ -151,7 +151,7 @@ Users can seamlessly switch between the Sign-Up and Login screens using the resp
  
 ![image](https://github.com/user-attachments/assets/a9994967-a3db-4577-9159-e4f93cad4101)
 
-### Login or Sign-Up to Home Page Navigation
+### 2.5.3. Login or Sign-Up to Home Page Navigation
 
 This flow ensures a smooth transition from the authentication process to the main application experience.
 
@@ -161,7 +161,7 @@ This flow ensures a smooth transition from the authentication process to the mai
 
 ![image](https://github.com/user-attachments/assets/c0489fdc-9af0-4746-8feb-37e09ee09bf0)
 
-### Product Selection to Product Detail Navigation
+### 2.5.4. Product Selection to Product Detail Navigation
 
 This flow allows users to explore more details about a specific product after selecting it from the main interface.
 
@@ -169,19 +169,19 @@ This flow allows users to explore more details about a specific product after se
 
 ![image](https://github.com/user-attachments/assets/cf1b6ab5-8a58-4e61-8d15-d2dcec9694b5)
 
-### Back Button: Product Detail to Home Page Navigation
+### 2.5.5. Back Button: Product Detail to Home Page Navigation
 
 When users tap the back button on the Product Detail Screen, they are navigated back to the Home Page or the previous product list. This allows users to continue browsing without losing their place in the app.
 
 ![image](https://github.com/user-attachments/assets/01fc5d9f-b6b5-4826-b113-e084749a31a7)
 
-### Add to Cart: Product Detail to Cart Summary Navigation
+### 2.5.6. Add to Cart: Product Detail to Cart Summary Navigation
 
 When users tap the "Add to Cart" button on the Product Detail Screen, the selected product is added to their cart, and they are redirected to the Cart Summary Screen. The Cart Summary Screen displays all added products, including their name, quantity, price, and total cost. Users can adjust quantities, remove items, or proceed to checkout from this screen.
 
 ![image](https://github.com/user-attachments/assets/e58861e5-fc9e-4b26-b8ac-dcca12a2b5f6)
 
-### Cart Icon: Navbar to Cart Summary Navigation
+### 2.5.7. Cart Icon: Navbar to Cart Summary Navigation
 
 When users tap the cart icon in the navigation bar, they are taken directly to the Cart Summary Screen, where they can review their selected items.
 This provides quick access to the cart from any section of the app, ensuring a seamless shopping experience.
