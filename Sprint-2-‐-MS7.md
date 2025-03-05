@@ -133,40 +133,39 @@ This structured prototype ensures a seamless and engaging experience, catering t
 
 In the following section we proceed to explain and show the navigational patterns of our app prototype. The prototype performs more navigational patterns than the displayed here, nevertheless, we will cover only the most relevant. Our app follows a structured and seamless navigation system:
 
-- **Bottom Navigation Bar** (persistent across most screens) with key sections:
+### Bottom Navigation Bar
+
 <img width="489" alt="Captura de Pantalla 2025-02-28 a la(s) 11 01 00 a m" src="https://github.com/user-attachments/assets/51e48bbe-2b03-4b90-8eb3-c7c254f474fa" />
 
-  - **Home**: Main marketplace and product discovery.
-  - **Mystery**: A unique feature encouraging surprise food deals.
-  - **Cart**: Quick access to the shopping cart.
-  - **Profile**: User settings and account management.
+The navigation bar remains persistent across most screens, providing quick access to essential sections. The Home tab serves as the main marketplace for product discovery, while the Mystery tab offers a unique feature that encourages surprise food deals. The Cart allows users to swiftly access their shopping cart, and the Profile section manages user settings and account details, ensuring a seamless and efficient browsing experience.
 
-#### **Navigation Flows**:
+### Login and Sign-Up Navigation
 
-**Login and Sign-Up Navigation**
 This navigation flow allows users to either log into the app or create a new account. There are two screens, each one with a button to the other one, this gives two primary options:
 
-- Register Button → Sign-Up Screen: When users select "Register", they are directed to the Sign-Up screen, where they can create an account by filling out their personal details or using third-party authentication (Google or email).
-- Login Button → Login Screen: If users already have an account and select "Login", they are navigated to the Login screen, where they can enter their credentials and access the app.
+- **Register Button → Sign-Up Screen:** When users select "Register", they are directed to the Sign-Up screen, where they can create an account by filling out their personal details or using third-party authentication (Google or email).
+- **Login Button → Login Screen:** If users already have an account and select "Login", they are navigated to the Login screen, where they can enter their credentials and access the app.
 Toggle Between Screens
 
 Users can seamlessly switch between the Sign-Up and Login screens using the respective buttons in each view. This ensures an intuitive experience, and users can easily correct their choices if needed.
  
 ![image](https://github.com/user-attachments/assets/a9994967-a3db-4577-9159-e4f93cad4101)
 
-**Login or Sign-Up to Home Page Navigation**
+### Login or Sign-Up to Home Page Navigation
+
 This flow ensures a smooth transition from the authentication process to the main application experience.
 
-- Login Button → Home Page: Once users enter their credentials correctly on the Login screen and tap "Login", they are directed to the Home Page, where they can start interacting with the app's features.
+- **Login Button → Home Page:** Once users enter their credentials correctly on the Login screen and tap "Login", they are directed to the Home Page, where they can start interacting with the app's features.
 
-- Sign-Up Button → Home Page: After successfully creating an account on the Sign-Up screen by filling out the required information or using third-party authentication, users are automatically redirected to the Home Page.
+- **Sign-Up Button → Home Page:** After successfully creating an account on the Sign-Up screen by filling out the required information or using third-party authentication, users are automatically redirected to the Home Page.
 
 ![image](https://github.com/user-attachments/assets/c0489fdc-9af0-4746-8feb-37e09ee09bf0)
 
-**Product Selection to Product Detail Navigation**
+### Product Selection to Product Detail Navigation
+
 This flow allows users to explore more details about a specific product after selecting it from the main interface.
 
-- Product Selection → Product Detail Screen: When a user taps on a product card from the Home Page or a product list, they are directed to the Product Detail Screen.
+- **Product Selection → Product Detail Screen:** When a user taps on a product card from the Home Page or a product list, they are directed to the Product Detail Screen.
 
 ![image](https://github.com/user-attachments/assets/cf1b6ab5-8a58-4e61-8d15-d2dcec9694b5)
 
