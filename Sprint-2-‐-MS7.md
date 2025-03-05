@@ -62,6 +62,42 @@ Regarding typography, black (#000000) is used for primary text and headings, whi
 
 ### 2.2. Fonts
 
+The application uses the **Inter** font family, ensuring clarity and readability across different screen sizes. The font is applied consistently throughout the interface to maintain a cohesive and user-friendly experience.  
+
+***
+
+### **Primary Headings**  
+Used for product titles and section titles.  
+- **Font:** Inter  
+- **Weight:** Extra Bold  
+- **Size:** 21px - 24px  
+
+***
+
+### **Subheadings**  
+Applied to location information and smaller titles.  
+- **Font:** Inter  
+- **Weight:** Semi Bold  
+- **Size:** 20px  
+
+***
+
+### **Body Text**  
+Used for descriptions, product details, and instructions.  
+- **Font:** Inter  
+- **Weight:** Regular  
+- **Size:** 12px - 16px  
+
+***
+
+### **Special UI Elements**  
+Includes pricing, discounts, and small annotations.  
+- **Font:** Inter  
+- **Weight:** Bold  
+- **Size:** 14px - 18px  
+
+By following this typography system, the app maintains a modern, clean, and accessible design, enhancing user experience and readability. 
+
 ### 2.3. Icons
 
 ## 3.4. Images and Ilustrations
