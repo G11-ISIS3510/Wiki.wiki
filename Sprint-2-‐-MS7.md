@@ -169,18 +169,20 @@ This flow allows users to explore more details about a specific product after se
 
 ![image](https://github.com/user-attachments/assets/cf1b6ab5-8a58-4e61-8d15-d2dcec9694b5)
 
-**Back Button: Product Detail to Home Page Navigation**
-- When users tap the back button on the Product Detail Screen, they are navigated back to the Home Page or the previous product list. This allows users to continue browsing without losing their place in the app.
+### Back Button: Product Detail to Home Page Navigation
+
+When users tap the back button on the Product Detail Screen, they are navigated back to the Home Page or the previous product list. This allows users to continue browsing without losing their place in the app.
 
 ![image](https://github.com/user-attachments/assets/01fc5d9f-b6b5-4826-b113-e084749a31a7)
 
-**Add to Cart: Product Detail to Cart Summary Navigation**
-When users tap the "Add to Cart" button on the Product Detail Screen, the selected product is added to their cart, and they are redirected to the Cart Summary Screen.
-- The Cart Summary Screen displays all added products, including their name, quantity, price, and total cost. Users can adjust quantities, remove items, or proceed to checkout from this screen.
+### Add to Cart: Product Detail to Cart Summary Navigation
+
+When users tap the "Add to Cart" button on the Product Detail Screen, the selected product is added to their cart, and they are redirected to the Cart Summary Screen. The Cart Summary Screen displays all added products, including their name, quantity, price, and total cost. Users can adjust quantities, remove items, or proceed to checkout from this screen.
 
 ![image](https://github.com/user-attachments/assets/e58861e5-fc9e-4b26-b8ac-dcca12a2b5f6)
 
-**Cart Icon: Navbar to Cart Summary Navigation**
+### Cart Icon: Navbar to Cart Summary Navigation
+
 When users tap the cart icon in the navigation bar, they are taken directly to the Cart Summary Screen, where they can review their selected items.
 This provides quick access to the cart from any section of the app, ensuring a seamless shopping experience.
 
