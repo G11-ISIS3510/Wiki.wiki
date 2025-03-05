@@ -37,3 +37,7 @@ Context-Aware Services (CAS) ensure that the solution dynamically adapts to user
 * **Location-Based Optimization:** The app leverages the user's location to provide real-time suggestions, helping users find the nearest available surplus food options efficiently.
 
 By integrating smart features and CAS functionalities, our solution goes beyond transactional benefits—it fosters a culture of responsible consumption while creating tangible economic and environmental value for Bogotá’s food ecosystem. Users enjoy cost savings and a seamless experience, while businesses optimize resources and reduce waste at the source, collectively contributing to a more sustainable and efficient food system.
+
+## 2. UX/UI Design Details
+
+The functional prototype of the application can be found at the following [link](https://www.figma.com/proto/U3kq5a6pG3LblFl2L9tudz/FoodWaste-Mobile-Design?node-id=1-2&p=f&t=n6CzWlSm4bG2aXBu-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2). Additionally, the complete prototype, without visualization,can be found at the following [link](https://www.figma.com/design/U3kq5a6pG3LblFl2L9tudz/FoodWaste-Mobile-Design?node-id=0-1&p=f&t=TJYMRcYvYmGc1tx3-0). Below are the key details related to the application's graphical interface design.
