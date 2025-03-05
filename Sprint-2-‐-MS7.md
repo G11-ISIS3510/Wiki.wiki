@@ -98,6 +98,12 @@ Includes pricing, discounts, and small annotations.
 
 By following this typography system, the app maintains a modern, clean, and accessible design, enhancing user experience and readability. 
 
-### 2.3. Icons
+### 2.3. Icons, Images and Ilustrations
 
-## 3.4. Images and Ilustrations
+Our application utilizes minimalist, flat-design icons to ensure intuitive navigation. Essential icons such as the shopping cart, home, profile, and upload are easily recognizable, providing a seamless user experience. Additionally, icons for discounts and promotions are highlighted to draw attention, making special offers more visible and engaging.
+
+![image](https://github.com/user-attachments/assets/a67fd652-5b04-48c3-96bf-f60779f901ba)
+
+To complement the interface, we incorporate high-quality images of food products, ensuring users see clear and appealing visuals. Custom illustrations and banners further enhance the storytelling aspect of the app, creating a visually engaging and immersive experience.
+
+![image](https://github.com/user-attachments/assets/11301c00-7ec5-4a57-a2c7-0fcf139253d9)
