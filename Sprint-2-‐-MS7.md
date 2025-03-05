@@ -107,3 +107,24 @@ Our application utilizes minimalist, flat-design icons to ensure intuitive navig
 To complement the interface, we incorporate high-quality images of food products, ensuring users see clear and appealing visuals. Custom illustrations and banners further enhance the storytelling aspect of the app, creating a visually engaging and immersive experience.
 
 ![image](https://github.com/user-attachments/assets/11301c00-7ec5-4a57-a2c7-0fcf139253d9)
+
+### 2.4. UI Prototype
+
+The Figma prototype is designed to deliver an intuitive and efficient user experience, showcasing key screens that enhance navigation and functionality:
+
+* **Home Page** – Displays food categories, nearby stores, and personalized product recommendations.
+* **Product Details** – Provides essential product information, including discounts, descriptions, and purchasing options.
+* **Shopping Cart** – Allows users to review their selections and finalize purchases seamlessly.
+* **Market Page** – Highlights discounts and products nearing expiration, promoting reduced food waste.
+* **Category Detail** – Offers a breakdown of specific product categories with relevant options for easier browsing.
+* **Market Detail** – Presents detailed information about specific markets and their available offerings.
+* **Mystery Boxes** – A special feature that lets users purchase surprise food items at discounted prices.
+* **Business Owner Dashboard** – Empowers sellers to manage listings, track sales, and oversee their business activity.
+* **Upload Product Page** – Streamlines the process for businesses to add new items effortlessly.
+* **User Selection Page** – Guides users in choosing between 'User' and 'Business' roles.
+* **Profile Page** – Displays user account details, settings, and customization options.
+* **Login/Register Page** – The entry point for new and returning users to sign in or create an account.
+* **Scan Page** – Enables users to scan items for quick identification or product uploads.
+* **Successful Page** – Confirms completed purchases or other successful actions within the app.
+
+This structured prototype ensures a seamless and engaging experience, catering to both regular users and business owners.
