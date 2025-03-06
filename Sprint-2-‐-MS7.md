@@ -40,7 +40,7 @@ By integrating smart features and CAS functionalities, our solution goes beyond 
 
 ## 2. UX/UI Design Details
 
-The functional prototype of the application can be found at the following [link](https://www.figma.com/proto/U3kq5a6pG3LblFl2L9tudz/FoodWaste-Mobile-Design?node-id=1-2&p=f&t=n6CzWlSm4bG2aXBu-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2). Additionally, the complete prototype, without visualization,can be found at the following [link](https://www.figma.com/design/U3kq5a6pG3LblFl2L9tudz/FoodWaste-Mobile-Design?node-id=0-1&p=f&t=TJYMRcYvYmGc1tx3-0). Below are the key details related to the application's graphical interface design.
+The functional prototype of the application can be found at the following [link](https://www.figma.com/proto/U3kq5a6pG3LblFl2L9tudz/FoodWaste-Mobile-Design?node-id=118-16999&p=f&t=Cxxqu9AaA5UH1FLE-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=118%3A16999). Additionally, the complete prototype, without visualization, can be found at the following [link](https://www.figma.com/design/U3kq5a6pG3LblFl2L9tudz/FoodWaste-Mobile-Design?node-id=0-1&p=f&t=Cxxqu9AaA5UH1FLE-0). Below are the key details related to the application's graphical interface design.
 
 ### 2.1. Colour Pallete and Its Rationale
 
