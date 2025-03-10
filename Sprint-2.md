@@ -19,3 +19,15 @@ The table of contents associated with the Sprint 2 is presented below. Click on 
 
 # Sprint 2 - Final Deliverable
 
+## 1. Implemented Business Questions
+
+## 2. Analytics Pipeline 
+
+## 3. Architectural Design
+
+## 4. List of Implemented Features
+
+## 5. Ethics Component
+
+
+
