@@ -17,5 +17,5 @@ The table of contents associated with the Sprint 2 is presented below. Click on 
 1. [Micro Sprint 6](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-2-%E2%80%90-MS6)
 2. [Micro Sprint 7](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-2-%E2%80%90-MS7)
 
-
+# Sprint 2 - Final Deliverable
 
