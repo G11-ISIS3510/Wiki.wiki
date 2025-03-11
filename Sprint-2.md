@@ -41,6 +41,22 @@ The table of contents associated with the Sprint 2 is presented below. Click on 
 
 ![image](https://github.com/user-attachments/assets/27404df6-1241-4627-9006-b50a0e4af0f9)
 
+The following diagram represents a structured process for collecting, analyzing, and presenting app data in BiteBack, primarily focused on answering key business questions related to surplus food listing, restaurant popularity, and user interactions with filtering options. The artifact is composed of the following parts.
+
+1. **Data Source:** This layer gathers unstructured data from user interactions within the app. It focuses on key questions such as the average response time for loading the surplus food listing page, the most positively reviewed restaurants, frequently used filters, and the most common food categories listed. This raw data forms the foundation for analyzing user behavior, app performance, and food listing trends.
+
+2. **Ingestion:** The data ingestion process detects and logs user activity, such as lifecycle events on the surplus food page, review submissions, and interactions with filtering components. It categorizes surplus food items based on predefined tags, capturing their frequency and trends. This stage ensures structured data collection for deeper insights into app engagement and restaurant performance.
+
+3. **Integration:** Collected data is mapped to Firebase collections by aligning app interactions with structured fields. This is then sent as JSON-formatted data to an API for further processing, ensuring consistent and structured storage of the app’s interaction data.
+
+4. **Storage:** BiteBack utilizes Firebase Firestore (NoSQL) for data storage, organizing different datasets such as page load times, restaurant reviews, filter usage, and food listings. Firestore allows efficient retrieval of key metrics, supporting scalable analytics and reporting.
+
+5. **Data Computation:** Using Python, Pandas, and FastAPI, the collected data is processed to extract insights. This stage enables trend analysis, such as identifying the most popular restaurants, measuring app response times, and understanding user filtering preferences. These computations provide essential business intelligence to improve app functionality and food accessibility.
+
+6. **Presentation:** The insights are visualized through various data representations. Box plots display trends in page load times, histograms show average restaurant ratings, pie charts illustrate filter usage, and bar graphs highlight common food category listings. These visual tools allow the BiteBack team to make data-driven decisions that enhance user experience and optimize surplus food redistribution.
+
+This pipeline offers a detailed understanding of how users interact with the BiteBack app, helping refine its features, improve performance, and enhance the efficiency of surplus food distribution.
+
 ## 3. Architectural Design
 
 ## 4. List of Implemented Features
