@@ -55,7 +55,9 @@ The following diagram represents a structured process for collecting, analyzing,
 
 6. **Presentation:** The insights are visualized through various data representations. Box plots display trends in page load times, histograms show average restaurant ratings, pie charts illustrate filter usage, and bar graphs highlight common food category listings. These visual tools allow the BiteBack team to make data-driven decisions that enhance user experience and optimize surplus food redistribution.
 
-This pipeline offers a detailed understanding of how users interact with the BiteBack app, helping refine its features, improve performance, and enhance the efficiency of surplus food distribution.
+This pipeline offers a detailed understanding of how users interact with the BiteBack app, helping refine its features, improve performance, and enhance the efficiency of surplus food distribution. The following is the specific process for answering each business question.
+
+### To do - complement with specific details about the implementation
 
 ## 3. Architectural Design
 
