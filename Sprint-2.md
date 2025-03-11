@@ -23,7 +23,7 @@ The table of contents associated with the Sprint 2 is presented below. Click on 
 
 ## 2. Analytics Pipeline 
 
-![Agregar un título](https://github.com/user-attachments/assets/feb022c7-2c38-4f3b-b6a4-7dbadf9369cf)
+![image](https://github.com/user-attachments/assets/27404df6-1241-4627-9006-b50a0e4af0f9)
 
 ## 3. Architectural Design
 
