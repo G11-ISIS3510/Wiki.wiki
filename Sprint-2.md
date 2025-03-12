@@ -171,7 +171,11 @@ Meanwhile, the User collection focuses on user-specific information (e.g., name,
 
 ### 3. Deployment Diagram
 
-![deployment](https://github.com/user-attachments/assets/7f5e2d34-3044-4987-b562-6993621377c7)
+![image](https://github.com/user-attachments/assets/6fad8419-87e0-4b24-b4f5-ce4116f06cff)
+
+Here we describe the different environments that make up the BiteBack app and the way they interact with each other. As we folllow a client-server architecture pattern, a user device will run the BiteBack app having its view, view model and model. The app connect to the Maps Library through the view and with the Firebase library through the model. It is important to say that the communication with the Google Maps Service and the Firebase service is made via https, who works over TCP.
+
+
 
 ## 4. List of Implemented Features
 
