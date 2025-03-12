@@ -151,6 +151,18 @@ The analytics pipeline seamlessly integrates data from the Flutter application, 
 
 ## 3. Architectural Design
 
+### 1. Domain Model
+
+![domain](https://github.com/user-attachments/assets/8fda4496-327b-4bd8-a0a2-08708213e989)
+
+### 2. Firebase Collections
+
+![firebase](https://github.com/user-attachments/assets/ff789e96-c3e0-4987-bd39-12c3305c9b61)
+
+### 3. Deployment Diagram
+
+![deployment](https://github.com/user-attachments/assets/7f5e2d34-3044-4987-b562-6993621377c7)
+
 ## 4. List of Implemented Features
 
 ## 5. Ethics Component
