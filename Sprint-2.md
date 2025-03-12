@@ -75,10 +75,7 @@ The analytics pipeline, built with FastAPI and powered by Firebase Admin and SQL
 
 ### 1. What is the Average Response Time for Loading the Main Surplus Food Listing Page?
 
-**Objective:**  
-Monitor the performance of the surplus food listing page by calculating the average response (or load) time. This metric is crucial for the development team to ensure that the page loads quickly and reliably.
-
-**Process Overview:**
+**Objective:** Monitor the performance of the surplus food listing page by calculating the average response (or load) time. This metric is crucial for the development team to ensure that the page loads quickly and reliably.
 
 - **Data Collection:**  
   - The Flutter app logs each page load event by sending a document to the `homepage_load_time` collection in Firestore.
@@ -92,17 +89,11 @@ Monitor the performance of the surplus food listing page by calculating the aver
 - **Data Storage:**  
   - Processed records are inserted or updated in a PostgreSQL table (modeled as `HomepageLoadInformation` in the analytics pipeline) to support fast querying and historical analysis.
 
-- **Presentation:**  
-  - Aggregated metrics can be visualized in a dashboard (e.g., using PowerBI) to monitor trends and quickly identify any performance issues.
-
 ***
 
 ### 2. What Restaurants and Supermarkets Have Been the Most Liked or Positively Reviewed This Week?
 
-**Objective:**  
-Enhance user experience by showcasing restaurants or supermarkets that have received high positive reviews, tailored to the user’s location.
-
-**Process Overview:**
+**Objective:** Enhance user experience by showcasing restaurants or supermarkets that have received high positive reviews, tailored to the user’s location.
 
 - **Data Collection:**  
   - The Flutter application captures user review interactions and sends data to the `restaurant_reviews` collection in Firestore.
@@ -116,17 +107,11 @@ Enhance user experience by showcasing restaurants or supermarkets that have rece
 - **Data Storage:**  
   - The aggregated data is inserted or updated in the PostgreSQL database using the `RestaurantReviews` model, allowing for efficient querying and trend analysis.
 
-- **Presentation:**  
-  - Results are visualized using dashboards (e.g., bar or pie charts) to display the most liked restaurants and supermarkets, helping users discover highly rated venues in their area.
-
 ***
 
 ### 3. Which Filtering Options Are Most Frequently Used by Users?
 
-**Objective:**  
-Identify the most popular filters within the app to inform enhancements in search functionality and user interface design. Understanding filter usage patterns helps optimize the app by focusing on the most valuable options and possibly removing or refining less-used ones.
-
-**Process Overview:**
+**Objective:** Identify the most popular filters within the app to inform enhancements in search functionality and user interface design. Understanding filter usage patterns helps optimize the app by focusing on the most valuable options and possibly removing or refining less-used ones.
 
 - **Data Collection:**  
   - User interactions with filtering options are recorded by the Flutter application and stored in the `filter_buttons_usage` collection.
@@ -140,17 +125,11 @@ Identify the most popular filters within the app to inform enhancements in searc
 - **Data Storage:**  
   - The processed data is stored in a PostgreSQL table (using the `FilterButtonsUsage` model), which supports quick future queries and trend analysis.
 
-- **Presentation:**  
-  - The analytics results can be displayed on a dashboard (for example, as a pie or bar chart), providing clear insights into the most frequently used filtering options.
-
 ***
 
 ### 4. What Are the Most Common Categories of Surplus Food Items Listed by Restaurants and Supermarkets on the App?
 
-**Objective:**  
-Analyze supply-side trends by determining which food categories are most frequently listed. This insight helps businesses make informed decisions regarding inventory and supply chain management.
-
-**Process Overview:**
+**Objective:** Analyze supply-side trends by determining which food categories are most frequently listed. This insight helps businesses make informed decisions regarding inventory and supply chain management.
 
 - **Data Collection:**  
   - Each surplus food listing event is logged by the Flutter application and sent to the `food_listing` collection in Firestore.
@@ -163,9 +142,6 @@ Analyze supply-side trends by determining which food categories are most frequen
 
 - **Data Storage:**  
   - The aggregated results are stored in a PostgreSQL table (using the `FoodListing` model), ensuring fast access for future analysis and historical tracking.
-
-- **Presentation:**  
-  - Visualizations such as bar graphs (e.g., in PowerBI) are used to display the frequency of each food category, providing actionable insights for inventory management and supply chain decisions.
 
 ***
 
