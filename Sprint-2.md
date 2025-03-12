@@ -165,6 +165,10 @@ We also have a User entity, which includes attributes like name, email, phone nu
 
 ![firebase](https://github.com/user-attachments/assets/ff789e96-c3e0-4987-bd39-12c3305c9b61)
 
+In this schema, we retain the main concepts from the domain model (Business, Product, and User) while leveraging NoSQL’s flexible data structures. For example, within the Business collection, each document can embed a products map keyed by product IDs, allowing businesses to store product details directly. This approach reduces the need for multiple queries and simplifies data retrieval.
+
+Meanwhile, the User collection focuses on user-specific information (e.g., name, email, phone number, earned points, and profile image). The “likes” relationship is omitted because user likes only impact the rating attribute, so there is no need for explicit tracking. Finally, the Product document schema defines attributes such as name, image, discount, expiration_date, and price.
+
 ### 3. Deployment Diagram
 
 ![deployment](https://github.com/user-attachments/assets/7f5e2d34-3044-4987-b562-6993621377c7)
