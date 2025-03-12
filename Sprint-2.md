@@ -181,6 +181,14 @@ The analytics pipeline runs on a cloud-based device (or another device separate 
 
 Finally, another device (which may be the same one if we run the analytics pipeline locally) consumes the information stored in the analytics database and visualizes it using tools like Power BI and Python-based dashboards. In the diagram, we indicate that the communication occurs via TCP because, at the moment, both components are running on the same machine.
 
+### 4. Components Diagram - Flutter
+
+### 5. Components Diagram - Kotlin
+
+### 6. Architectural Patterns - Flutter
+
+### 7. Architectural Patterns - Flutter
+
 ## 4. List of Implemented Features
 
 ## 5. Ethics Component
