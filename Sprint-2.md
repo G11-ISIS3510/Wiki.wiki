@@ -171,15 +171,15 @@ Meanwhile, the User collection focuses on user-specific information (e.g., name,
 
 ### 3. Deployment Diagram
 
-![image](https://github.com/user-attachments/assets/6fad8419-87e0-4b24-b4f5-ce4116f06cff)
+![image](https://github.com/user-attachments/assets/4f28e019-7dc3-436a-b0e9-b740c89ed5e4)
 
 Here, we describe the different environments that make up the BiteBack app and how they interact with each other. Following a client-server architecture pattern, a user’s device runs the BiteBack app, consisting of the view, view model, and model. The app connects to the Maps Library through the view and to the Firebase Library through the model.
 
-It is important to note that communication with Google Maps Services, Firebase Services, and the Authentication Service (provided by Firebase) is conducted via HTTPS, which operates over TCP.
+It is important to note that communication with Google Maps Services is conducted via HTTPS, while the communication with the Firebase Storage Services, and the Authentication Service (provided by Firebase) is conducted via TCP/IP.
 
-The analytics pipeline runs on a cloud-based device (or another device separate from the user’s device) and consumes data stored in Firebase to process and store it in the analytics database, which runs on PostgreSQL. The entire ETL process is implemented using FastAPI and Pandas, where the API orchestrates the extraction of Firestore data and its storage in the analytics database. Since the database, ETL, and API processes run on the same device, they communicate via TCP.
+The analytics pipeline runs on a cloud-based device and consumes data stored in Firebase to process and store it in the analytics database, which runs on PostgreSQL. The entire ETL process is implemented using FastAPI and Pandas, where the API orchestrates the extraction of Firestore data and its storage in the analytics database. Since the database, ETL, and API processes run on the same device, they communicate via TCP.
 
-Finally, another device (which may be the same one if we run the analytics pipeline locally) consumes the information stored in the analytics database and visualizes it using tools like Power BI and Python-based dashboards. In the diagram, we indicate that the communication occurs via TCP because, at the moment, both components are running on the same machine.
+Finally, another device consumes the information stored in the analytics database and visualizes it using tools like Power BI and Python-based dashboards. Tjis communication happens via TCP/IP.
 
 ### 4. Components Diagram - Flutter
 
