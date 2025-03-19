@@ -171,15 +171,13 @@ The User collection is focused on user-specific information, as this information
 
 ### 3. Deployment Diagram
 
-![image](https://github.com/user-attachments/assets/4f28e019-7dc3-436a-b0e9-b740c89ed5e4)
+![ArquiMóviles - Página 1](https://github.com/user-attachments/assets/8275a6fb-686d-4ec5-bebe-027c404c2f99)
 
-Here, we describe the different environments that make up the BiteBack app and how they interact with each other. Following a client-server architecture pattern, a user’s device runs the BiteBack app, consisting of the view, view model, and model. The app connects to the Maps Library through the view and to the Firebase Library through the model.
+Here, we describe the different environments that make up the BiteBack app and how they interact with each other. Following a client-server architecture pattern, a user’s device runs the BiteBack app, consisting of the view, view model, and model. The app connects to the Maps Library through the view and to the Firebase Library through the model. It is important to note that communication with Google Maps Services is conducted via HTTPS, while the communication with the Firebase Storage Services, and the Authentication Service (provided by Firebase) is conducted via TCP/IP.
 
-It is important to note that communication with Google Maps Services is conducted via HTTPS, while the communication with the Firebase Storage Services, and the Authentication Service (provided by Firebase) is conducted via TCP/IP.
+The analytics pipeline runs on a cloud-based device and consumes data stored in Firebase to process and store it in the analytics database, which runs on PostgreSQL. The entire ETL process is implemented using FastAPI, Pandas and NLTK, where the API orchestrates the extraction of Firestore data and its storage in the analytics database. Since the database, ETL, and API processes run on the same device, they communicate via TCP.
 
-The analytics pipeline runs on a cloud-based device and consumes data stored in Firebase to process and store it in the analytics database, which runs on PostgreSQL. The entire ETL process is implemented using FastAPI and Pandas, where the API orchestrates the extraction of Firestore data and its storage in the analytics database. Since the database, ETL, and API processes run on the same device, they communicate via TCP.
-
-Finally, another device consumes the information stored in the analytics database and visualizes it using tools like Power BI and Python-based dashboards. Tjis communication happens via TCP/IP.
+Finally, another device consumes the information stored in the analytics database and visualizes it using Python-based dashboards, this dashborad runs in a application made with the StreamLit framework. This communication happens via TCP/IP.
 
 ### 4. Components Diagram - Flutter
 
