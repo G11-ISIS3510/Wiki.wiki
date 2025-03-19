@@ -185,7 +185,66 @@ Finally, another device consumes the information stored in the analytics databas
 
 ### 6. Architectural Patterns - Flutter
 
-### 7. Architectural Patterns - Flutter
+***
+
+### Repository 
+
+![ArquiMóviles - Página 4](https://github.com/user-attachments/assets/834f74f9-5e67-47f1-b8ee-32ebd154ebde)
+
+The Repository Pattern is a design pattern used to abstract the data access layer of an application, allowing it to separate business logic from the code that accesses data from various sources (such as databases, web services, or APIs). This pattern is composed of three key layers.
+
+1. **Business Logic Layer:** This place is hold by the HomeViewModel, that doesn't care where the product data is coming from. It calls the ProductRepository get the list of products available.
+
+```dart
+Future<void> _loadProducts() async {
+
+  _allProducts = await _productsRepository.getProducts();
+  _filteredProducts = _allProducts;
+  notifyListeners();
+    
+}
+```
+
+2. **Repository layer:** The ProductRepository manages interactions between the business logic and the data source (FirestoreService). It contains the function getProducts that fetchs the products in the FirestoreService.
+
+```dart
+class ProductsRepository {
+
+  final FirebaseFirestore _db = FirebaseFirestore.instance;
+
+  Future<List<Product>> getProducts() async {
+    try{
+      QuerySnapshot querySnapshot = await _db.collection('products').get();
+      return querySnapshot.docs.map((doc) {
+        Map<String, dynamic> data = doc.data() as Map<String, dynamic>;
+        return Product(
+          id: doc.id,
+          name: data['name'],
+          image: data['image'],
+          discount: (data['discount'] as num).toDouble(),
+          description: data['description'],
+          expirationDate: (data['expirationDate'] as Timestamp).toDate(),
+          price: (data['price'] as num).toDouble(),
+          category: data['category'],
+          categoryImage: data['categoryImage'],
+          businessId: data['businessId']);
+      }).toList();
+    }
+    catch (e) {
+      return [];
+    }
+  }
+}
+```
+
+3. **Data access layer:** The FirestoreService directly handles Firestore queries and returns raw data. It’s entirely encapsulated, meaning the rest of the app doesn't know it's using Firestore.
+
+Finally, it is worth mentioning that the business logic layer is consumed by the view for its visualization due to the use of the Model-View-View-Model pattern.
+
+***
+
+
+### 7. Architectural Patterns - Kotlin
 
 ## 4. List of Implemented Features
 
