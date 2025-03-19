@@ -429,27 +429,27 @@ void filterProducts(String query) {
 
 ## 4. List of Implemented Features
 
-### Functionality that use at least one sensor
+### a. Functionality that use at least one sensor
 
 For the functionality that makes use of at least one sensor, we implemented the functionality in which product searches can be carried out by means of the user's voice. That is, the product search bar makes use of the cell phone microphone and translates the content received to carry out the search.
 
-### Functionality that answer type 2 questions
+### b. Functionality that answer type 2 questions
 
 For the functionality that answers type 2 questions we implemented a view in which all the restaurants in the application are listed along with their cumulative overall rating and the rating obtained in the week. In this view it is possible to sort the restaurants by either of the two ratings, which allows us to answer the question of which were the best rated restaurants (both overall and in the last week).
 
-### Functionality that is context aware
+### c. Functionality that is context aware
 
 For context aware functionality we automate the switching between light and dark mode of the application depending on the time of day. That is, the application is automatically rendered in dark mode from 7 pm to 6 am. This function is context aware as it takes into account the system time and favors the usability in low or high light contexts.
 
-### Functionality that is considered as a smart feature
+### d. Functionality that is considered as a smart feature
 
 For the smart feature we decided to implement a restaurant recommendation system based on the user's current location. The application determines the user's location and based on this it recommends nearby restaurants. It is considered a smart feature as it makes use of data to offer better decisions and experience to the user.
 
-### Functionality that allows user authentication
+### e. Functionality that allows user authentication
 
 For the authentication functionality, two views were created, one for registration and one for log in, which allow access using a user created or using the user's google accounts.
 
-### Functionality that uses external services
+### f. Functionality that uses external services
 
 The application has several functionalities that use external services, however, the vast majority of these are based on the use of cloud storage (firestore) for the response and consultation of user requirements. Firestore is used to list the available products, the restaurants, store the information of authenticated users, the application logs, etc.
 
