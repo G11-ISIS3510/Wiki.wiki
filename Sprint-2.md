@@ -239,10 +239,191 @@ class ProductsRepository {
 
 3. **Data access layer:** The FirestoreService directly handles Firestore queries and returns raw data. It’s entirely encapsulated, meaning the rest of the app doesn't know it's using Firestore.
 
-Finally, it is worth mentioning that the business logic layer is consumed by the view for its visualization due to the use of the Model-View-View-Model pattern.
+Finally, it is worth mentioning that the business logic layer is consumed by the view for its visualization due to the use of the Model-View-ViewModel pattern.
 
 ***
 
+### Model-View-ViewModel
+
+![ArquiMóviles - Página 4 (1)](https://github.com/user-attachments/assets/cf72b01a-1c0b-441f-9dc9-c4072cac6266)
+
+The MVVM (Model-View-ViewModel) pattern separates an application into three distinct layers, promoting modularity, testability, and maintainability. It is widely used in UI-based applications to decouple business logic from UI components while facilitating data binding and state management.
+
+1. **Model:** It represents the data layer of the application. In our case it is used to represent the information retrieved from the database, more specifically, in the given example it is used to build and represent Products as objects.
+
+```dart
+class Product {
+
+  final String id;
+  final String category;
+  final String name;
+  final String image;
+  final String categoryImage;
+  final double price;
+  final double discount;
+  final String description;
+  final DateTime expirationDate;
+  final String businessId;
+
+  Product({
+    required this.id,
+    required this.category,
+    required this.name,
+    required this.image,
+    required this.categoryImage,
+    required this.price,
+    required this.discount,
+    required this.description,
+    required this.expirationDate,
+    required this.businessId
+  });
+}
+```
+
+2. **View:** It is in charge of rendering the UI and capturing user interactions. In our application it lists all the Products, the Products close to the user's location and allows to search on them.
+
+```dart
+Widget _buildAllProducts() {
+  return Consumer<HomeViewModel>(
+    builder: (context, viewModel, child) {
+      final List<Product> productsToShow = viewModel.filteredProducts;
+
+      if (productsToShow.isEmpty) {
+        return Center(child: Text("No se encontraron productos."));
+      }
+
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 8),
+            child: Text(
+              viewModel.searchQuery.isNotEmpty || viewModel.selectedCategory.isNotEmpty
+                  ? "Resultados de la búsqueda"
+                  : "Todos los productos",
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+            ),
+          ),
+          SizedBox(height: 8),
+          SingleChildScrollView(
+            scrollDirection: Axis.horizontal,
+            child: Row(
+              children: productsToShow.map((product) {
+                return _productCard(product, context);
+              }).toList(),
+            ),
+          ),
+        ],
+      );
+    },
+  );
+}
+
+Widget _productCard(Product product, BuildContext context) {
+  return GestureDetector(
+    onTap: () {
+      Navigator.push(
+        context,
+        MaterialPageRoute(
+          builder: (context) => ProductDetailScreen(product: product),
+        ),
+      );
+    },
+    child: ClipRRect(
+      borderRadius: BorderRadius.circular(20),
+      child: Container(
+        margin: EdgeInsets.only(right: 10),
+        width: 160,
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(20),
+          color: Colors.white,
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Stack(
+              children: [
+                ClipRRect(
+                  borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+                  child: Image.network(product.image, height: 100, width: 160, fit: BoxFit.cover),
+                ),
+                if (product.discount > 0)
+                  Positioned(
+                    top: 8,
+                    left: 8,
+                    child: Container(
+                      padding: EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                      decoration: BoxDecoration(
+                        color: Colors.red,
+                        borderRadius: BorderRadius.circular(20),
+                      ),
+                      child: Text(
+                        "${product.discount.toInt()}% off",
+                        style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
+                      ),
+                    ),
+                  ),
+              ],
+            ),
+            SizedBox(height: 5),
+            Padding(
+              padding: EdgeInsets.symmetric(horizontal: 8),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(product.name, style: TextStyle(fontWeight: FontWeight.bold)),
+                  Text("\$${product.price.toStringAsFixed(2)}",
+                      style: TextStyle(color: Colors.orange, fontWeight: FontWeight.bold)),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
+}
+```
+
+3. **ViewModel:** It is responsible for handling the status changes reported by the view and preparing the data for display. In our case it responds to queries, groups nearby Products, etc.
+
+```dart
+void _loadNearbyProducts() {
+  if (_location == null) return;
+  const double maxDistance = 5000; 
+  List<Product> nearbyProducts = [];
+
+  for (var restaurant in _allRestaurants) {
+    double distance = Geolocator.distanceBetween(
+      _location!.latitude, 
+      _location!.longitude, 
+      restaurant.latitude, 
+      restaurant.longitude
+    );
+
+    if (distance <= maxDistance) {
+      nearbyProducts.addAll(restaurant.products);
+    }
+  }
+
+  _nearbyProducts = nearbyProducts;
+  notifyListeners();
+}
+
+void filterProducts(String query) {
+    
+  _searchQuery = query; 
+
+  _filteredProducts = _allProducts.where((product) {
+    bool matchesQuery = query.isEmpty || product.name.toLowerCase().contains(query.toLowerCase());
+    bool matchesCategory = _selectedCategory.isEmpty || product.category == _selectedCategory;
+    return matchesQuery && matchesCategory;
+  }).toList();
+
+  notifyListeners(); 
+}
+```
+***
 
 ### 7. Architectural Patterns - Kotlin
 
