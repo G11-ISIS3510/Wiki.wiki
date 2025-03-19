@@ -153,11 +153,11 @@ The analytics pipeline seamlessly integrates data from the Flutter application, 
 
 ### 1. Domain Model
 
-![domain](https://github.com/user-attachments/assets/8fda4496-327b-4bd8-a0a2-08708213e989)
+![image](https://github.com/user-attachments/assets/e8d173eb-f6ff-4d1c-97cb-606d4d753a17)
 
-Here we can see a domain model capturing the primary concepts for our system. The main entity here is Business, which model both restaurants and supermarkets and store identifying information such as its name, location (using latitude and longitude), an overall rating, an image URL, and its operating hours (start and end, or open and close).
+Here we can see a domain model capturing the primary concepts for our system. The main entity here is Business, which model both restaurants and supermarkets and store essential information such as its name, location (using latitude and longitude), address, an overall rating, a representative image and its operating hours (open and close).
 
-A Business can offer a set of Products, each having details like a name, description, an image URL, the discount associated with its surplus nature, an expiration date, a price, and additional tagging attributes that describe its category.
+A Business can offer a set of Products, each having details like a name, description, a representative image, the discount associated with its surplus nature, an expiration date, a price, and additional tagging attributes that describe its category.
 
 We also have a User entity, which includes attributes like name, email, phone number, earned points, and a profile image. A User can purchase multiple Products. Additionally, Users can like or rate different Businesses, forming a many-to-many relationship—meaning a User may rate multiple Businesses, and a Business can be rated by many Users.
 
