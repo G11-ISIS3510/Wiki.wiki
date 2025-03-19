@@ -429,6 +429,18 @@ void filterProducts(String query) {
 
 ## 4. List of Implemented Features
 
+### Functionality that use at least one sensor
+
+### Functionality that answer type 2 questions
+
+### Functionality that is context aware
+
+### Functionality that is considered as a smart feature
+
+### Functionality that allows user authentication
+
+### Functionality that uses external services
+
 ## 5. Ethics Component
 
 
