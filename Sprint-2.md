@@ -621,12 +621,7 @@ class NavigationService {
   }
 }
 ```
-This implementation ensures that:
 
-* A single static instance (_instance) of NavigationService is created.
-* The factory constructor always returns the same instance.
-* The private constructor prevents the creation of multiple instances.
-* The global navigatorKey allows navigation without requiring a BuildContext.
 
 #### Using the Singleton in Widgets
 Any widget in the application can now access the NavigationService without needing BuildContext.
@@ -646,10 +641,6 @@ GestureDetector(
   ),
 )
 ```
-This implementation allows:
-* Simplified navigation calls without requiring access to BuildContext.
-* Centralized handling of navigation logic.
-* Consistency in how navigation actions are executed.
 
 #### Advantages of Using the Singleton Pattern in NavigationService
 1. Centralized Navigation Management.
