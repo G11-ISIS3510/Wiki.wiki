@@ -571,7 +571,7 @@ void filterProducts(String query) {
 ```
 
 ***
-## Singleton Pattern 
+### Singleton Pattern 
 
 ![ArquiMóviles - Página 1](https://github.com/user-attachments/assets/e9f13c62-30ed-4874-ab79-f0b0672f607c)
 
