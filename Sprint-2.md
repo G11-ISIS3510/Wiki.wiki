@@ -323,6 +323,10 @@ Finally, another device consumes the information stored in the analytics databas
 
 ### 4. Components Diagram - Flutter
 
+![DiagramaComponentes](https://github.com/user-attachments/assets/b108373f-1714-4eb6-94b0-cfff48dae774)
+
+In the previous diagram we can take a look at the Componentes Diagram that the Flutter team implemented. In a general term, this diagram allows to visualize the distribution of the **MVVM** pattern architecture that will be implemented. At the bottom the Views are located, some of them interact between each other, such as ProductDetailScreen and HomeScreenView, this is stated because ProductDetailScreen obtains the product information from the HomeScreenView. The Views interact with their respective ViewModel in order to preserve the pattern and obtain the information they need and display it. The ViewModels interact with the Models (Repositories) to obtain information from the data base located in Firebase, the Repositories are responsible to invoke the external services (Firebase), then the data continues to the ViewModels and finally the Views. This separation of concerns allows for better maintainability and testability of the app.
+
 ### 5. Components Diagram - Kotlin
 
 ### 6. Architectural Patterns - Flutter
