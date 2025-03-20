@@ -41,6 +41,8 @@ The table of contents associated with the Sprint 2 is presented below. Click on 
 
 ![analitycs pipeline](https://github.com/user-attachments/assets/d9497c8e-f85a-4660-a61b-aa022b0bd15a)
 For better resolution, visit: [Pipeline Analytics Diagram](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%202/Pipeline%20-%20diagram%20vf.pdf)
+
+
 The following diagram represents a structured process for collecting, analyzing, and presenting app data in BiteBack. This pipeline is designed to answer key business questions related to surplus food listings, restaurant popularity, user interactions with filtering options, search behavior, and category engagement trends. It consists of the following components:
 
 ### 2.1 Data Source
