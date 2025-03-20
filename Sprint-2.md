@@ -565,6 +565,84 @@ void filterProducts(String query) {
   notifyListeners(); 
 }
 ```
+
+***
+## Singleton Pattern 
+The **Singleton pattern** is implemented in the **NavigationService** of the BiteBack mobile app to ensure that all navigation actions are managed through a single instance. This approach prevents multiple instances of the navigation service from being created, which could lead to inconsistent navigation behavior or unnecessary memory usage.
+
+In a multi-screen application, navigation is a critical component that needs to be centrally managed. If every widget instantiated its own navigation service, there would be a risk of multiple conflicting navigation states. By using a Singleton, all navigation requests go through a single shared `NavigationService` instance, ensuring that navigation actions are executed consistently throughout the app.
+
+### Singleton Implementation in the BiteBack Mobile App
+
+#### 1. NavigationService as a Singleton
+The `NavigationService` is implemented as a **Singleton** using Dart's private constructor pattern. This guarantees that only one instance of the navigation service exists throughout the app lifecycle.
+
+```dart
+class NavigationService {
+  static final NavigationService _instance = NavigationService._internal();
+
+  factory NavigationService() {
+    return _instance;
+  }
+
+  NavigationService._internal();
+
+  final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
+
+  Future<dynamic> navigateTo(String routeName, {Object? arguments}) {
+    return navigatorKey.currentState!.pushNamed(routeName, arguments: arguments);
+  }
+
+  void goBack() {
+    return navigatorKey.currentState!.pop();
+  }
+}
+```
+This implementation ensures that:
+
+* A single static instance (_instance) of NavigationService is created.
+* The factory constructor always returns the same instance.
+* The private constructor prevents the creation of multiple instances.
+* The global navigatorKey allows navigation without requiring a BuildContext.
+
+#### Using the Singleton in Widgets
+Any widget in the application can now access the NavigationService without needing BuildContext.
+
+```dart
+GestureDetector(
+  onTap: () {
+    NavigationService().navigateTo('/productDetail', arguments: product);
+  },
+  child: Card(
+    child: Column(
+      children: [
+        Text(product.name),
+        Text("\$${product.price}"),
+      ],
+    ),
+  ),
+)
+```
+This implementation allows:
+* Simplified navigation calls without requiring access to BuildContext.
+* Centralized handling of navigation logic.
+* Consistency in how navigation actions are executed.
+
+#### Advantages of Using the Singleton Pattern in NavigationService
+1. Centralized Navigation Management.
+Ensures all navigation actions are handled consistently throughout the app.
+Reduces code duplication by providing a single access point for navigation.
+2. Prevents Multiple Instances.
+Guarantees that only one NavigationService instance exists.
+Avoids potential navigation state conflicts caused by multiple service instances.
+
+3. Improves Maintainability.
+Keeps navigation logic encapsulated in a single class.
+Allows modifications to be applied globally without affecting multiple widgets.
+4. Optimizes Performance.
+Prevents unnecessary object creation.
+Reduces redundant calls to Navigator.of(context), improving efficiency.
+
 ***
 
 ### 7. Architectural Patterns - Kotlin
