@@ -572,7 +572,26 @@ void filterProducts(String query) {
 
 ***
 ## Singleton Pattern 
-The **Singleton pattern** is implemented in the **NavigationService** of the BiteBack mobile app to ensure that all navigation actions are managed through a single instance. This approach prevents multiple instances of the navigation service from being created, which could lead to inconsistent navigation behavior or unnecessary memory usage.
+
+![ArquiMóviles - Página 1](https://github.com/user-attachments/assets/e9f13c62-30ed-4874-ab79-f0b0672f607c)
+
+**The Singleton Pattern** is a design pattern used to ensure that a class has only one instance throughout the application and provides a global point of access to it. This pattern is commonly used for managing shared resources such as database connections, logging services, and, in this case, navigation handling.  
+
+### **Explanation of the Singleton Pattern in NavigationService**  
+
+The **Singleton Pattern** is implemented in the `NavigationService` class to ensure a single instance manages all navigation operations across the app. This avoids creating multiple instances that could lead to inconsistencies in handling navigation states.  
+
+#### **Diagram Breakdown:**  
+1. **NavigationService (Singleton Instance)**  
+   - Holds a single instance (`_instance`) and a `navigatorKey` used by the `MaterialApp` to handle route navigation.  
+   - Provides `navigateTo(routeName)` to navigate to a screen and `goBack()` to return to the previous screen.  
+
+2. **MainApp (Application Root)**  
+   - Uses `NavigationService().navigatorKey` as the global navigator key, centralizing navigation logic.  
+
+3. **HomeScreen & ProductDetailScreen (Views Using Navigation)**  
+   - **HomeScreen** calls `NavigationService().navigateTo('/productDetail')` to navigate to the product details page.  
+   - **ProductDetailScreen** calls `NavigationService().goBack()` to return to the previous screen.  
 
 In a multi-screen application, navigation is a critical component that needs to be centrally managed. If every widget instantiated its own navigation service, there would be a risk of multiple conflicting navigation states. By using a Singleton, all navigation requests go through a single shared `NavigationService` instance, ensuring that navigation actions are executed consistently throughout the app.
 
