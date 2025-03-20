@@ -39,25 +39,60 @@ The table of contents associated with the Sprint 2 is presented below. Click on 
 
 ## 2. Analytics Pipeline 
 
-![image](https://github.com/user-attachments/assets/27404df6-1241-4627-9006-b50a0e4af0f9)
+![analitycs pipeline](https://github.com/user-attachments/assets/d9497c8e-f85a-4660-a61b-aa022b0bd15a)
+For better resolution, visit: [Pipeline Analytics Diagram](https://github.com/G11-ISIS3510/Wiki/blob/main/Sprint%202/Pipeline%20-%20diagram%20vf.pdf)
+The following diagram represents a structured process for collecting, analyzing, and presenting app data in BiteBack. This pipeline is designed to answer key business questions related to surplus food listings, restaurant popularity, user interactions with filtering options, search behavior, and category engagement trends. It consists of the following components:
 
-The following diagram represents a structured process for collecting, analyzing, and presenting app data in BiteBack, primarily focused on answering key business questions related to surplus food listing, restaurant popularity, and user interactions with filtering options. The artifact is composed of the following parts.
+### 2.1 Data Source
+This layer gathers unstructured data from user interactions within the app, capturing essential insights into user behavior, app performance, and food listing trends. It includes data on page load times, restaurant reviews, filtering preferences, search queries, and product interactions. By collecting this information, the system provides a foundation for understanding which restaurants are most liked, which filters are frequently used, and what food categories users are most interested in exploring.
 
-1. **Data Source:** This layer gathers unstructured data from user interactions within the app. It focuses on key questions such as the average response time for loading the surplus food listing page, the most positively reviewed restaurants, frequently used filters, and the most common food categories listed. This raw data forms the foundation for analyzing user behavior, app performance, and food listing trends.
+### 2.2 Ingestion
+The data ingestion process detects and logs key user activities, ensuring structured data collection for detailed analysis.
 
-2. **Ingestion:** The data ingestion process detects and logs user activity, such as lifecycle events on the surplus food page, review submissions, and interactions with filtering components. It categorizes surplus food items based on predefined tags, capturing their frequency and trends. This stage ensures structured data collection for deeper insights into app engagement and restaurant performance.
+* It monitors lifecycle events on the surplus food listing page, capturing response times from request initiation to full page load.
+* User review submissions are tracked, storing restaurant ratings, comments, and timestamps to identify trends in restaurant popularity.
+* Filtering interactions are recorded to measure which filters users apply most frequently and how they refine their searches.
+* Food item listings from restaurants and supermarkets are categorized based on predefined tags, storing their frequency and tracking emerging food trends.
+* User searches are captured and processed using Natural Language Processing (NLP) techniques to normalize terms and identify frequently searched cuisines or food preferences.
+* Click interactions on food items are logged, linking product selections to their categories and allowing the system to measure engagement across different food types.
+By structuring this diverse set of data sources, the ingestion process enables a comprehensive view of user behavior within the app.
 
-3. **Integration:** Collected data is mapped to Firebase collections by aligning app interactions with structured fields. This is then sent as JSON-formatted data to an API for further processing, ensuring consistent and structured storage of the app’s interaction data.
+### 2.3 Integration
+The collected data is mapped to structured fields within Firebase collections to ensure consistency and ease of processing. User interactions are formatted as JSON objects and transmitted to an API, which organizes them into a structured NoSQL database. This integration ensures that app interactions, such as searches, filter usage, and product clicks, are captured in a unified and scalable manner.
 
-4. **Storage:** BiteBack utilizes Firebase Firestore (NoSQL) for data storage, organizing different datasets such as page load times, restaurant reviews, filter usage, and food listings. Firestore allows efficient retrieval of key metrics, supporting scalable analytics and reporting.
+### 2.4 Storage
+BiteBack uses Firebase Firestore (NoSQL) for scalable and efficient data storage, ensuring fast retrieval and structured organization of user interactions. The database maintains collections for:
 
-5. **Data Computation:** Using Python, Pandas, and FastAPI, the collected data is processed to extract insights. This stage enables trend analysis, such as identifying the most popular restaurants, measuring app response times, and understanding user filtering preferences. These computations provide essential business intelligence to improve app functionality and food accessibility.
+* Homepage load times to analyze app performance.
+* Restaurant reviews to track user satisfaction and rankings.
+* Filter usage data to understand how users refine their searches.
+* Food listings to monitor the availability and popularity of surplus food items.
+* User searches to capture trending cuisines and food preferences.
+* Click interactions to measure user engagement with different food categories.
 
-6. **Presentation:** The insights are visualized through various data representations. Box plots display trends in page load times, histograms show average restaurant ratings, pie charts illustrate filter usage, and bar graphs highlight common food category listings. These visual tools allow the BiteBack team to make data-driven decisions that enhance user experience and optimize surplus food redistribution.
+### 5. Data Computation
+The collected data is processed using Python, Pandas, and FastAPI to generate meaningful insights for business decision-making.
+
+* App performance trends are analyzed by measuring response times and identifying potential performance bottlenecks.
+* Restaurant popularity metrics are computed by aggregating user reviews and calculating average ratings.
+* Filtering behavior and search analytics are processed to determine which food preferences are trending and how users refine their selection criteria.
+* Category popularity scores are calculated using a weighted formula that combines search activity, filter usage, and click interactions.
+* User engagement patterns are analyzed to provide personalized recommendations and optimize surplus food distribution strategies.
+This computational layer transforms raw user interactions into structured business intelligence, allowing the BiteBack team to make data-driven decisions.
+
+### 6. Presentation
+Insights derived from the data computation stage are visualized through interactive dashboards and reports to facilitate decision-making.
+
+* Box plots illustrate trends in page load times and app performance.
+* Bar charts highlight the highest-rated restaurants based on user reviews.
+* Bar charts display the frequency of applied filters to reveal user search behavior.
+* Bar charts present the most frequently searched food categories and terms, normalized through NLP techniques.
+* Bar charts rank the most popular restaurant and supermarket categories based on user engagement scores.
+By presenting these insights in an intuitive format, the dashboard enables real-time monitoring of user trends, app performance, and food listing engagement.
 
 This pipeline offers a detailed understanding of how users interact with the BiteBack app, helping refine its features, improve performance, and enhance the efficiency of surplus food distribution. The following is the specific process for answering each business question.
 
-***
+---
 
 ### Detailed Description of the Analytics Pipeline Processes
 
