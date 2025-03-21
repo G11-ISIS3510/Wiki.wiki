@@ -827,6 +827,7 @@ For the authentication functionality, two views were created, one for registrati
 The application has several functionalities that use external services, however, the vast majority of these are based on the use of cloud storage (firestore) for the response and consultation of user requirements. Firestore is used to list the available products, the restaurants, store the information of authenticated users, the application logs, etc.
 
 ## 5. Ethics Component
+https://youtu.be/4Rrv2Gj6koc
 
 
 
