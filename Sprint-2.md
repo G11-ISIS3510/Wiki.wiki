@@ -664,6 +664,18 @@ Reduces redundant calls to Navigator.of(context), improving efficiency.
 
 ### 7. Architectural Patterns - Kotlin
 
+***
+
+### MVVM (Model-View-ViewModel) Pattern
+
+The MVVM (Model-View-ViewModel) pattern is used to separate concerns in the application. It improves modularity, testability, and maintainability, making it a widely used pattern in modern Android applications.
+
+### Model
+
+The Model layer represents the data of the application, typically retrieved from a database (Firestore in our case). It encapsulates the business logic and exposes data to the ViewModel.
+
+```
+
 ## 4. List of Implemented Features
 
 ### a. Functionality that use at least one sensor
