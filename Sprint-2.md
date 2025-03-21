@@ -674,7 +674,131 @@ The MVVM (Model-View-ViewModel) pattern is used to separate concerns in the appl
 
 The Model layer represents the data of the application, typically retrieved from a database (Firestore in our case). It encapsulates the business logic and exposes data to the ViewModel.
 
+```kotlin
+data class Product(
+    val id: String,
+    val category: String,
+    val name: String,
+    val image: String,
+    val categoryImage: String,
+    val price: Double,
+    val discount: Double,
+    val description: String,
+    val expirationDate: String,
+    val businessId: String
+)
 ```
+
+### View 
+
+The View is responsible for rendering the UI and capturing user interactions. It observes changes in the ViewModel and updates the UI accordingly.
+
+```kotlin
+@Composable
+fun HomeScreen(viewModel: HomeViewModel = viewModel(), navController: NavController) {
+    val products by viewModel.products.collectAsState()
+
+    Column {
+        products.forEach { product ->
+            ProductCard(product = product) {
+                navController.navigate("productDetail/${product.id}")
+            }
+        }
+    }
+}
+```
+
+### ViewModel
+
+The ViewModel acts as a bridge between the View and the Model. It holds the UI logic, handles data transformations, and exposes it to the View in a lifecycle-aware manner.
+
+```kotlin
+class HomeViewModel(private val repository: ProductRepository) : ViewModel() {
+    private val _products = MutableStateFlow<List<Product>>(emptyList())
+    val products: StateFlow<List<Product>> = _products
+
+    init {
+        fetchProducts()
+    }
+
+    private fun fetchProducts() {
+        viewModelScope.launch {
+            _products.value = repository.getProducts()
+        }
+    }
+}
+```
+
+***
+
+### 2. Observer Pattern with StateFlow & MutableStateFlow
+
+The Observer Pattern is implemented using StateFlow and MutableStateFlow, ensuring reactive state management.
+
+- StateFlow allows reactive UI updates, making sure that UI components observe and react to changes in the ViewModel.
+
+- MutableStateFlow is used inside the ViewModel to store and modify state.
+
+```kotlin
+class ProductViewModel(private val repository: ProductRepository) : ViewModel() {
+    private val _product = MutableStateFlow<Product?>(null)
+    val product: StateFlow<Product?> = _product
+
+    fun getProductById(productId: String) {
+        viewModelScope.launch {
+            _product.value = repository.getProductById(productId)
+        }
+    }
+}
+```
+
+### Usage in View
+
+```kotlin
+@Composable
+fun ProductDetailScreen(viewModel: ProductViewModel = viewModel(), productId: String) {
+    LaunchedEffect(productId) {
+        viewModel.getProductById(productId)
+    }
+
+    val product by viewModel.product.collectAsState()
+
+    product?.let {
+        Text(text = it.name)
+    }
+}
+```
+
+Whenever the repository fetches new data, StateFlow ensures the UI updates automatically.
+
+### 3. Factory Pattern in ViewModels
+
+The Factory Pattern is used to instantiate ViewModels that require dependencies, such as repositories.
+
+ViewModels need a repository instance to fetch data. However, Android's default ViewModelProvider does not support constructors with parameters. The Factory Pattern solves this by providing a custom way to instantiate ViewModels.
+
+### Factory Implementation
+
+```kotlin
+class ProductViewModelFactory(private val repository: ProductRepository) : ViewModelProvider.Factory {
+    override fun <T : ViewModel> create(modelClass: Class<T>): T {
+        if (modelClass.isAssignableFrom(ProductViewModel::class.java)) {
+            return ProductViewModel(repository) as T
+        }
+        throw IllegalArgumentException("Unknown ViewModel class")
+    }
+}
+```
+
+### Usage in a View
+
+```kotlin
+val repository = ProductRepository()
+val factory = ProductViewModelFactory(repository)
+val viewModel: ProductViewModel = viewModel(factory = factory)
+```
+
+***
 
 ## 4. List of Implemented Features
 
