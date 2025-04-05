@@ -10,9 +10,9 @@ The following are the storage strategies proposed for the application
 - **Event description:** The user tries to search for a product using voice input while being offline.  
 - **System response:** The system notifies the user that the voice search is unavailable offline and suggests switching to text input.  
 - **Possible antipatterns:** Not providing feedback, leading the user to think the feature is broken.  
-- **Caching and retrieving strategy:** Cache recent homepage results and apply the text search over those products so the user can still explore something.  
-- **Storage type:** Local storage  
-- **Stored data type:** Recent searches, suggested keywords, voice input error logs  
+- **Caching and retrieving strategy:** Cache recent homepage products and apply the text search over those products so the user can still explore something.  
+- **Storage type:** Local storage.
+- **Stored data type:** Recent homepage products, voice input error logs/
 
 ---
 
