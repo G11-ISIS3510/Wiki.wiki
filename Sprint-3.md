@@ -2,7 +2,7 @@
 
 The following are the storage strategies proposed for the application
 
-![image](https://github.com/user-attachments/assets/f1962557-f3eb-4bdc-9de7-d268bb7dabec)
+![image](https://github.com/user-attachments/assets/15d35138-b7f2-4555-b111-d4c1cf3d8402)
 
 # Eventual Connectivity Scenarios
 
