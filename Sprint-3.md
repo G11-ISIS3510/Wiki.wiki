@@ -56,19 +56,24 @@ The following are the storage strategies proposed for the application
 
 # Eventual Connectivity Diagram
 
-### Scenario VC-001: Voice Search without Internet Connection
+### CD-001: Voice Search without Internet Connection
+![EVC001](https://github.com/user-attachments/assets/883b2cf5-e28c-4cac-92e0-64d095e96511)
 
 
-### Scenario VC-002: Viewing Restaurant Ratings without Internet
+### CD-002: Viewing Restaurant Ratings without Internet
+![EVC002](https://github.com/user-attachments/assets/df9c7931-1d8e-451a-9c73-f2d8c601ce48)
 
 
-### Scenario VC-003: Nearby Restaurant Recommendations Offline
+### CD-003: Nearby Restaurant Recommendations Offline
+![EVC003](https://github.com/user-attachments/assets/6a26a57e-04f7-4484-81c5-286826819e5d)
 
 
-### Scenario VC-004: Login/Register Without Connectivity
+### CD-004: Login/Register Without Connectivity
+![EVC004](https://github.com/user-attachments/assets/d325b731-f29f-42fc-bd38-06049139aad8)
 
 
-### Scenario VC-005: Firestore-based Data Access while Offline
+### CD-005: Firestore-based Data Access while Offline
+![EVC005](https://github.com/user-attachments/assets/a5e092d2-31db-40ea-8360-84377067f934)
 
 
 
