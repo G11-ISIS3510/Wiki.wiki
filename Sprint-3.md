@@ -54,21 +54,21 @@ The following are the storage strategies proposed for the application
 - **Storage type:** Firestore's local persistence (IndexedDB / SQLite depending on platform)  
 - **Stored data type:** Products list, restaurants, logs, user preferences, etc.  
 
+# Eventual Connectivity Diagram
+
+### Scenario VC-001: Voice Search without Internet Connection
 
 
+### Scenario VC-002: Viewing Restaurant Ratings without Internet
 
 
+### Scenario VC-003: Nearby Restaurant Recommendations Offline
 
 
+### Scenario VC-004: Login/Register Without Connectivity
 
 
-
-
-
-
-
-
-
+### Scenario VC-005: Firestore-based Data Access while Offline
 
 
 
