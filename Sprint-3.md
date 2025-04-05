@@ -12,7 +12,7 @@ The following are the storage strategies proposed for the application
 - **Possible antipatterns:** Not providing feedback, leading the user to think the feature is broken.  
 - **Caching and retrieving strategy:** Cache recent homepage products and apply the text search over those products so the user can still explore something.  
 - **Storage type:** Local storage.
-- **Stored data type:** Recent homepage products, voice input error logs/
+- **Stored data type:** Recent homepage products, voice input error logs.
 
 ---
 
