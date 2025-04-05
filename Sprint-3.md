@@ -54,7 +54,7 @@ The following are the storage strategies proposed for the application
 - **Storage type:** Firestore's local persistence (IndexedDB / SQLite depending on platform)  
 - **Stored data type:** Products list, restaurants, logs, user preferences, etc.  
 
-# Eventual Connectivity Diagram
+# Eventual Connectivity Diagrams
 
 ### CD-001: Voice Search without Internet Connection
 ![EVC001](https://github.com/user-attachments/assets/883b2cf5-e28c-4cac-92e0-64d095e96511)
