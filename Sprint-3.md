@@ -1,7 +1,58 @@
-# Local Storage Strategy
+# Description
 
-to do
+To do
 
+# Sprint 3 - Final Deliverable
+
+## Implemented Features
+
+### Sprint 2
+
+To do
+
+### Sprint 3
+
+To do
+
+## Implemented Business Questions 
+
+To do
+
+## Eventual Connectivity Strategies
+
+To do
+
+## Local Storage Strategy
+
+To do 
+
+### Kotlin
+
+To do
+
+### Flutter
+
+To do
+
+## Multi-threading/concurrency strategy
+
+### Kotlin
+
+To do
+
+### Flutter
+
+To do
+
+## Caching Strategy
+
+### Kotlin
+
+To do
+
+### Flutter
+
+To do
 
 # Eventual Connectivity Scenarios
 
