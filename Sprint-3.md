@@ -158,7 +158,48 @@ To do
 
 ### Flutter
 
-To do
+The caching strategy involves saving images of restaurants and products using the cached_network_image package, which leverages local storage to keep downloaded images accessible offline. When an image is requested, it checks for a local copy of the restaurant/product image. If available, it serves the cached version, reducing redundant network calls and enhancing load speeds. If a cached copy does not exist, the image is downloaded, displayed, and stored in cache for future use. This setup is optimized for offline accessibility and efficient loading, reducing network usage for frequently requested restaurant/product images. The proposed configuration of the cache handler can be seen as follows.
+
+```dart
+class CustomImageCacheManager {
+    static CacheManager instance = CacheManager(
+        Config(
+            'customImageCache',
+             stalePeriod: const Duration(days: 7),
+             maxNrOfCacheObjects: 100,
+        ),
+    );
+}
+```
+
+the class defined above defines a cache that can store up to 100 images for a maximum of 7 days. Having this, the images are called directly from the views making use of the cache handler, which is in charge of retrieving and storing them in case they are not saved yet. In the following fragment you can see the use of the cache in the card that shows the products.
+
+```dart
+...
+ClipRRect(
+    borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+    child: CachedNetworkImage(
+        imageUrl: product.image,
+        cacheManager: CustomImageCacheManager.instance,
+        height: 100,
+        width: 160,
+        fit: BoxFit.cover,
+        placeholder: (context, url) => const SizedBox(
+            height: 100,
+            width: 160,
+            child: Center(child: CircularProgressIndicator(strokeWidth: 2)),
+        ),
+        errorWidget: (context, url, error) => const SizedBox(
+            height: 100,
+            width: 160,
+            child: Center(child: Icon(Icons.broken_image)),
+        ),
+    ),
+),
+...
+```
+
+This approach significantly improves restaurant/products image loading times, allowing the app to handle high-frequency image requests with reduced latency and less network dependency. Also, it helps the app to keep and show the images even in scenarios without internet connection.
 
 ### Kotlin
 
