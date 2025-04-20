@@ -22,6 +22,16 @@ This sprint emphasizes enhancing the mobile application's robustness by focusing
 
 3. Switch between dark and light mode automatically using the system clock. between 7pm and 6am the application is in dark mode, while the rest of the time it is in light mode.
 
+4. Recommendation of restaurants and products close to the user's location. the application recommends products and restaurants within a range of 5km.
+
+5. Authentication and login either using google credentials, email or cell phone number.
+
+6. Persistence of all application information in a secure and efficient way using non-relational databases in firestore.
+
+7. Listing of all products available in the application using informative and user-friendly cards. 
+
+8. Detailed view of the products highlighting their image, description, time remaining until expiration date, discount and distance to the restaurant
+
 ### Sprint 3
 
 To do
