@@ -54,18 +54,18 @@ To do
 |------------------------|---------------------------------------------------------------|
 | **System Response**    | The system will notify the user to sign-in later with connection via a pop up message. |
 | **Possible Antipatterns** | #1 Blocked Application, #3 Non-informative message |
-| **Caching + Retrieving Strategy** | N/A |
-| **Storage Type**       | N/A |
-| **Stored Data Type**   | N/A |
+| **Caching + Retrieving Strategy** | Not applicable/Not used |
+| **Storage Type**       | Not applicable/Not used |
+| **Stored Data Type**   | Not applicable/Not used |
 | **Rationale**          | Signing in requires real-time server authentication to validate user credentials, making an internet connection essential. To prevent user frustration from unsuccessful attempts, the system promptly informs the user to try again when online. This clear messaging reduces confusion and ensures data security, as caching sign-in credentials without connectivity could risk incomplete authentication and user privacy. |
 
 | **Event Description** | **The user wants to sign in and looses connectivity while the app is checking their credentials** |
 |------------------------|---------------------------------------------------------------|
 | **System Response**    | The system will notify that the internet connection was lost and authentication cannot be performed. |
 | **Possible Antipatterns** | #1 Blocked Application, #3 Non-informative message |
-| **Caching + Retrieving Strategy** | N/A |
-| **Storage Type**       | N/A |
-| **Stored Data Type**   | N/A |
+| **Caching + Retrieving Strategy** | Not applicable/Not used |
+| **Storage Type**       | Not applicable/Not used |
+| **Stored Data Type**   | Not applicable/Not used |
 | **Rationale**          | Signing in requires real-time server authentication to validate user credentials, making an internet connection essential. To prevent user frustration from unsuccessful attempts, the system promptly informs the user to try again when online. This clear messaging reduces confusion and ensures data security, as caching sign-in credentials without connectivity could risk incomplete authentication and user privacy. |
 
 ### 2. Sing Up
@@ -74,9 +74,9 @@ To do
 |------------------------|---------------------------------------------------------------|
 | **System Response**    | The system will notify the user to sign-up later with connection. |
 | **Possible Antipatterns** | #1 Blocked Application, #3 Non-informative message |
-| **Caching + Retrieving Strategy** | N/A |
-| **Storage Type**       | N/A |
-| **Stored Data Type**   | N/A |
+| **Caching + Retrieving Strategy** | Not applicable/Not used |
+| **Storage Type**       | Not applicable/Not used |
+| **Stored Data Type**   | Not applicable/Not used |
 | **Rationale**          | Since sign-up is a one-time action that requires a stable connection to authenticate and save the user’s data, it’s essential that it occurs online. Without internet access, the system avoids caching any data to prevent incomplete or failed sign-up attempts. Instead, it promptly informs the user to retry with an internet connection, which helps avoid confusion and ensures a smooth onboarding process when connectivity is available. |
 
 
