@@ -34,7 +34,7 @@ To do
 
 The following is the general strategy for managing the storage of information relevant to the operation of the application. It should be noted that both information that is stored in external services and information that makes use of the device's local storage are mentioned.
 
-![image](https://github.com/user-attachments/assets/e9575afb-a7ce-4a6b-955b-ca746728133b)
+![image](https://github.com/user-attachments/assets/02c520ad-35e8-4d09-a418-a0d2e7588fd8)
 
 ### Kotlin
 
