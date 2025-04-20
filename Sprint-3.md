@@ -30,7 +30,7 @@ This sprint emphasizes enhancing the mobile application's robustness by focusing
 
 7. Listing of all products available in the application using informative and user-friendly cards. 
 
-8. Detailed view of the products highlighting their image, description, time remaining until expiration date, discount and distance to the restaurant
+8. Detailed view of the products highlighting their image, description, time remaining until expiration date, discount and distance to the restaurant.
 
 ### Sprint 3
 
