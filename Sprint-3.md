@@ -48,7 +48,11 @@ To do
 
 ## Eventual Connectivity Strategies
 
-To do
+### Authentication
+
+### Home Page
+
+### Restaurants Rating and Listing
 
 ## Local Storage Strategy
 
