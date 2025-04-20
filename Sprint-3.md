@@ -16,7 +16,11 @@ This sprint emphasizes enhancing the mobile application's robustness by focusing
 
 ### Sprint 2
 
-To do
+1. Search bar that allows you to search by name within the products available in the application. Allows both text and voice search.
+
+2. List of all the restaurants available in the application along with their weekly and overall rating. In addition to the list you can sort by rating, either weekly or overall, to determine the best restaurants.
+
+3. Switch between dark and light mode automatically using the system clock. between 7pm and 6am the application is in dark mode, while the rest of the time it is in light mode.
 
 ### Sprint 3
 
