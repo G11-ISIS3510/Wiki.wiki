@@ -36,31 +36,33 @@ The following is the general strategy for managing the storage of information re
 
 ![image](https://github.com/user-attachments/assets/02c520ad-35e8-4d09-a418-a0d2e7588fd8)
 
-### Kotlin
-
-To do
-
 ### Flutter
+
+In the Flutter implementation of BiteBack the local storage strategy is implemented using the shared preferences API. SharedPreferences is a simple key-value storage for saving small amounts of data locally on the user's device. It's commonly used for storing user preferences, settings, and other small pieces of persistent data that should be retained across app sessions.
+
+The main application of this strategy is in the search feature for saving the recent searches for products of the user. To do so, the home_viewmodel class define a couple of functions that manage this local storing mechanism. The first one this saveLastSearchResults() that after loading and parsing the SharedPreferences for the app from disk, saves a list of strings, represented a list of each id from the last searched products by the user to persistent storage in the background. We can appreciate the implementation as following:
+
+### Kotlin
 
 To do
 
 ## Multi-threading/concurrency strategy
 
-### Kotlin
+### Flutter
 
 To do
 
-### Flutter
+### Kotlin
 
 To do
 
 ## Caching Strategy
 
-### Kotlin
+### Flutter
 
 To do
 
-### Flutter
+### Kotlin
 
 To do
 
