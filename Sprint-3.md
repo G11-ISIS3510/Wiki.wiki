@@ -40,7 +40,41 @@ The following is the general strategy for managing the storage of information re
 
 In the Flutter implementation of BiteBack the local storage strategy is implemented using the shared preferences API. SharedPreferences is a simple key-value storage for saving small amounts of data locally on the user's device. It's commonly used for storing user preferences, settings, and other small pieces of persistent data that should be retained across app sessions.
 
-The main application of this strategy is in the search feature for saving the recent searches for products of the user. To do so, the home_viewmodel class define a couple of functions that manage this local storing mechanism. The first one this saveLastSearchResults() that after loading and parsing the SharedPreferences for the app from disk, saves a list of strings, represented a list of each id from the last searched products by the user to persistent storage in the background. We can appreciate the implementation as following:
+The main application of this strategy is in the search feature for saving the recent searches for products of the user. To do so, the home_viewmodel class define a couple of functions that manage this local storing mechanism. The first one this saveLastSearchResults() that after loading and parsing the SharedPreferences for the app from disk, saves a list of strings, represented a list of each id from the last searched products by the user to persistent storage in the background. We can appreciate the implementation as following.
+
+```dart
+Future<void> _saveLastSearchResults() async {
+    SharedPreferences prefs = await SharedPreferences.getInstance();
+    List<String> idList = _recentSearchResults.map((product) {
+        return product.id.toString();
+    }).toList();
+    await prefs.setStringList('lastSearchResults', idList);
+}
+```
+
+The second function is the related to loading the last search results from the persistent storage. This instruction retrieves a list of ids belonging to the last searched products and then use the ids to get the associated products by applying a filter on the list that has all the products listed in the application. We can appreciate the implementation as following.
+
+```dart
+Future<void> _loadLastSearchResults() async {
+    SharedPreferences prefs = await SharedPreferences.getInstance();
+    List<String>? idList = prefs.getStringList('lastSearchResults');
+
+    if (idList != null) {
+        _recentSearchResults = idList.map((id) {
+            try {
+                return _allProducts.firstWhere((r) => r.id == id);
+            } 
+            catch (_) {
+                return null; 
+            }
+        }).whereType<Product>().toList();
+    } 
+    else {
+        _recentSearchResults = [];
+    }
+    notifyListeners();
+}
+```
 
 ### Kotlin
 
