@@ -34,7 +34,13 @@ This sprint emphasizes enhancing the mobile application's robustness by focusing
 
 ### Sprint 3
 
-To do
+1. List of products recently searched by the user. It makes use of local storage to maintain the searches and allows the cleaning of the history.
+
+2. Keep the session logged on the device to improve the user experience and add the button to log off the session.
+
+3. Shopping cart for each user, which shows the products added, while allowing to delete them and modify their quantity.
+
+4. Checkout and payment process for products added in the user's shopping cart.
 
 ## Implemented Business Questions 
 
