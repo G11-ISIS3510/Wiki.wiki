@@ -44,7 +44,11 @@ This sprint emphasizes enhancing the mobile application's robustness by focusing
 
 ## Implemented Business Questions 
 
-To do
+Type 1: What is the number of users registered per device model? 
+
+Type 4: Which are the top-selling products weekly?
+
+Type 5: What is the average time users spend browsing before making a purchase?
 
 ## Eventual Connectivity Strategies
 
