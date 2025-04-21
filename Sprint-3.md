@@ -52,33 +52,52 @@ To do
 
 | **Event Description** | **The user wants to sign in but has no internet connection** |
 |------------------------|---------------------------------------------------------------|
-| **System Response**    | The system will notify the user to sign-in later with connection via a pop up message. |
+| **System Response**    | The system will notify the user to sign-in later with connection via a pop up message |
 | **Possible Antipatterns** | #1 Blocked Application, #3 Non-informative message |
 | **Caching + Retrieving Strategy** | Not applicable/Not used |
 | **Storage Type**       | Not applicable/Not used |
 | **Stored Data Type**   | Not applicable/Not used |
-| **Rationale**          | Signing in requires real-time server authentication to validate user credentials, making an internet connection essential. To prevent user frustration from unsuccessful attempts, the system promptly informs the user to try again when online. This clear messaging reduces confusion and ensures data security, as caching sign-in credentials without connectivity could risk incomplete authentication and user privacy. |
+| **Rationale**          | Signing in requires real-time server authentication to validate user credentials, making an internet connection essential. To prevent user frustration from unsuccessful attempts, the system promptly informs the user to try again when online. This clear messaging reduces confusion and ensures data security, as caching sign-in credentials without connectivity could risk incomplete authentication and user privacy |
 
 | **Event Description** | **The user wants to sign in and looses connectivity while the app is checking their credentials** |
 |------------------------|---------------------------------------------------------------|
-| **System Response**    | The system will notify that the internet connection was lost and authentication cannot be performed. |
+| **System Response**    | The system will notify that the internet connection was lost and authentication cannot be performed |
 | **Possible Antipatterns** | #1 Blocked Application, #3 Non-informative message |
 | **Caching + Retrieving Strategy** | Not applicable/Not used |
 | **Storage Type**       | Not applicable/Not used |
 | **Stored Data Type**   | Not applicable/Not used |
-| **Rationale**          | Signing in requires real-time server authentication to validate user credentials, making an internet connection essential. To prevent user frustration from unsuccessful attempts, the system promptly informs the user to try again when online. This clear messaging reduces confusion and ensures data security, as caching sign-in credentials without connectivity could risk incomplete authentication and user privacy. |
+| **Rationale**          | Signing in requires real-time server authentication to validate user credentials, making an internet connection essential. To prevent user frustration from unsuccessful attempts, the system promptly informs the user to try again when online. This clear messaging reduces confusion and ensures data security, as caching sign-in credentials without connectivity could risk incomplete authentication and user privacy |
 
 ### 2. Sing Up
 
 | **Event Description** | **The user wants to sign up but has no internet connection** |
 |------------------------|---------------------------------------------------------------|
-| **System Response**    | The system will notify the user to sign-up later with connection. |
+| **System Response**    | The system will notify the user to sign-up later with connection |
 | **Possible Antipatterns** | #1 Blocked Application, #3 Non-informative message |
 | **Caching + Retrieving Strategy** | Not applicable/Not used |
 | **Storage Type**       | Not applicable/Not used |
 | **Stored Data Type**   | Not applicable/Not used |
-| **Rationale**          | Since sign-up is a one-time action that requires a stable connection to authenticate and save the user’s data, it’s essential that it occurs online. Without internet access, the system avoids caching any data to prevent incomplete or failed sign-up attempts. Instead, it promptly informs the user to retry with an internet connection, which helps avoid confusion and ensures a smooth onboarding process when connectivity is available. |
+| **Rationale**          | Since sign-up is a one-time action that requires a stable connection to authenticate and save the user’s data, it’s essential that it occurs online. Without internet access, the system avoids caching any data to prevent incomplete or failed sign-up attempts. Instead, it promptly informs the user to retry with an internet connection, which helps avoid confusion and ensures a smooth onboarding process when connectivity is available |
 
+### 3. User Information
+
+| **Event Description** | **The user is authenticated within the application and loses internet connection** |
+|------------------------|---------------------------------------------------------------|
+| **System Response**    | The system will keep the user's session and credentials until the user decides to log out |
+| **Possible Antipatterns** | #4 Lost content (lost functionality) |
+| **Caching + Retrieving Strategy** | The information associated with the user's credentials is stored in the firebase cache, along with the keys necessary for the operation of the application|
+| **Storage Type**       | Firebase local cache |
+| **Stored Data Type**   | Not applicable/Not used |
+| **Rationale**          | Since the user is already logged into the device and the necessary validations with the authentication database have already been performed, it is useful and less confusing for the user to keep the session logged in than to log out each time he/she is disconnected. this reduces user logins and improves the user experience. |
+
+| **Event Description** | **The user is looking for nearby restaurants without internet connection** |
+|------------------------|---------------------------------------------------------------|
+| **System Response**    | The system will inform that it cannot access the user's location and therefore cannot recommend nearby restaurants |
+| **Possible Antipatterns** | #2 Stuck progress notification, #3 Non informative messsage |
+| **Caching + Retrieving Strategy** | Not applicable/Not used |
+| **Storage Type**       | Not applicable/Not used |
+| **Stored Data Type**   | Not applicable/Not used |
+| **Rationale**          | Since determining the user's location requires an internet connection, there is no point in recommending nearby restaurants if the user's location cannot be determined. The application informs that without internet it is not possible to determine the location and disables the nearby restaurants section|
 
 ## Local Storage Strategy
 
