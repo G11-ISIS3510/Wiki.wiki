@@ -109,7 +109,7 @@ To do
 | **Possible Antipatterns** | #2 Stuck progress notification, #3 Non informative messsage, #4 Lost content |
 | **Caching + Retrieving Strategy** | The system tries to get the products from the repository, if it is not possible due to the lack of connection, it uses the products stored in the cache of both firebase and flutter. |
 | **Storage Type**       | Flutter Cache and Firebase Local Cache |
-| **Stored Data Type**   | All the information related with the product as a json, the image as a bitmap |
+| **Stored Data Type**   | All the information related with the product as a JSON, the image as a bitmap |
 | **Rationale**          | In order not to damage the user experience, when the connection is lost the user can continue to see the products that were available the last time he was online, so he can continue interacting with the application and make decisions when he recovers the internet connection|
 
 | **Event Description** | **The user try to look at products without internet connection** |
@@ -118,11 +118,30 @@ To do
 | **Possible Antipatterns** | #2 Stuck progress notification, #3 Non informative messsage, #4 Lost content |
 | **Caching + Retrieving Strategy** | The system tries to get the products from the repository, if it is not possible due to the lack of connection, it uses the products stored in the cache of both firebase and flutter. |
 | **Storage Type**       | Flutter Cache and Firebase Local Cache |
-| **Stored Data Type**   | All the information related with the product as a json, the image as a bitmap |
+| **Stored Data Type**   | All the information related with the product as a JSON, the image as a bitmap |
 | **Rationale**          | In order not to damage the user experience, when the user tries to view the products without an internet connection, he will be shown the products that were available the last time he was online, so he can continue interacting with the application and make decisions when he regains internet connection |
 
 
 ### 6. Restaurants Listing
+
+| **Event Description** | **The user is looking at restaurants and loses internet connection** |
+|------------------------|--------------------------------------------------------------------|
+| **System Response**    | The system will continue to display the list of restaurants using the cached information |
+| **Possible Antipatterns** | #2 Stuck progress notification, #3 Non informative message, #4 Lost content |
+| **Caching + Retrieving Strategy** | The system tries to get the restaurants from the repository, if it is not possible due to the lack of connection, it uses the restaurants stored in the cache of both Firebase and Flutter. |
+| **Storage Type**       | Flutter Cache and Firebase Local Cache |
+| **Stored Data Type**   | All the information related with the restaurant as a JSON, the image as a bitmap |
+| **Rationale**          | In order not to damage the user experience, when the connection is lost the user can continue to see the restaurants that were available the last time they were online, so they can keep interacting with the app and make decisions once the internet connection is restored |
+
+| **Event Description** | **The user tries to look at restaurants without internet connection** |
+|------------------------|------------------------------------------------------------------------|
+| **System Response**    | The system will continue to display the list of restaurants using the cached information, also the system will display a message informing the loss of the connection |
+| **Possible Antipatterns** | #2 Stuck progress notification, #3 Non informative message, #4 Lost content |
+| **Caching + Retrieving Strategy** | The system tries to get the restaurants from the repository, if it is not possible due to the lack of connection, it uses the restaurants stored in the cache of both Firebase and Flutter. |
+| **Storage Type**       | Flutter Cache and Firebase Local Cache |
+| **Stored Data Type**   | All the information related with the restaurant as a JSON, the image as a bitmap |
+| **Rationale**          | In order not to damage the user experience, when the user tries to view the restaurants without an internet connection, they will be shown the restaurants that were available the last time they were online, so they can keep interacting with the application and make decisions when the internet connection is restored |
+
 
 ## Local Storage Strategy
 
