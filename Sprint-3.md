@@ -79,7 +79,7 @@ To do
 | **Stored Data Type**   | Not applicable/Not used |
 | **Rationale**          | Since sign-up is a one-time action that requires a stable connection to authenticate and save the user’s data, it’s essential that it occurs online. Without internet access, the system avoids caching any data to prevent incomplete or failed sign-up attempts. Instead, it promptly informs the user to retry with an internet connection, which helps avoid confusion and ensures a smooth onboarding process when connectivity is available |
 
-### 3. User Information
+### 3. User Session
 
 | **Event Description** | **The user is authenticated within the application and loses internet connection** |
 |------------------------|---------------------------------------------------------------|
@@ -90,6 +90,8 @@ To do
 | **Stored Data Type**   | Not applicable/Not used |
 | **Rationale**          | Since the user is already logged into the device and the necessary validations with the authentication database have already been performed, it is useful and less confusing for the user to keep the session logged in than to log out each time he/she is disconnected. this reduces user logins and improves the user experience. |
 
+### 4. Nearby Restaurants and User Location
+
 | **Event Description** | **The user is looking for nearby restaurants without internet connection** |
 |------------------------|---------------------------------------------------------------|
 | **System Response**    | The system will inform that it cannot access the user's location and therefore cannot recommend nearby restaurants |
@@ -98,6 +100,29 @@ To do
 | **Storage Type**       | Not applicable/Not used |
 | **Stored Data Type**   | Not applicable/Not used |
 | **Rationale**          | Since determining the user's location requires an internet connection, there is no point in recommending nearby restaurants if the user's location cannot be determined. The application informs that without internet it is not possible to determine the location and disables the nearby restaurants section|
+
+### 5. Products Listing
+
+| **Event Description** | **The user is looking at products and loses internet connection** |
+|------------------------|---------------------------------------------------------------|
+| **System Response**    | The system will continue to display the list of restaurants using the cached information |
+| **Possible Antipatterns** | #2 Stuck progress notification, #3 Non informative messsage, #4 Lost content |
+| **Caching + Retrieving Strategy** | The system tries to get the products from the repository, if it is not possible due to the lack of connection, it uses the products stored in the cache of both firebase and flutter. |
+| **Storage Type**       | Flutter Cache and Firebase Local Cache |
+| **Stored Data Type**   | All the information related with the product as a json, the image as a bitmap |
+| **Rationale**          | In order not to damage the user experience, when the connection is lost the user can continue to see the products that were available the last time he was online, so he can continue interacting with the application and make decisions when he recovers the internet connection|
+
+| **Event Description** | **The user try to look at products without internet connection** |
+|------------------------|---------------------------------------------------------------|
+| **System Response**    | The system will continue to display the list of restaurants using the cached information, also the system will display a message informing the lost of the connection |
+| **Possible Antipatterns** | #2 Stuck progress notification, #3 Non informative messsage, #4 Lost content |
+| **Caching + Retrieving Strategy** | The system tries to get the products from the repository, if it is not possible due to the lack of connection, it uses the products stored in the cache of both firebase and flutter. |
+| **Storage Type**       | Flutter Cache and Firebase Local Cache |
+| **Stored Data Type**   | All the information related with the product as a json, the image as a bitmap |
+| **Rationale**          | In order not to damage the user experience, when the user tries to view the products without an internet connection, he will be shown the products that were available the last time he was online, so he can continue interacting with the application and make decisions when he regains internet connection |
+
+
+### 6. Restaurants Listing
 
 ## Local Storage Strategy
 
