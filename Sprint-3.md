@@ -351,7 +351,63 @@ Future<void> _loadUserData() async {
 
 ### Kotlin
 
-To do
+The concurrency and multitasking strategy was implemented mainly with Kotlin **Coroutines**, which is a modern and efficient way to handle asynchronous operations in Android without blocking the main thread. We decided to use **Coroutines**, since they allow running code in the background (e.g. network calls like Firebase) without freezing the UI. This strategy is used in all firebase API calls, as it allows the device to load the UI while querying Firebase in the background. One example of where we use coroutines is in the authentication view .
+
+1. We start  using .launch, since this is a coroutine function that starts a task without blocking. Everything that executes inside the { ... } block will run in the background but without the need to switch threads. This function commonly used in the viewmodel of each View that needs Firebase.
+
+```kotlin
+fun registerWithEmail(
+        email: String,
+        password: String,
+        confirmPassword: String,
+        context: Context,
+        navController: NavController
+    ) {
+        viewModelScope.launch {
+            _authState.value = AuthState.Loading
+
+            // Validaciones previas
+            if (password != confirmPassword) {
+                _authState.value = AuthState.Error("Las contraseñas no coinciden.")
+                return@launch
+            }
+
+            if (password.length < 6) {
+                _authState.value = AuthState.Error("La contraseña debe tener al menos 6 caracteres.")
+                return@launch
+            }
+
+            if (!NetworkUtils.isConnected(context)) {
+                _authState.value = AuthState.Error("Se requiere conexión a internet para registrarse.")
+                return@launch
+            }
+
+            // Registro con Firebase
+            val success = authRepository.registerWithEmail(email, password)
+            _authState.value = if (success) {
+                navController.navigate("home")
+                AuthState.Success
+            } else {
+                AuthState.Error("Error al registrar usuario.")
+            }
+        }
+    }
+}
+```
+
+2. The `registerWithEmail` function is a suspending function that attempts to register a new user in Firebase using email and password. This function uses `await()` to wait without blocking the main thread until Firebase responds the query.
+```kotlin
+    suspend fun registerWithEmail(email: String, password: String): Boolean {
+        return try {
+            val result = auth.createUserWithEmailAndPassword(email, password).await() // Use await to dont block main thread.
+            result.user != null 
+        } catch (e: Exception) {
+            false
+        }
+    }
+```
+
+As said before, in most of the views that use the Firebase API call, we use **Coroutines** to avoid blocking the application while bringing the content from outside.
 
 ## Caching Strategy
 
