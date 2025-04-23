@@ -454,11 +454,130 @@ ClipRRect(
 ...
 ```
 
-This approach significantly improves restaurant/products image loading times, allowing the app to handle high-frequency image requests with reduced latency and less network dependency. Also, it helps the app to keep and show the images even in scenarios without internet connection.
+This approach significantly improves restaurant/products image loading times, allowing the app to handle high-frequency image requests with reduced latency and less network dependency. Also, it helps the app to keep and show the images even in scenarios without internet connection. The Room example in our App was developed as follows:
+
+
+
+
 
 ### Kotlin
 
-To do
+For Kotlin, two types of cache were applied, a manual one using Kotlin's Room dependency. **Room** is an Android persistence library of Jetpack that allows us to set up a SQLite database to store Firebase query data in case there is no connection, and integrate with Coroutines and Flow easily.
+
+#### Manual Cache
+1. Create a Room Database:
+```kotlin
+Database(entities = [ProductEntity::class], version = 1)
+abstract class AppDatabase : RoomDatabase() {
+    abstract fun productDao(): ProductDao
+    companion object {
+        @Volatile private var INSTANCE: AppDatabase? = null
+
+        fun getInstance(context: Context): AppDatabase {
+            return INSTANCE ?: synchronized(this) {
+                Room.databaseBuilder(
+                    context.applicationContext,
+                    AppDatabase::class.java,
+                    "biteback_db"
+                ).build().also { INSTANCE = it }
+            }
+        }
+    }
+}
+```
+2. Create the DAO of the cache data:
+```kotlin
+@Dao
+interface ProductDao {
+    @Query("SELECT * FROM products")
+    fun getAllProducts(): Flow<List<ProductEntity>>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertAll(products: List<ProductEntity>)
+
+    @Query("DELETE FROM products")
+    suspend fun clearAll()
+}
+
+```
+3. Use the Room in the Repository of the View:
+```kotlin
+suspend fun fetchAndCacheProducts(): List<ProductWithBusiness> = suspendCoroutine { continuation ->
+        db.collection("business").get().addOnSuccessListener { businesses ->
+            val businessMap = mutableMapOf<String, String>()
+            for (doc in businesses) {
+                businessMap[doc.id] = doc.getString("name") ?: "Desconocido"
+            }
+
+            db.collection("products").get().addOnSuccessListener { products ->
+                val productList = products.map { doc ->
+                    ProductWithBusiness(
+                        businessId = doc.getString("businessId") ?: "",
+                        businessName = businessMap[doc.getString("businessId")] ?: "Desconocido",
+                        category = doc.getString("category") ?: "",
+                        categoryImage = doc.getString("categoryImage") ?: "",
+                        description = doc.getString("description") ?: "",
+                        discount = doc.getDouble("discount") ?: 0.0,
+                        expirationDate = doc.getTimestamp("expirationDate")?.toDate()?.time ?: 0L,
+                        id = doc.id,
+                        image = doc.getString("image") ?: "",
+                        name = doc.getString("name") ?: "",
+                        price = doc.getDouble("price") ?: 0.0
+                    )
+                }
+
+                // Upload Cache from Data Class model to Entity products
+                CoroutineScope(Dispatchers.IO).launch {
+                    localDb.clearAll()
+                    localDb.insertAll(productList.map { it.toEntity() })
+                }
+
+                continuation.resume(productList)
+            }
+        }.addOnFailureListener { continuation.resumeWithException(it) }
+    }
+    // Get Entity products to Data Class model
+    fun getCachedProducts(): Flow<List<ProductWithBusiness>> {
+        return localDb.getAllProducts().map { list -> list.map { it.toDomain() } }
+    }
+```
+4. Use NetworkUtils to decide of use cache or call FireStore. Ecah time that we use FireStore, we update the cache data.
+
+fun fetchProducts() {
+        viewModelScope.launch {
+            val context = getApplication<Application>().applicationContext
+            if (NetworkUtils.isConnected(context)) {
+                // ONLINE: Download the firestore and reload cache
+                val list = repo.fetchAndCacheProducts()
+                _products.value = list
+            } else {
+                // OFFLINE: read data from cache
+                repo.getCachedProducts().collect {
+                    println("Reading cache data from search products ")
+                    _products.value = it
+                }
+            }
+        }
+    }
+```
+As can be seen in the steps implemented above, **the strategy used was Cached on network response**. Since whenever there is a connection, we fetch the data from firebase, and we take the opportunity to update the cache. When the connection fails, we simply use the cache.
+
+#### Firebase automatic Cache
+Firebase contains automatic persistence among its features. Therefore, our application for each of the queries contains the Firebase automatic cache. To activate it, it is done in the `MainActivity.kt` as follows:
+```kotlin
+        super.onCreate(savedInstanceState)
+        FirebaseApp.initializeApp(this) // Init Firebase
+
+        // Enable/Disable Cache configs for firestore
+        val settings = FirebaseFirestoreSettings.Builder()
+            .setPersistenceEnabled(true)
+            .setCacheSizeBytes(FirebaseFirestoreSettings.CACHE_SIZE_UNLIMITED)
+            .build()
+        FirebaseFirestore.getInstance().firestoreSettings = settings
+```
+If you need more information about this way of handling persistence in cache with Firebase, you can consult it at [Official Firebase documentation on offline capabilities](https://firebase.google.com/docs/database/android/offline-capabilities?hl=es-419)
+
+
 
 # Eventual Connectivity Scenarios
 
