@@ -542,7 +542,7 @@ suspend fun fetchAndCacheProducts(): List<ProductWithBusiness> = suspendCoroutin
     }
 ```
 4. Use NetworkUtils to decide of use cache or call FireStore. Ecah time that we use FireStore, we update the cache data.
-
+```kotlin
 fun fetchProducts() {
         viewModelScope.launch {
             val context = getApplication<Application>().applicationContext
@@ -560,6 +560,7 @@ fun fetchProducts() {
         }
     }
 ```
+
 As can be seen in the steps implemented above, **the strategy used was Cached on network response**. Since whenever there is a connection, we fetch the data from firebase, and we take the opportunity to update the cache. When the connection fails, we simply use the cache.
 
 #### Firebase automatic Cache
