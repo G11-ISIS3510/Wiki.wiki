@@ -194,9 +194,91 @@ Future<void> _loadLastSearchResults() async {
 ```
 
 ### Kotlin
+For the Kotlin application, we made use of the Jetpack DataStore functionality. This functionality is responsible for managing persistent data locally on the user's device by storing key-value data asynchronously and securely, something similar to using Android's SharedPreferences. In general DataSotre, allows us to save the user's key interactions without depending on internet connection.
 
-To do
+In our mobile application, we use DataStore in three different ways:
+1. **Search Queries:** Saves and retrieves what the user last typed in a Home search bar.
 
+```val SEARCH_QUERY_KEY = stringPreferencesKey("search_query")```
+
+2. **Recent products:** Saves the last 5 products that the user has recently viewed/interacted with.
+
+```val RECENT_PRODUCTS_KEY = stringPreferencesKey("recent_products")```
+
+3. **Products added to the cart:** Saves a list with the last 5 products that the user has added to his “cart” or purchase intention (Product).
+
+```val MERCAR_PRODUCTS_KEY = stringPreferencesKey("mercar_products")```
+
+In general, only a single persistence file is used in the local device to store the persistence of the above functionalities. In the following code snippet, you can see each of the methods that allow us to use the LocalStorage for the 3 functionalities mentioned above:
+
+```kotlin
+object DataStoreManager  {
+    private const val PREFERENCES_NAME = "search_preferences"
+    private val Context.dataStore by preferencesDataStore(name = PREFERENCES_NAME)
+    // Key for search bar
+    private val SEARCH_QUERY_KEY = stringPreferencesKey("search_query")
+    // Key for recent products
+    private val RECENT_PRODUCTS_KEY = stringPreferencesKey("recent_products")
+    // Key for mercadeo products
+    private val MERCAR_PRODUCTS_KEY = stringPreferencesKey("mercar_products")
+
+
+    suspend fun saveSearchQuery(context: Context, query: String) {
+        context.dataStore.edit { prefs ->
+            prefs[SEARCH_QUERY_KEY] = query
+        }
+    }
+
+    fun getSearchQuery(context: Context): Flow<String> {
+        return context.dataStore.data
+            .map { prefs -> prefs[SEARCH_QUERY_KEY] ?: "" }
+    }
+
+
+    suspend fun addRecentProduct(context: Context, product: ProductWithBusiness) {
+        context.dataStore.edit { prefs ->
+            val currentList = prefs[RECENT_PRODUCTS_KEY]?.let {
+                Json.decodeFromString<List<ProductWithBusiness>>(it)
+            } ?: emptyList()
+
+            val updatedList = listOf(product) + currentList.filter { it.id != product.id }
+            val limitedList = updatedList.take(5)
+
+            prefs[RECENT_PRODUCTS_KEY] = Json.encodeToString(limitedList)
+        }
+    }
+
+    fun getRecentProducts(context: Context): Flow<List<ProductWithBusiness>> {
+        return context.dataStore.data.map { prefs ->
+            prefs[RECENT_PRODUCTS_KEY]?.let {
+                Json.decodeFromString(it)
+            } ?: emptyList()
+        }
+    }
+
+
+    suspend fun mercarProduct(context: Context, product: Product) {
+        context.dataStore.edit { prefs ->
+            val currentList = prefs[MERCAR_PRODUCTS_KEY]?.let {
+                Json.decodeFromString<List<Product>>(it)
+            } ?: emptyList()
+
+            val updatedList = listOf(product) + currentList.filter { it.id != product.id }
+            val limitedList = updatedList.take(5)
+
+            prefs[MERCAR_PRODUCTS_KEY] = Json.encodeToString(limitedList)
+        }
+    }
+
+    fun getMercadosProducts(context: Context): Flow<List<Product>> {
+        return context.dataStore.data.map { prefs ->
+            prefs[MERCAR_PRODUCTS_KEY]?.let {
+                Json.decodeFromString(it)
+            } ?: emptyList()
+        }
+    }
+}
+```
 ## Multi-threading/concurrency strategy
 
 ### Flutter
