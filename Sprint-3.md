@@ -58,7 +58,7 @@ This is a hybrid Type 2 and Type 3 question because it provides insights into us
 
 ## Eventual Connectivity Strategies
 
-### 1. Sing In
+### 1. Sign In
 
 | **Event Description** | **The user wants to sign in but has no internet connection** |
 |------------------------|---------------------------------------------------------------|
@@ -78,7 +78,7 @@ This is a hybrid Type 2 and Type 3 question because it provides insights into us
 | **Stored Data Type**   | Not applicable/Not used |
 | **Rationale**          | Signing in requires real-time server authentication to validate user credentials, making an internet connection essential. To prevent user frustration from unsuccessful attempts, the system promptly informs the user to try again when online. This clear messaging reduces confusion and ensures data security, as caching sign-in credentials without connectivity could risk incomplete authentication and user privacy |
 
-### 2. Sing Up
+### 2. Sign Up
 
 | **Event Description** | **The user wants to sign up but has no internet connection** |
 |------------------------|---------------------------------------------------------------|
@@ -152,6 +152,27 @@ This is a hybrid Type 2 and Type 3 question because it provides insights into us
 | **Stored Data Type**   | All the information related with the restaurant as a JSON, the image as a bitmap |
 | **Rationale**          | In order not to damage the user experience, when the user tries to view the restaurants without an internet connection, they will be shown the restaurants that were available the last time they were online, so they can keep interacting with the application and make decisions when the internet connection is restored |
 
+### 7. Adding Products to the shopping cart
+
+| **Event Description** | **The user tries to add a product to the basket without internet connection** |
+|------------------------|------------------------------------------------------------------------|
+| **System Response**    | The system informs the user that the product will be added once the connection is restored and temporarily queues the action using local persistence. |
+| **Possible Antipatterns** | #2 Stuck action without feedback, #3 Misleading UI state, #4 Duplicate items on retry |
+| **Caching + Retrieving Strategy** | The system saves the product to a local persistent queue (shared_preferences). Once internet is restored, the queued item is added to the basket automatically. |
+| **Storage Type**       | Flutter Shared Preferences |
+| **Stored Data Type**   | The product details encoded as a JSON string |
+| **Rationale**          | To maintain a seamless user experience, especially when connectivity is lost during action, the app provides immediate visual feedback and automatically performs the action when the connection is restored, without requiring user repetition. |
+
+### 8. Payment
+
+| **Event Description** | **The user initiates a payment but loses internet connection during the process** |
+|------------------------|------------------------------------------------------------------------|
+| **System Response**    | The system notifies the user that the payment will be completed automatically when the connection is restored. It suspends the process and retries upon reconnection. |
+| **Possible Antipatterns** | #2 Duplicate transaction risk, #3 Misleading success screen, #4 Lost session tracking |
+| **Caching + Retrieving Strategy** | The system delays the call to finalize the purchase and listens for connectivity restoration to safely complete the transaction using session and cart data already in memory. |
+| **Storage Type**       | In-memory and optionally persisted session info |
+| **Stored Data Type**   | Session duration, cart items, and total cost as structured data |
+| **Rationale**          | Ensures transactional integrity and avoids failed or duplicate payments by deferring finalization logic until stable connectivity returns. It reassures the user and ensures confidence in the reliability of the system. |
 
 ## Local Storage Strategy
 
