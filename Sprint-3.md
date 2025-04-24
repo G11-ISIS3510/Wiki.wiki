@@ -44,11 +44,17 @@ This sprint emphasizes enhancing the mobile application's robustness by focusing
 
 ## Implemented Business Questions 
 
-Type 1: What is the number of users registered per device model? 
+### Type 1: What is the number of users registered per device model? 
 
-Type 4: Which are the top-selling products weekly?
+This is a type 1 question because it focuses on obtaining information associated with the devices on which the application is used, which allows us to identify the coverage being achieved and the distribution of users by platform from a technical point of view.
 
-Type 5: What is the average time users spend browsing before making a purchase?
+### Type 4: Which are the top-selling products weekly?
+
+This is a type 4 question because it is based on collecting information on the most popular products per week, which can be sold to both businesses and analytics companies to establish production patterns and determine consumption trends.
+
+### Type 5: What is the average time users spend browsing before making a purchase?
+
+This is a hybrid Type 2 and Type 3 question because it provides insights into user decision-making and app usability. If users spend too long browsing before making a purchase, it may indicate difficulty in finding the right items. The business can use this information to improve search functionality, recommendations, and UI design to streamline the purchase process.
 
 ## Eventual Connectivity Strategies
 
