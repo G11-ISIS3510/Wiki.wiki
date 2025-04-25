@@ -48,9 +48,21 @@ This sprint emphasizes enhancing the mobile application's robustness by focusing
 
 This is a type 1 question because it focuses on obtaining information associated with the devices on which the application is used, which allows us to identify the coverage being achieved and the distribution of users by platform from a technical point of view.
 
+### Type 2: How long does it take for users to complete a purchase since they add a product to the cart?
+
+This is a Type 2 question because it measures a specific user journey friction point, enabling the business to optimize checkout speed and directly improve conversion rates through UX enhancements.
+
+### Type 2: How many times do users forget to pay for products added to their cart?
+
+This is a Type 2 question because it identifies a specific usability issue in the checkout flow, allowing the business to optimize the process (e.g., with reminders or a simpler payment UI) and directly improve the user experience.
+
 ### Type 4: Which are the top-selling products weekly?
 
 This is a type 4 question because it is based on collecting information on the most popular products per week, which can be sold to both businesses and analytics companies to establish production patterns and determine consumption trends.
+
+### Type 4: What day of the week is the one with most sales?
+
+This is a type 4 question, as it gathers information about the most profitable days. This information may be of interest to the company when creating an advertising campaign.
 
 ### Type 5: What is the average time users spend browsing before making a purchase?
 
