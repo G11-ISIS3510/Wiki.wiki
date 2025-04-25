@@ -616,3 +616,7 @@ Firebase contains automatic persistence among its features. Therefore, our appli
         FirebaseFirestore.getInstance().firestoreSettings = settings
 ```
 If you need more information about this way of handling persistence in cache with Firebase, you can consult it at [Official Firebase documentation on offline capabilities](https://firebase.google.com/docs/database/android/offline-capabilities?hl=es-419)
+
+### Ethics Reflection
+https://www.youtube.com/watch?v=ENkTwWnpxjY
+
