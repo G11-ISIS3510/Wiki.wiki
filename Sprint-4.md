@@ -132,7 +132,121 @@ To do - Per languge
 
 ## Eventual Connectivity Strategies
 
-To do - General
+### 1. Sign In
+
+| **Event Description** | **The user wants to sign in but has no internet connection** |
+|------------------------|---------------------------------------------------------------|
+| **System Response**    | The system will notify the user to sign-in later with connection via a pop up message |
+| **Possible Antipatterns** | #1 Blocked Application, #3 Non-informative message |
+| **Caching + Retrieving Strategy** | Not applicable/Not used |
+| **Storage Type**       | Not applicable/Not used |
+| **Stored Data Type**   | Not applicable/Not used |
+| **Rationale**          | Signing in requires real-time server authentication to validate user credentials, making an internet connection essential. To prevent user frustration from unsuccessful attempts, the system promptly informs the user to try again when online. This clear messaging reduces confusion and ensures data security, as caching sign-in credentials without connectivity could risk incomplete authentication and user privacy |
+
+| **Event Description** | **The user wants to sign in and looses connectivity while the app is checking their credentials** |
+|------------------------|---------------------------------------------------------------|
+| **System Response**    | The system will notify that the internet connection was lost and authentication cannot be performed |
+| **Possible Antipatterns** | #1 Blocked Application, #3 Non-informative message |
+| **Caching + Retrieving Strategy** | Not applicable/Not used |
+| **Storage Type**       | Not applicable/Not used |
+| **Stored Data Type**   | Not applicable/Not used |
+| **Rationale**          | Signing in requires real-time server authentication to validate user credentials, making an internet connection essential. To prevent user frustration from unsuccessful attempts, the system promptly informs the user to try again when online. This clear messaging reduces confusion and ensures data security, as caching sign-in credentials without connectivity could risk incomplete authentication and user privacy |
+
+### 2. Sign Up
+
+| **Event Description** | **The user wants to sign up but has no internet connection** |
+|------------------------|---------------------------------------------------------------|
+| **System Response**    | The system will notify the user to sign-up later with connection |
+| **Possible Antipatterns** | #1 Blocked Application, #3 Non-informative message |
+| **Caching + Retrieving Strategy** | Not applicable/Not used |
+| **Storage Type**       | Not applicable/Not used |
+| **Stored Data Type**   | Not applicable/Not used |
+| **Rationale**          | Since sign-up is a one-time action that requires a stable connection to authenticate and save the user’s data, it’s essential that it occurs online. Without internet access, the system avoids caching any data to prevent incomplete or failed sign-up attempts. Instead, it promptly informs the user to retry with an internet connection, which helps avoid confusion and ensures a smooth onboarding process when connectivity is available |
+
+### 3. User Session
+
+| **Event Description** | **The user is authenticated within the application and loses internet connection** |
+|------------------------|---------------------------------------------------------------|
+| **System Response**    | The system will keep the user's session and credentials until the user decides to log out |
+| **Possible Antipatterns** | #4 Lost content (lost functionality) |
+| **Caching + Retrieving Strategy** | The information associated with the user's credentials is stored in the firebase cache, along with the keys necessary for the operation of the application|
+| **Storage Type**       | Firebase local cache |
+| **Stored Data Type**   | Not applicable/Not used |
+| **Rationale**          | Since the user is already logged into the device and the necessary validations with the authentication database have already been performed, it is useful and less confusing for the user to keep the session logged in than to log out each time he/she is disconnected. this reduces user logins and improves the user experience. |
+
+### 4. Nearby Restaurants and User Location
+
+| **Event Description** | **The user is looking for nearby restaurants without internet connection** |
+|------------------------|---------------------------------------------------------------|
+| **System Response**    | The system will inform that it cannot access the user's location and therefore cannot recommend nearby restaurants |
+| **Possible Antipatterns** | #2 Stuck progress notification, #3 Non informative messsage |
+| **Caching + Retrieving Strategy** | Not applicable/Not used |
+| **Storage Type**       | Not applicable/Not used |
+| **Stored Data Type**   | Not applicable/Not used |
+| **Rationale**          | Since determining the user's location requires an internet connection, there is no point in recommending nearby restaurants if the user's location cannot be determined. The application informs that without internet it is not possible to determine the location and disables the nearby restaurants section|
+
+### 5. Products Listing
+
+| **Event Description** | **The user is looking at products and loses internet connection** |
+|------------------------|---------------------------------------------------------------|
+| **System Response**    | The system will continue to display the list of restaurants using the cached information |
+| **Possible Antipatterns** | #2 Stuck progress notification, #3 Non informative messsage, #4 Lost content |
+| **Caching + Retrieving Strategy** | The system tries to get the products from the repository, if it is not possible due to the lack of connection, it uses the products stored in the cache of both firebase and flutter. |
+| **Storage Type**       | Flutter Cache and Firebase Local Cache |
+| **Stored Data Type**   | All the information related with the product as a JSON, the image as a bitmap |
+| **Rationale**          | In order not to damage the user experience, when the connection is lost the user can continue to see the products that were available the last time he was online, so he can continue interacting with the application and make decisions when he recovers the internet connection|
+
+| **Event Description** | **The user try to look at products without internet connection** |
+|------------------------|---------------------------------------------------------------|
+| **System Response**    | The system will continue to display the list of restaurants using the cached information, also the system will display a message informing the lost of the connection |
+| **Possible Antipatterns** | #2 Stuck progress notification, #3 Non informative messsage, #4 Lost content |
+| **Caching + Retrieving Strategy** | The system tries to get the products from the repository, if it is not possible due to the lack of connection, it uses the products stored in the cache of both firebase and flutter. |
+| **Storage Type**       | Flutter Cache and Firebase Local Cache |
+| **Stored Data Type**   | All the information related with the product as a JSON, the image as a bitmap |
+| **Rationale**          | In order not to damage the user experience, when the user tries to view the products without an internet connection, he will be shown the products that were available the last time he was online, so he can continue interacting with the application and make decisions when he regains internet connection |
+
+
+### 6. Restaurants Listing
+
+| **Event Description** | **The user is looking at restaurants and loses internet connection** |
+|------------------------|--------------------------------------------------------------------|
+| **System Response**    | The system will continue to display the list of restaurants using the cached information |
+| **Possible Antipatterns** | #2 Stuck progress notification, #3 Non informative message, #4 Lost content |
+| **Caching + Retrieving Strategy** | The system tries to get the restaurants from the repository, if it is not possible due to the lack of connection, it uses the restaurants stored in the cache of both Firebase and Flutter. |
+| **Storage Type**       | Flutter Cache and Firebase Local Cache |
+| **Stored Data Type**   | All the information related with the restaurant as a JSON, the image as a bitmap |
+| **Rationale**          | In order not to damage the user experience, when the connection is lost the user can continue to see the restaurants that were available the last time they were online, so they can keep interacting with the app and make decisions once the internet connection is restored |
+
+| **Event Description** | **The user tries to look at restaurants without internet connection** |
+|------------------------|------------------------------------------------------------------------|
+| **System Response**    | The system will continue to display the list of restaurants using the cached information, also the system will display a message informing the loss of the connection |
+| **Possible Antipatterns** | #2 Stuck progress notification, #3 Non informative message, #4 Lost content |
+| **Caching + Retrieving Strategy** | The system tries to get the restaurants from the repository, if it is not possible due to the lack of connection, it uses the restaurants stored in the cache of both Firebase and Flutter. |
+| **Storage Type**       | Flutter Cache and Firebase Local Cache |
+| **Stored Data Type**   | All the information related with the restaurant as a JSON, the image as a bitmap |
+| **Rationale**          | In order not to damage the user experience, when the user tries to view the restaurants without an internet connection, they will be shown the restaurants that were available the last time they were online, so they can keep interacting with the application and make decisions when the internet connection is restored |
+
+### 7. Adding Products to the shopping cart
+
+| **Event Description** | **The user tries to add a product to the basket without internet connection** |
+|------------------------|------------------------------------------------------------------------|
+| **System Response**    | The system informs the user that the product will be added once the connection is restored and temporarily queues the action using local persistence. |
+| **Possible Antipatterns** | #2 Stuck action without feedback, #3 Misleading UI state, #4 Duplicate items on retry |
+| **Caching + Retrieving Strategy** | The system saves the product to a local persistent queue (shared_preferences). Once internet is restored, the queued item is added to the basket automatically. |
+| **Storage Type**       | Flutter Shared Preferences |
+| **Stored Data Type**   | The product details encoded as a JSON string |
+| **Rationale**          | To maintain a seamless user experience, especially when connectivity is lost during action, the app provides immediate visual feedback and automatically performs the action when the connection is restored, without requiring user repetition. |
+
+### 8. Payment
+
+| **Event Description** | **The user initiates a payment but loses internet connection during the process** |
+|------------------------|------------------------------------------------------------------------|
+| **System Response**    | The system notifies the user that the payment will be completed automatically when the connection is restored. It suspends the process and retries upon reconnection. |
+| **Possible Antipatterns** | #2 Duplicate transaction risk, #3 Misleading success screen, #4 Lost session tracking |
+| **Caching + Retrieving Strategy** | The system delays the call to finalize the purchase and listens for connectivity restoration to safely complete the transaction using session and cart data already in memory. |
+| **Storage Type**       | In-memory and optionally persisted session info |
+| **Stored Data Type**   | Session duration, cart items, and total cost as structured data |
+| **Rationale**          | Ensures transactional integrity and avoids failed or duplicate payments by deferring finalization logic until stable connectivity returns. It reassures the user and ensures confidence in the reliability of the system. |
 
 ## Local Storage Strategies
 
