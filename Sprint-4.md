@@ -68,7 +68,39 @@ At its core, Biteback is more than just a platform, it's a movement toward a mor
 
 ### Sprint 2
 
+- **What is the average response time for loading the main surplus food listing page?**
 
+> This is a type 1 question because it focuses on measuring app performance (specifically loading time) using internal telemetry data. It is used solely by the development team to monitor stability and speed rather than being presented to users.
+
+- **What restaurants and supermarkets have been the most liked or positively reviewed this week?**
+
+> This is a type 2 question because it looks to improve the user experience through highlighting in the list the restaurants and supermarkets that gets a lot of likes and positive reviews, these will be shown depending on the area in which the user is located. Consequently, the user will get to know, go or try a restaurant/supermarket that has a great offer. This question's answer is related to the user context by location, it uses the user interactions with a restaurant, uses the system internal information and will help the user find a restaurant/supermarket that he/she might like.
+
+- **Which restaurant or supermarket categories are gaining popularity among users in the last three months?**
+
+> This is a type 2 question because it tracks evolving user preferences over time. By
+analyzing which categories (e.g., vegan restaurants, organic supermarkets) are trending,
+the system can adjust recommendations accordingly. This ensures that users are shown
+options that align with emerging interests, enhancing engagement.
+
+- **Which filtering options are most frequently used by user?**
+
+> This is a type 3, as it examines usage patterns of different filtering options within the app. By identifying the most frequently used filters, businesses can determine which aspects of the search functionality provide the most value to users. These insights help prioritize development efforts, such as improving popular filters or refining the user interface for better accessibility. Conversely, if certain filters are rarely used, the business might consider modifying or removing them to simplify the user experience and reduce interface clutter. The data for this analysis would come from internal tracking of user interactions with filtering features over time.
+
+- **What are the most common categories of surplus food items listed by restaurants and supermarkets on the app**
+
+> This is a type 4 question because it focuses on gathering information about which food catergories are the most commonly listed, information that can be sold to businesses to identify which products are not commonly sold and from this they can make decisions regarding their supply chain and inventory management. In addition, the main source of this information comes from the restaurants and supermarkets, which are the ones that publish or offer in the application.
+
+- **What are the most frequently searched cuisines or food preferences within**
+**the app?**
+
+> This is a Type 4 question because it collects information on user preferences and trends,
+which can be useful for businesses looking to tailor their offerings. By understanding
+which cuisines or food types are in high demand, restaurants and supermarkets can
+adjust their menus or stock accordingly. This data can also be monetized by providing
+insights to businesses that want to align their inventory or promotions with user
+demand. The main source of this information comes from users' search activity within
+the app.
 
 ### Sprint 3
 
