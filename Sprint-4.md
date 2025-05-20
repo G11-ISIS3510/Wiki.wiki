@@ -20,4 +20,19 @@ To do - Features per sprint
 
 To do - Questions per sprint
 
-## 
+## Eventual Connectivity Strategies
+
+To do - General
+
+## Local Storage Strategies
+
+To do - Per language
+
+## Multi-threading/concurrency strategies
+
+To do - Per language
+
+## Caching Strategies
+
+To do - Per languge
+
