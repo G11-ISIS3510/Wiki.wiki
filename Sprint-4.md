@@ -16,6 +16,8 @@ This sprint continues to strengthen the mobile application by focusing on perfor
 
 To do - Features per sprint
 
-## Business Questions
+## Implemented Business Questions
 
 To do - Questions per sprint
+
+## 
