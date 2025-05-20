@@ -64,8 +64,6 @@ At its core, Biteback is more than just a platform, it's a movement toward a mor
 
 3. Product location on map. Displays the location of a product on an interactive map relative to the user’s current position. This feature helps users easily identify how far a product is from them, enabling better decision-making based on proximity and facilitating in-person pickups or faster deliveries.
 
-To do - Features per sprint
-
 ## Implemented Business Questions
 
 To do - Questions per sprint
