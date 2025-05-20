@@ -14,7 +14,13 @@ This sprint continues to strengthen the mobile application by focusing on perfor
 
 ## Value Proposition
 
-To do 
+Biteback connects restaurants and supermarkets with unsold, high-quality food to consumers seeking affordable and sustainable meal options. By offering surplus meals and near-expiration products at reduced prices, the app creates a win-win ecosystem: businesses recover potential losses, consumers save money, and food waste is significantly minimized. Unlike traditional food delivery or discount platforms, Biteback is purpose-built for surplus food and food close to its expiration date, offering specific functionalities that are useful for this type of products and combining classic functionalities of traditional food applications to achieve an excellent user experience.
+
+Our core features empower users to making informed dining decisions. With specifics details about the products offeres and their restaurant or associated business, users can quickly evaluate their options. Our filters allow users to look only at those products that meet their gastronomic needs, while our recommendation system of nearby restaurants allows the user to enjoy excellent products without having to travel far. Additionally, the mistery box removes decision fatigue, offering users an exciting way to explore different products. 
+
+BiteBack implemented business questions demonstrate our commitment to data-driven decisions. By analyzing metrics such as the most popular categories, load times, and interaction patterns, we ensure that the platform evolves to meet user expectations. For example, identifying frequently clicked categories helps us fine-tune recommendations and provide valuable insights to restaurant partners. 
+
+
 
 ## Implemented Features
 
