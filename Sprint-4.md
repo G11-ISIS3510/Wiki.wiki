@@ -66,7 +66,17 @@ At its core, Biteback is more than just a platform, it's a movement toward a mor
 
 ## Implemented Business Questions
 
-To do - Questions per sprint
+### Sprint 2
+
+
+
+### Sprint 3
+
+
+
+### Sprint 4
+
+To do - BQ Sprint 4
 
 ## Micro-optimizations Implemented
 
