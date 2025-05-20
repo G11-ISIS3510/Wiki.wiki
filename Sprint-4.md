@@ -28,6 +28,42 @@ At its core, Biteback is more than just a platform, it's a movement toward a mor
 
 ## Implemented Features
 
+### Sprint 2
+
+1. Search bar that allows you to search by name within the products available in the application. Allows both text and voice search.
+
+2. List of all the restaurants available in the application along with their weekly and overall rating. In addition to the list you can sort by rating, either weekly or overall, to determine the best restaurants.
+
+3. Switch between dark and light mode automatically using the system clock. between 7pm and 6am the application is in dark mode, while the rest of the time it is in light mode.
+
+4. Recommendation of restaurants and products close to the user's location. the application recommends products and restaurants within a range of 5km.
+
+5. Authentication and login either using google credentials, email or cell phone number.
+
+6. Persistence of all application information in a secure and efficient way using non-relational databases in firestore.
+
+7. Listing of all products available in the application using informative and user-friendly cards. 
+
+8. Detailed view of the products highlighting their image, description, time remaining until expiration date, discount and distance to the restaurant.
+
+### Sprint 3
+
+1. List of products recently searched by the user. It makes use of local storage to maintain the searches and allows the cleaning of the history.
+
+2. Keep the session logged on the device to improve the user experience and add the button to log off the session.
+
+3. Shopping cart for each user, which shows the products added, while allowing to delete them and modify their quantity.
+
+4. Checkout and payment process for products added in the user's shopping cart.
+
+### Sprint 4
+
+1. User profile management tool. Enables users to update key personal information, including their profile picture, name, and phone number. Additionally, it provides a view of the user’s accumulated points, enhancing transparency and engagement.
+
+2. Mystery box – Random product selection. Allows users to purchase a randomized selection of 1 to 5 products. This feature is designed to encourage product discovery and create a more engaging and surprising shopping experience, especially during special events.
+
+3. Product location on map. Displays the location of a product on an interactive map relative to the user’s current position. This feature helps users easily identify how far a product is from them, enabling better decision-making based on proximity and facilitating in-person pickups or faster deliveries.
+
 To do - Features per sprint
 
 ## Implemented Business Questions
