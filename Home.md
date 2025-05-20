@@ -10,5 +10,6 @@ The table of contents associated with the project is presented below. To facilit
     1. [Micro Sprint 6](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-2-%E2%80%90-MS6)
     2. [Micro Sprint 7](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-2-%E2%80%90-MS7)
 3. [Sprint 3](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-3)
+4. [Sprint 4](https://github.com/G11-ISIS3510/Wiki/wiki/Sprint-4)
 
  
