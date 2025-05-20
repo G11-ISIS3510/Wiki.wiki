@@ -12,6 +12,10 @@ This sprint continues to strengthen the mobile application by focusing on perfor
 
 # Sprint 4 - Final Deliverable
 
+## Value Proposition
+
+To do 
+
 ## Implemented Features
 
 To do - Features per sprint
@@ -19,6 +23,10 @@ To do - Features per sprint
 ## Implemented Business Questions
 
 To do - Questions per sprint
+
+## Micro-optimizations Implemented
+
+To do - Per languge
 
 ## Eventual Connectivity Strategies
 
@@ -35,4 +43,8 @@ To do - Per language
 ## Caching Strategies
 
 To do - Per languge
+
+## Ethics Video 
+
+To do
 
