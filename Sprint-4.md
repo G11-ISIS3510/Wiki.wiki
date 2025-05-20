@@ -9,3 +9,13 @@ This sprint continues to strengthen the mobile application by focusing on perfor
 3. **Safety and Presentations (MS15):** This stage addresses safety concerns within the application, including a practical lab session. It also includes presentations of Sprint 3, offering a chance to showcase project achievements.
 
 4. **Midterm 2 Week (MS16):** This micro-sprint is reserved for the second midterm exam, providing a checkpoint to solidify the knowledge acquired throughout the sprint.
+
+# Sprint 4 - Final Deliverable
+
+## Implemented Features
+
+To do - Features per sprint
+
+## Business Questions
+
+To do - Questions per sprint
