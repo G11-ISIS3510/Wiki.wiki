@@ -20,7 +20,11 @@ Our core features empower users to making informed dining decisions. With specif
 
 BiteBack implemented business questions demonstrate our commitment to data-driven decisions. By analyzing metrics such as the most popular categories, load times, and interaction patterns, we ensure that the platform evolves to meet user expectations. For example, identifying frequently clicked categories helps us fine-tune recommendations and provide valuable insights to restaurant partners. 
 
+Biteback’s revenue model is designed to ensure both stability and sustainable growth, while promoting a fair ecosystem for supermarkets and restaurants. We don’t charge for listings, we only take a small commission on successful sales, aligning our success with that of our partners. Additionally, Biteback does not use advertising. Our mission is to reduce food waste, and we believe in providing a clean, distraction-free experience for users focused solely on saving good food.
 
+Our technical optimizations enhance user experience and ensure efficient performance. For example, caching strategies, such as storing menu items locally or optimizing image handling with an LRU cache, reduce latency and improve app responsiveness. By minimizing memory usage and network dependency, these micro-optimizations deliver a smoother experience, even on resource-constrained devices. Additionally, features like local storage in the profile screen enhance personalization and reliability, ensuring a consistent user experience even when offline.
+
+At its core, Biteback is more than just a platform, it's a movement toward a more conscious, efficient, and sustainable food system. Every design decision, feature, and business practice is guided by our commitment to reducing food waste without compromising user experience or business value. By seamlessly connecting surplus supply with real-time demand, we help communities make the most of their food resources while empowering users to make choices that are both economical and environmentally responsible. Biteback is not only an app, it’s a smarter way to save food, support local businesses, and shape a more sustainable future.
 
 ## Implemented Features
 
