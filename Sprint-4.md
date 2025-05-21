@@ -248,6 +248,17 @@ To do - Per languge
 | **Stored Data Type**   | Session duration, cart items, and total cost as structured data |
 | **Rationale**          | Ensures transactional integrity and avoids failed or duplicate payments by deferring finalization logic until stable connectivity returns. It reassures the user and ensures confidence in the reliability of the system. |
 
+### 9. Visualization on the map
+
+| **Event Description** | **The user is viewing the location of a product on the map and the internet connection is lost** |
+|------------------------|------------------------------------------------------------------------|
+| **System Response**    | The system maintains the location based on the last coordinates of the user. The map is maintained. |
+| **Possible Antipatterns** | #2. Blank Map |
+| **Caching + Retrieving Strategy** | The system stores the user's last coordinates and marker information on the map. |
+| **Storage Type**       | In-memory and optionally persisted session info |
+| **Stored Data Type**   | The coordinates corresponding to the markers on the map and the information of the displayed map section. |
+| **Rationale**          | Ensures that if the internet is lost while viewing a location, the location is maintained by making use of the user's latest data, allowing them to maintain their experience in the application |
+
 ## Local Storage Strategies
 
 To do - Per language
