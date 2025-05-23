@@ -508,6 +508,67 @@ By offloading these operations from the main thread, we improved both responsive
 
 ### Flutter
 
+Here's a write-up you can use to describe the LRU caching strategy used in the Mystery Box feature, modeled after your shared example:
+
+---
+
+### Caching Strategy for Mystery Box – LRU Cache
+
+The caching strategy for the Mystery Box feature is implemented using a Least Recently Used (LRU) pattern to optimize memory usage and ensure high-priority product data remains accessible. This strategy is handled by the `LruMysteryBoxCache` class, which leverages a `LinkedHashMap` to maintain insertion order and simulate LRU behavior.
+
+This cache stores a limited number of mystery boxes per user. When a new box is cached and the limit (e.g., 100 boxes) is reached, the least recently accessed entry is removed to make space for the new one. This keeps the memory footprint low and ensures that the most relevant data is always readily available.
+
+The implementation of the LRU cache handler can be seen as follows:
+
+```dart
+class LruMysteryBoxCache {
+  static final LruMysteryBoxCache _instance = LruMysteryBoxCache._internal();
+  factory LruMysteryBoxCache() => _instance;
+  LruMysteryBoxCache._internal();
+
+  final int _maxSize = 100; 
+  final LinkedHashMap<String, List<Product>> _cache = LinkedHashMap();
+
+  void cacheBox(String userId, List<Product> products) {
+    if (_cache.containsKey(userId)) {
+      _cache.remove(userId);
+    } else if (_cache.length >= _maxSize) {
+      _cache.remove(_cache.keys.first);
+    }
+    _cache[userId] = List<Product>.from(products);
+  }
+
+  List<Product>? getCachedBox(String userId) {
+    if (!_cache.containsKey(userId)) return null;
+    final products = _cache.remove(userId)!;
+    _cache[userId] = products;
+    return products;
+  }
+
+  void clearCache(String userId) {
+    _cache.remove(userId);
+  }
+
+  bool hasCache(String userId) {
+    return _cache.containsKey(userId);
+  }
+}
+```
+
+This class ensures that the mystery box data remains in memory for quick retrieval while removing the least accessed data when needed.
+
+In the mystery box workflow, once a box is generated via the `MysteryBoxViewModel`, the selected products are saved to the cache using this manager:
+
+```dart
+LruMysteryBoxCache().cacheBox(uid, selectedProducts);
+```
+
+This ensures that even if the user revisits the screen or navigates away and returns, the same mystery box can be quickly retrieved and reloaded, improving user experience and performance.
+
+This caching approach is highly suitable for short-lived but frequently accessed data like temporary cart items or session-specific product bundles and ensures that the application remains performant without exhausting system memory.
+
+
+
 ***
 
 ### Kotlin
