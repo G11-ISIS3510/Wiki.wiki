@@ -329,9 +329,10 @@ The micro-optimizations implemented improved the distribution of workload assign
 
 ### Kotlin
 
-#### **User Profile Information**
+#### **User Profile**
 In Sprint 4, the Kotlin implementation of the local storage strategy was extended to support user profile persistence. This feature enables the application to locally store and retrieve critical user details such as name and phone number using SharedPreferences via a helper class named LocalStorage.
 
+##### Use Cases:
 - Load user profile data (name and phone number) from local storage upon screen initialization.
 - Save updated profile data locally when the user edits their profile, regardless of remote update success.
 
@@ -355,7 +356,50 @@ To implement the local storage strategy in the User Profile feature, the Kotlin 
 
 ### Flutter
 
+***
+
 ### Kotlin
+#### **User Profile**
+
+
+##### Use Cases:
+- Fetching user profile information from Firebase.
+- Uploading a new profile image to remote storage.
+- Updating user information in the backend.
+
+##### Implementation Details
+
+Launching background operations with `viewModelScope.launch`:
+All asynchronous operations in the `UserProfileViewModel` are wrapped inside coroutine scopes using `viewModelScope.launch`. This ensures they are tied to the lifecycle of the ViewModel and automatically canceled if the ViewModel is cleared, avoiding memory leaks.
+
+```kotlin
+viewModelScope.launch {
+    _isLoading.value = true
+    try {
+        val userProfile = repository.loadUserProfile()
+        _user.value = userProfile
+    } catch (e: Exception) {
+        _updateMessage.value = "Error loading profile"
+    } finally {
+        _isLoading.value = false
+    }
+}
+```
+##### Uploading a profile image with concurrency:
+The process of uploading a profile picture is also handled using coroutines to ensure non-blocking execution, allowing the UI to remain responsive during the network operation.
+
+```kotlin
+viewModelScope.launch {
+    _isUploadingImage.value = true
+    try {
+        val imageUrl = repository.uploadProfileImage(imageUri)
+        repository.updateProfile(..., profileImageUrl = imageUrl)
+    } finally {
+        _isUploadingImage.value = false
+    }
+}
+```
+By offloading these operations from the main thread, we improved both responsiveness and stability of the profile screen, especially when dealing with slow uploads or remote failures.
 
 ## Caching Strategies
 
