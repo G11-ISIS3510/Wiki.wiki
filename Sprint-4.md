@@ -196,14 +196,14 @@ The micro-optimizations implemented improved the distribution of workload assign
 #### Load User Profile
 During Sprint 4, we identified a performance bottleneck in the method loadUserProfile() from UserProfileViewModel. This method is executed upon screen initialization to retrieve the user’s profile information. Although it already leveraged coroutines for concurrency, its structure led to redundant local storage access and excessive coroutine overhead.
 
-##### Initial Profiling Analysis
+#### Initial Profiling Analysis
 To detect this, we used the Android Profiler in Android Studio, specifically the CPU profiler with Flame Chart view. We filtered for the function loadUserProfile and observed that its execution lasted approximately 15.04 seconds, as shown in the image below.
 
 <img width="1134" alt="LoadUserProfile -" src="https://github.com/user-attachments/assets/56fb6fe2-7b75-4a70-8bce-fb835116c7a5" />
 
 This long execution time of 15 seconds suggested inefficient handling of local storage reads and unnecessary object creation inside the coroutine block.
 
-##### Optimization Applied
+#### Optimization Applied
 
 To reduce function call overhead, we stored the values retrieved from LocalStorage in local variables once, and reused them instead of calling the same method multiple times. This reduced disk I/O operations and simplified branching.
 
@@ -211,7 +211,7 @@ To reduce function call overhead, we stored the values retrieved from LocalStora
 
 After applying this small but impactful optimization, we ran the Android Profiler again under the same conditions. The new profiling session shows that the execution time of loadUserProfile() dropped to 3.21 seconds.
 
-##### Summary
+#### Summary
 
 By avoiding repeated access to local storage methods and minimizing unnecessary object instantiation within the coroutine, we reduced the execution time of the loadUserProfile() function by nearly 80%, improving app responsiveness and lowering CPU load on startup. This micro-optimization demonstrates how small changes in data access patterns can yield significant performance improvements.
 
