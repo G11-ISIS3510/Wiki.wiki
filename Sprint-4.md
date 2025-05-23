@@ -325,6 +325,8 @@ The micro-optimizations implemented improved the distribution of workload assign
 ## Local Storage Strategies
 ### Flutter
 
+***
+
 ### Kotlin
 
 #### **User Profile Information**
@@ -340,9 +342,14 @@ val tempName: StateFlow<String> = _tempName
 
 private val _tempPhoneNumber = MutableStateFlow(LocalStorage.getUserPhone(context, userEmail))
 val tempPhoneNumber: StateFlow<String> = _tempPhoneNumber
+```
 
 #### Save updated profile data locally:
-
+```kotlin
+LocalStorage.saveUserName(context, userEmail, name)
+LocalStorage.saveUserPhone(context, userEmail, phone)
+```
+To implement the local storage strategy in the User Profile feature, the Kotlin app leverages Android’s `SharedPreferences` through a custom utility class called `LocalStorage`. This class acts as a wrapper that simplifies reading and writing key-value pairs for each user based on their email. Upon initializing the `UserProfileViewModel`, the application retrieves the user's name and phone number directly from local storage using `LocalStorage.getUserName()` and `LocalStorage.getUserPhone()`. When the user updates their profile, these values are saved back to disk using `LocalStorage.saveUserName()` and `saveUserPhone()`. This ensures that the profile information is instantly available for offline usage and survives app restarts, even if remote synchronization with Firebase fails or is delayed. This approach enhances user experience and resilience by minimizing dependency on real-time connectivity.
 
 ## Multi-threading/concurrency strategies
 
