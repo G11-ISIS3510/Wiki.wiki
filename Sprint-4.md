@@ -460,5 +460,4 @@ The above configuration tells Coil to store the image both in memory (for quick 
 
 ## 9. Ethics Video 
 
-To do
-
+https://www.youtube.com/watch?v=-c2vnA9Petk&t=19s
