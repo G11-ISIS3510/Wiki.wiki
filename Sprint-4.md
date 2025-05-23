@@ -215,6 +215,8 @@ After applying this small but impactful optimization, we ran the Android Profile
 
 By avoiding repeated access to local storage methods and minimizing unnecessary object instantiation within the coroutine, we reduced the execution time of the loadUserProfile() function by nearly 80%, improving app responsiveness and lowering CPU load on startup. This micro-optimization demonstrates how small changes in data access patterns can yield significant performance improvements.
 
+Moreover, in the new profiling session, we observed an increase in active threads from 45 to 64, reflecting enhanced parallel task handling and asynchronous execution. This boost in thread usage allowed background tasks to run more independently without congesting the main UI thread, further improving perceived app responsiveness.
+
 ## Eventual Connectivity Strategies
 
 ### 1. Sign In
