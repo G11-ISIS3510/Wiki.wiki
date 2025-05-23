@@ -148,9 +148,27 @@ the app.
 
 While exploring micro-optimization opportunities, we identified several potential improvements. One key change was replacing for-each loops with indexed for loops. This modification enhances performance, as indexed loops are generally faster and more memory-efficient. Given the high number of loop iterations in our codebase, this optimization provides a noticeable improvement in both execution time and memory usage. The following two code fragments show the transformation performed on all the for cycles used in the view model of the application.
 
-code1
+```dart
+void _linkProductsToRestaurants() {
+    for (var restaurant in _allRestaurants) {
+        restaurant.products = _allProducts.where((product) => product.businessId == restaurant.id).toList();
+    }
+    notifyListeners();
+}
+```
 
-code2
+```dart
+void _linkProductsToRestaurants() {
+    for (int i = 0; i < _allRestaurants.length; i++) {
+        final restaurant = _allRestaurants[i];
+        restaurant.products = _allProducts
+        .where((product) => product.businessId == restaurant.id)
+        .toList();
+    }
+    notifyListeners();
+}
+```
+
 
 Also, the following images shows the status of the memory consumed by the application before and after performing the micro-optimizations.
 
