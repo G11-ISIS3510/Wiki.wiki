@@ -335,7 +335,7 @@ In Sprint 4, the Kotlin implementation of the local storage strategy was extende
 - Load user profile data (name and phone number) from local storage upon screen initialization.
 - Save updated profile data locally when the user edits their profile, regardless of remote update success.
 
-#### Load data locally at ViewModel initialization:
+##### Load data locally at ViewModel initialization:
 ```kotlin
 private val _tempName = MutableStateFlow(LocalStorage.getUserName(context, userEmail))
 val tempName: StateFlow<String> = _tempName
@@ -344,7 +344,7 @@ private val _tempPhoneNumber = MutableStateFlow(LocalStorage.getUserPhone(contex
 val tempPhoneNumber: StateFlow<String> = _tempPhoneNumber
 ```
 
-#### Save updated profile data locally:
+##### Save updated profile data locally:
 ```kotlin
 LocalStorage.saveUserName(context, userEmail, name)
 LocalStorage.saveUserPhone(context, userEmail, phone)
