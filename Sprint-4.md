@@ -127,9 +127,6 @@ the app.
 - **What is the number of users per Android version?**
 > This is a type 1 question because it focuses on collecting telemetry data from users' devices to understand the distribution of Android operating system versions among the app's users. This allows the development team to make informed decisions about backward compatibility, OS-specific bug tracking, and future support requirements. The data is strictly internal and used by the development team, not shown to end users.
 
-- **What is the number of users per Android SDK version?**
-> This is a type 1 question because it collects internal telemetry data about the specific Android SDK versions that users are running. This information is useful to monitor adoption of new SDKs, assess technical constraints when introducing new features, and ensure platform compatibility. The output is only relevant to the technical team and not displayed to the end user.
-
 - **Which product pairs are most frequently bought together each week?**
 > This is a type 4 question because it leverages internally collected purchase data to extract patterns in user buying behavior. These insights can be monetized by informing cross-selling strategies or offering targeted promotions, and potentially shared with third-party vendors for business intelligence purposes. The question is not focused on user experience directly but rather on the business opportunities that arise from aggregate user data.
 
@@ -138,6 +135,9 @@ the app.
 
 - **What product categories have the highest click-to-purchase ratio?**  
 > This is a Type 2 question because it identifies mismatches between user interest and actual purchases. By analyzing which product categories are frequently clicked but rarely purchased, businesses can uncover potential issues in pricing, product presentation, or checkout flow. Addressing these gaps can improve conversion rates and enhance user experience. The data comes from the comparison of click events and purchase records within the app.
+
+- **What is the number of users per Android SDK version?**
+> This is a type 1 question because it collects internal telemetry data about the specific Android SDK versions that users are running. This information is useful to monitor adoption of new SDKs, assess technical constraints when introducing new features, and ensure platform compatibility. The output is only relevant to the technical team and not displayed to the end user.
 
 - **Which pairs of product categories are most frequently purchased together?**  
 > This is a Type 4 question because it provides insights into co-purchasing behavior that can support product bundling, cross-promotion, and inventory planning. By understanding which category combinations appear most often in purchases, businesses can create targeted marketing strategies and recommend relevant product combos. This information is valuable for both internal decision-making and potential monetization via business reports.
