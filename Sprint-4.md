@@ -198,6 +198,30 @@ Widget _buildHeader() {
 
 Similarly, several unchanging widgets were defined as constant widgets and microtask was implemented to handle asynchronous calls, thus ensuring that components are rendered only when they are ready and that unchanging components are not rendered again, as evidenced in the following code snippets.
 
+```dart
+ScaffoldMessenger.of(context).showSnackBar(
+    const SnackBar(
+        content: Text("Conexión recuperada"),
+        backgroundColor: Colors.green,
+        duration: Duration(seconds: 2),
+    ),
+);
+viewModel.wasPreviouslyOffline = false;
+```
+
+```dart
+Future.microtask(() {
+    ScaffoldMessenger.of(context).showSnackBar(
+    const SnackBar(
+        content: Text("Conexión recuperada"),
+        backgroundColor: Colors.green,
+        duration: Duration(seconds: 2),
+        ),
+    );
+viewModel.wasPreviouslyOffline = false;
+});
+
+```
 
 ***
 
