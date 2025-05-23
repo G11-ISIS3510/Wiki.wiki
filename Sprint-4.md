@@ -169,8 +169,11 @@ void _linkProductsToRestaurants() {
 }
 ```
 
-
 Also, the following images shows the status of the memory consumed by the application before and after performing the micro-optimizations.
+
+![BEFORE](https://github.com/user-attachments/assets/9b981b1b-75d1-43cb-a07f-9e1e27c0ba59)
+
+![AFTER](https://github.com/user-attachments/assets/1c4d633b-de9a-4309-ac21-fa4ea06fd364)
 
 ***
 
