@@ -405,7 +405,34 @@ By offloading these operations from the main thread, we improved both responsive
 
 ### Flutter
 
+***
+
 ### Kotlin
+#### **User Profile**
+
+##### Use Cases:
+- Displaying the user's profile image with minimal loading time.
+- Avoiding repeated downloads of the same profile image.
+- Supporting offline access to previously fetched profile pictures.
+
+##### Implementation Details
+#### Load image with caching using Coil's `AsyncImage`:
+```kotlin
+AsyncImage(
+    model = ImageRequest.Builder(LocalContext.current)
+        .data(user.profileImageUrl)
+        .crossfade(true)
+        .diskCachePolicy(CachePolicy.ENABLED) // Ensures persistent disk caching
+        .memoryCachePolicy(CachePolicy.ENABLED) // Enables in-memory cache
+        .build(),
+    contentDescription = "Profile Picture",
+    modifier = Modifier
+        .size(100.dp)
+        .clip(CircleShape)
+)
+```
+The above configuration tells Coil to store the image both in memory (for quick access during the session) and on disk (to survive app restarts). When the user reopens the profile view, Coil checks the cache first, drastically improving perceived performance. This approach is aligned with Android best practices for image handling and delivers a more responsive experience without requiring manual cache management logic.
+
 
 ## Ethics Video 
 
