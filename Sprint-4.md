@@ -508,12 +508,6 @@ By offloading these operations from the main thread, we improved both responsive
 
 ### Flutter
 
-Here's a write-up you can use to describe the LRU caching strategy used in the Mystery Box feature, modeled after your shared example:
-
----
-
-### Caching Strategy for Mystery Box – LRU Cache
-
 The caching strategy for the Mystery Box feature is implemented using a Least Recently Used (LRU) pattern to optimize memory usage and ensure high-priority product data remains accessible. This strategy is handled by the `LruMysteryBoxCache` class, which leverages a `LinkedHashMap` to maintain insertion order and simulate LRU behavior.
 
 This cache stores a limited number of mystery boxes per user. When a new box is cached and the limit (e.g., 100 boxes) is reached, the least recently accessed entry is removed to make space for the new one. This keeps the memory footprint low and ensures that the most relevant data is always readily available.
