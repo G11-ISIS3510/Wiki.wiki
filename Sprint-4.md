@@ -482,6 +482,7 @@ To implement the local storage strategy in the User Profile feature, the Kotlin 
 ### Flutter
 
 The Flutter application uses Future and await as its multithreading/concurrency strategy. Future and await allows the app to continue its main process (or threat) while another porcess happens simultaneously. In other words, the app continue while it waits for the response of a call or another processing. The use of these operators takes place in various parts of the code, especially where database accesses are performed or external services such as authentication and location are used. As an example, the following code fragment shows how await is used to wait for the response from the api, while marking the return type as Future.
+
 ```dart
 static Future<String> getAddressFromCoordinates(Position position) async {
     try { 
@@ -499,7 +500,9 @@ static Future<String> getAddressFromCoordinates(Position position) async {
         return "No hay conexión a internet.";
     }
 }```
+
 Similarly, in the following code fragment, Future.wait is used to execute the two data loading processes, wait for their execution to finish and, once the necessary data is available, continue with the main execution thread.
+
 ```dart
 Future<void> _loadUserData() async {
 
@@ -541,8 +544,6 @@ Future<void> _loadUserData() async {
     }
 }
 ```
-
-
 
 In the Flutter implementation of BiteBack, the multithreading strategy is also implemented using Dart isolates. Isolates are Dart's mechanism for running code concurrently, in separate memory heaps, allowing for parallel execution without shared state. This is particularly useful for performing CPU-intensive operations or expensive computations without blocking the main UI thread.
 
