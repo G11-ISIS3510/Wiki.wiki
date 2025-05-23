@@ -499,7 +499,8 @@ static Future<String> getAddressFromCoordinates(Position position) async {
     catch (e) {
         return "No hay conexión a internet.";
     }
-}```
+}
+```
 
 Similarly, in the following code fragment, Future.wait is used to execute the two data loading processes, wait for their execution to finish and, once the necessary data is available, continue with the main execution thread.
 
