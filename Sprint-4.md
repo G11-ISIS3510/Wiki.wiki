@@ -423,7 +423,70 @@ To implement the local storage strategy in the User Profile feature, the Kotlin 
 
 ### Flutter
 
-In the Flutter implementation of BiteBack, the **multithreading strategy** is implemented using **Dart isolates**. Isolates are Dart's mechanism for running code concurrently, in separate memory heaps, allowing for parallel execution without shared state. This is particularly useful for performing CPU-intensive operations or expensive computations without blocking the main UI thread.
+The Flutter application uses Future and await as its multithreading/concurrency strategy. Future and await allows the app to continue its main process (or threat) while another porcess happens simultaneously. In other words, the app continue while it waits for the response of a call or another processing. The use of these operators takes place in various parts of the code, especially where database accesses are performed or external services such as authentication and location are used. As an example, the following code fragment shows how await is used to wait for the response from the api, while marking the return type as Future.
+```dart
+static Future<String> getAddressFromCoordinates(Position position) async {
+    try { 
+        List<Placemark> placemarks = await placemarkFromCoordinates(position.latitude, position.longitude);
+      
+        if (placemarks.isNotEmpty) {
+            Placemark place = placemarks.first;
+            return "${place.street}, ${place.locality}, ${place.country}";
+        } 
+        else {
+            return "Dirección no encontrada";
+        }
+    } 
+    catch (e) {
+        return "No hay conexión a internet.";
+    }
+}```
+Similarly, in the following code fragment, Future.wait is used to execute the two data loading processes, wait for their execution to finish and, once the necessary data is available, continue with the main execution thread.
+```dart
+Future<void> _loadUserData() async {
+
+    User? user = FirebaseAuth.instance.currentUser;
+    if (user != null) {
+        _userName = user.displayName ?? user.email ?? "Usuario";
+    }
+
+    _isOffline = !(await hasConnection());
+
+    if (_isOffline) {
+        _address = "Ubicación no disponible debido a la falta de conexión a internet.";
+    } 
+    else {
+        try {
+            Position? position = await LocationService.getCurrentPosition();
+            if (position != null) {
+                _location = UserLocation(latitude: position.latitude, longitude: position.longitude);
+                _address = await LocationService.getAddressFromCoordinates(position);
+            } 
+            else {
+                _address = "No se pudo obtener la ubicación.";
+            }
+        } 
+        catch (e) {
+            _address = "No se pudo obtener la ubicación: $e";
+        }
+    }    
+
+    notifyListeners();
+
+    await Future.wait([_loadRestaurants(), _loadProducts()]);
+    _linkProductsToRestaurants();
+    _loadNearbyProducts();
+
+    if (!_isOffline) {
+        await _cacheRestaurants();
+        await _cacheProducts();
+    }
+}
+```
+
+
+
+In the Flutter implementation of BiteBack, the multithreading strategy is also implemented using Dart isolates. Isolates are Dart's mechanism for running code concurrently, in separate memory heaps, allowing for parallel execution without shared state. This is particularly useful for performing CPU-intensive operations or expensive computations without blocking the main UI thread.
 
 A practical use of isolates in BiteBack is found in the **mystery box feature**, where the app selects a subset of random products from the full list of available products. Since this list can be large and the shuffling plus slicing operation may be non-trivial in terms of processing time, the logic is offloaded to a background isolate. This ensures the UI remains responsive while the computation is performed in parallel.
 
