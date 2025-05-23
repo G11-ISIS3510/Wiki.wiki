@@ -323,16 +323,21 @@ The micro-optimizations implemented improved the distribution of workload assign
 | **Rationale**          | Ensures that if the internet is lost while viewing a location, the location is maintained by making use of the user's latest data, allowing them to maintain their experience in the application |
 
 ## Local Storage Strategies
+### Flutter
 
 ### Kotlin
 
 ## Multi-threading/concurrency strategies
 
-To do - Per language
+### Flutter
+
+### Kotlin
 
 ## Caching Strategies
 
-To do - Per languge
+### Flutter
+
+### Kotlin
 
 ## Ethics Video 
 
