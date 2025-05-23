@@ -132,42 +132,62 @@ the app.
 
 ## Micro-optimizations Implemented
 
-## Kotlin
+# Kotlin
 
-### Map Performance
+## Map Performance
 
 - Android Studio Profiler
 - Task: **Find CPU Hotspots (Callstack Sample)**
 - Flame Chart, Top Down, Thread View
 
-> `63 threads` ejecutando tareas concurrentes.
+> `63 threads` running concurrent tasks.
 
 ![ThreadsMapaKotlin](https://github.com/user-attachments/assets/ebab7a61-f224-4d88-a2cf-ae9219708905)
 
-**Principales hilos involucrados**
+**Main threads involved**
 
-| Thread              | Actividad                          |
-|---------------------|-------------------------------------|
-| `RenderThread`      | Composición de UI + Renderizado mapa |
-| `OkHttp Dispatch`   | Transferencia de tiles de MapTiler |
-| `pi.maptiler.com`   | Solicitudes activas del mapa       |
-| `FirestoreWorker`   | Carga de datos del negocio         |
-| `DefaultExecutor`   | Posiblemente recomposición o tareas ViewModel |
+| Thread              | Activity                            |
+|---------------------|--------------------------------------|
+| `RenderThread`      | UI composition + Map rendering       |
+| `OkHttp Dispatch`   | Transfer of MapTiler tiles           |
+| `pi.maptiler.com`   | Active map requests                  |
+| `FirestoreWorker`   | Business data loading                |
+| `DefaultExecutor`   | Possibly recomposition or ViewModel tasks |
 
-**Callstack y CPU Usage**
-- El uso de CPU directo por métodos Kotlin es bajo en el perfil actual.
-- El 100% del tiempo se atribuye a `CallStaticVoidMethod` y subprocesos relacionados con la invocación del framework Android.
+**Callstack and CPU Usage**
+- Direct CPU usage by Kotlin methods is low in the current profile.
+- 100% of time is attributed to `CallStaticVoidMethod` and threads related to Android framework invocation.
 
 ![FlameChartMapaKotlin](https://github.com/user-attachments/assets/d7d582bd-1621-447a-9e2d-e39c962713bf)
 
-## Conclusión del estado base
+### Base state conclusion
 
-| Métrica                         | Valor             |
-|----------------------------------|-------------------|
-| Duración del perfilado          | `13.77s`          |
-| Threads en ejecución            | `63`              |
-| Tiempo en renderizado (mapa/UI) | Significativo     |
-| Llamadas de red activas         | Relevantes (tiles y estilos) |
+| Metric                         | Value             |
+|--------------------------------|-------------------|
+| Profiling time                | `13.77s`          |
+| Execution time                | `63`              |
+| Render Time (map/UI)          | Significant       |
+| Active network calls          | Relevant (tiles and styles) |
+
+___
+
+### Micro-optimizations Implemented (Post-Profiler)
+
+> Thread number increased from `63 to 66`
+
+![PostThreadsMapaKotlin](https://github.com/user-attachments/assets/81f692c0-e8c8-4899-b7f6-2331a5130e10)
+
+### Callstack & CPU
+
+- No increase in CPU Self Time.
+- `CallStaticVoidMethod` and `Looper.loop()` times remain constant.
+- Flame Chart shows a more distributed load.
+
+![PostFlameChartMapKotlin](https://github.com/user-attachments/assets/2a1330ee-ff34-40c2-a14b-0e6221196713)
+
+### Summary
+
+The micro-optimizations implemented improved the distribution of workload assigned to the threads by creating three more and assigning them specific tasks.
 
 ---
 
