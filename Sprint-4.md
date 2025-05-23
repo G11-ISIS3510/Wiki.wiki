@@ -173,8 +173,6 @@ the app.
 | Render Time (map/UI)          | Significant       |
 | Active network calls          | Relevant (tiles and styles) |
 
-___
-
 ### Micro-optimizations Implemented (Post-Profiler)
 
 > Thread number increased from `63 to 66`
