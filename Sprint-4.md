@@ -132,7 +132,15 @@ the app.
 
 ## Micro-optimizations Implemented
 
-To do - Per languge
+## Kotlin
+
+### Map Performance
+
+
+
+---
+
+## Flutter
 
 ## Eventual Connectivity Strategies
 
