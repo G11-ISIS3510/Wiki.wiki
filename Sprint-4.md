@@ -225,6 +225,10 @@ viewModel.wasPreviouslyOffline = false;
 
 In the following images you can see the amount of renderings necessary to perform the same interaction on the main screen, as well as the loading time both before and after making the changes.
 
+![BEFORE 2](https://github.com/user-attachments/assets/42ec3d5c-3ea8-4b0b-8b3e-bb86e6fb1b6f)
+
+![BEFORE 3](https://github.com/user-attachments/assets/6dde48c5-8e38-4d7b-b520-aecd1db37d25)
+
 ***
 
 ### Kotlin
