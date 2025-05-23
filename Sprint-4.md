@@ -138,7 +138,7 @@ the app.
 
 ### Kotlin
 
-## Map Performance
+#### Map Performance
 
 - Android Studio Profiler
 - Task: **Find CPU Hotspots (Callstack Sample)**
@@ -193,7 +193,8 @@ ___
 
 The micro-optimizations implemented improved the distribution of workload assigned to the threads by creating three more and assigning them specific tasks.
 
-## Load User Information
+#### Load User Information
+
 
 ## Eventual Connectivity Strategies
 
