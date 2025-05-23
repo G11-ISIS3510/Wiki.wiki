@@ -175,6 +175,8 @@ Also, the following images shows the status of the memory consumed by the applic
 
 ![AFTER](https://github.com/user-attachments/assets/1c4d633b-de9a-4309-ac21-fa4ea06fd364)
 
+As can be seen, there was a reduction (albeit small) in the memory used by the application, while a better user experience in loading times was evidenced. Although the reduction was small, with more data this would be more evident and, therefore, increases the performance of the application.
+
 ***
 
 ### Kotlin
