@@ -134,6 +134,8 @@ the app.
 
 ### Flutter
 
+While exploring micro-optimization opportunities, we identified several potential improvements. One key change was replacing for-each loops with indexed for loops. This modification enhances performance, as indexed loops are generally faster and more memory-efficient. Given the high number of loop iterations in our codebase, this optimization provides a noticeable improvement in both execution time and memory usage. The following image shows the status of the memory consumed by the application before performing the micro-optimizations.
+
 ***
 
 ### Kotlin
