@@ -132,7 +132,11 @@ the app.
 
 ## Micro-optimizations Implemented
 
-# Kotlin
+### Flutter
+
+***
+
+### Kotlin
 
 ## Map Performance
 
@@ -189,9 +193,7 @@ ___
 
 The micro-optimizations implemented improved the distribution of workload assigned to the threads by creating three more and assigning them specific tasks.
 
----
-
-## Flutter
+## Load User Information
 
 ## Eventual Connectivity Strategies
 
