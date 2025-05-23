@@ -125,10 +125,10 @@ the app.
 ### Sprint 4
 
 - **What product categories have the highest click-to-purchase ratio?**  
-  This is a Type 2 question because it identifies mismatches between user interest and actual purchases. By analyzing which product categories are frequently clicked but rarely purchased, businesses can uncover potential issues in pricing, product presentation, or checkout flow. Addressing these gaps can improve conversion rates and enhance user experience. The data comes from the comparison of click events and purchase records within the app.
+> This is a Type 2 question because it identifies mismatches between user interest and actual purchases. By analyzing which product categories are frequently clicked but rarely purchased, businesses can uncover potential issues in pricing, product presentation, or checkout flow. Addressing these gaps can improve conversion rates and enhance user experience. The data comes from the comparison of click events and purchase records within the app.
 
 - **Which pairs of product categories are most frequently purchased together?**  
-  This is a Type 4 question because it provides insights into co-purchasing behavior that can support product bundling, cross-promotion, and inventory planning. By understanding which category combinations appear most often in purchases, businesses can create targeted marketing strategies and recommend relevant product combos. This information is valuable for both internal decision-making and potential monetization via business reports.
+> This is a Type 4 question because it provides insights into co-purchasing behavior that can support product bundling, cross-promotion, and inventory planning. By understanding which category combinations appear most often in purchases, businesses can create targeted marketing strategies and recommend relevant product combos. This information is valuable for both internal decision-making and potential monetization via business reports.
 
 ## Micro-optimizations Implemented
 
