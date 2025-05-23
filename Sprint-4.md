@@ -229,6 +229,12 @@ In the following images you can see the amount of renderings necessary to perfor
 
 ![BEFORE 3](https://github.com/user-attachments/assets/6dde48c5-8e38-4d7b-b520-aecd1db37d25)
 
+![AFTER 2](https://github.com/user-attachments/assets/18a2e37d-9c59-4ad3-9fb7-35e6b801c30c)
+
+![BEFORE 3](https://github.com/user-attachments/assets/398ede9e-9ab0-4bdf-9d96-67533ef203f1)
+
+As can be seen there is a better rendering time for the main view after the micro-optimizations, as well as a considerable reduction in view construction time.
+
 ***
 
 ### Kotlin
