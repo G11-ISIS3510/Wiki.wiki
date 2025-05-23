@@ -12,7 +12,7 @@ This sprint continues to strengthen the mobile application by focusing on perfor
 
 # Sprint 4 - Final Deliverable
 
-## Value Proposition
+## 1. Value Proposition
 
 Biteback connects restaurants and supermarkets with unsold, high-quality food to consumers seeking affordable and sustainable meal options. By offering surplus meals and near-expiration products at reduced prices, the app creates a win-win ecosystem: businesses recover potential losses, consumers save money, and food waste is significantly minimized. Unlike traditional food delivery or discount platforms, Biteback is purpose-built for surplus food and food close to its expiration date, offering specific functionalities that are useful for this type of products and combining classic functionalities of traditional food applications to achieve an excellent user experience.
 
@@ -26,7 +26,7 @@ Our technical optimizations enhance user experience and ensure efficient perform
 
 At its core, Biteback is more than just a platform, it's a movement toward a more conscious, efficient, and sustainable food system. Every design decision, feature, and business practice is guided by our commitment to reducing food waste without compromising user experience or business value. By seamlessly connecting surplus supply with real-time demand, we help communities make the most of their food resources while empowering users to make choices that are both economical and environmentally responsible. Biteback is not only an app, it’s a smarter way to save food, support local businesses, and shape a more sustainable future.
 
-## Implemented Features
+## 2. Implemented Features
 
 ### Sprint 2
 
@@ -64,7 +64,7 @@ At its core, Biteback is more than just a platform, it's a movement toward a mor
 
 3. Product location on map. Displays the location of a product on an interactive map relative to the user’s current position. This feature helps users easily identify how far a product is from them, enabling better decision-making based on proximity and facilitating in-person pickups or faster deliveries.
 
-## Implemented Business Questions
+## 3. Implemented Business Questions
 
 ### Sprint 2
 
@@ -130,7 +130,7 @@ the app.
 - **Which pairs of product categories are most frequently purchased together?**  
 > This is a Type 4 question because it provides insights into co-purchasing behavior that can support product bundling, cross-promotion, and inventory planning. By understanding which category combinations appear most often in purchases, businesses can create targeted marketing strategies and recommend relevant product combos. This information is valuable for both internal decision-making and potential monetization via business reports.
 
-## Micro-optimizations Implemented
+## 4. Micro-optimizations Implemented
 
 ### Flutter
 
@@ -217,7 +217,7 @@ By avoiding repeated access to local storage methods and minimizing unnecessary 
 
 Moreover, in the new profiling session, we observed an increase in active threads from 45 to 64, reflecting enhanced parallel task handling and asynchronous execution. This boost in thread usage allowed background tasks to run more independently without congesting the main UI thread, further improving perceived app responsiveness.
 
-## Eventual Connectivity Strategies
+## 5. Eventual Connectivity Strategies
 
 ### 1. Sign In
 
@@ -346,7 +346,7 @@ Moreover, in the new profiling session, we observed an increase in active thread
 | **Stored Data Type**   | The coordinates corresponding to the markers on the map and the information of the displayed map section. |
 | **Rationale**          | Ensures that if the internet is lost while viewing a location, the location is maintained by making use of the user's latest data, allowing them to maintain their experience in the application |
 
-## Local Storage Strategies
+## 6. Local Storage Strategies
 ### Flutter
 
 ***
@@ -376,7 +376,7 @@ LocalStorage.saveUserPhone(context, userEmail, phone)
 ```
 To implement the local storage strategy in the User Profile feature, the Kotlin app leverages Android’s `SharedPreferences` through a custom utility class called `LocalStorage`. This class acts as a wrapper that simplifies reading and writing key-value pairs for each user based on their email. Upon initializing the `UserProfileViewModel`, the application retrieves the user's name and phone number directly from local storage using `LocalStorage.getUserName()` and `LocalStorage.getUserPhone()`. When the user updates their profile, these values are saved back to disk using `LocalStorage.saveUserName()` and `saveUserPhone()`. This ensures that the profile information is instantly available for offline usage and survives app restarts, even if remote synchronization with Firebase fails or is delayed. This approach enhances user experience and resilience by minimizing dependency on real-time connectivity.
 
-## Multi-threading/concurrency strategies
+## 7. Multi-threading/concurrency strategies
 
 ### Flutter
 
@@ -425,7 +425,7 @@ viewModelScope.launch {
 ```
 By offloading these operations from the main thread, we improved both responsiveness and stability of the profile screen, especially when dealing with slow uploads or remote failures.
 
-## Caching Strategies
+## 8. Caching Strategies
 
 ### Flutter
 
@@ -458,7 +458,7 @@ AsyncImage(
 The above configuration tells Coil to store the image both in memory (for quick access during the session) and on disk (to survive app restarts). When the user reopens the profile view, Coil checks the cache first, drastically improving perceived performance. This approach is aligned with Android best practices for image handling and delivers a more responsive experience without requiring manual cache management logic.
 
 
-## Ethics Video 
+## 9. Ethics Video 
 
 To do
 
