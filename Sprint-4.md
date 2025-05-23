@@ -231,7 +231,7 @@ In the following images you can see the amount of renderings necessary to perfor
 
 ![AFTER 2](https://github.com/user-attachments/assets/18a2e37d-9c59-4ad3-9fb7-35e6b801c30c)
 
-![BEFORE 3](https://github.com/user-attachments/assets/398ede9e-9ab0-4bdf-9d96-67533ef203f1)
+![image](https://github.com/user-attachments/assets/d5c11627-7b4c-43d4-af9b-2958c842b411)
 
 As can be seen there is a better rendering time for the main view after the micro-optimizations, as well as a considerable reduction in view construction time.
 
