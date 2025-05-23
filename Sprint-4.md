@@ -380,6 +380,42 @@ To implement the local storage strategy in the User Profile feature, the Kotlin 
 
 ### Flutter
 
+In the Flutter implementation of BiteBack, the **multithreading strategy** is implemented using **Dart isolates**. Isolates are Dart's mechanism for running code concurrently, in separate memory heaps, allowing for parallel execution without shared state. This is particularly useful for performing CPU-intensive operations or expensive computations without blocking the main UI thread.
+
+A practical use of isolates in BiteBack is found in the **mystery box feature**, where the app selects a subset of random products from the full list of available products. Since this list can be large and the shuffling plus slicing operation may be non-trivial in terms of processing time, the logic is offloaded to a background isolate. This ensures the UI remains responsive while the computation is performed in parallel.
+
+The `MysteryBoxViewModel` class defines a static method `_selectRandomProducts` that delegates the operation to a background isolate using `Isolate.spawn`. The implementation is as follows:
+
+```dart
+static Future<List<Product>> _selectRandomProducts(int count, List<Product> products) async {
+  final receivePort = ReceivePort();
+  await Isolate.spawn(_isolateEntry, [receivePort.sendPort, products, count]);
+  return await receivePort.first;
+}
+```
+
+* `ReceivePort` is used to receive messages from the spawned isolate.
+* `Isolate.spawn` takes a static entry point `_isolateEntry`, and the arguments (including the `SendPort` to send back the result).
+
+The `_isolateEntry` method executes in the background isolate:
+
+```dart
+static void _isolateEntry(List<dynamic> args) {
+  final SendPort sendPort = args[0];
+  final List<Product> products = args[1];
+  final int count = args[2];
+
+  products.shuffle(Random());
+  final selected = products.take(count).toList();
+  Isolate.exit(sendPort, selected);
+}
+```
+
+* It unpacks the arguments, shuffles the list of products, selects the first `count` items, and sends the result back via the `SendPort`.
+
+This isolate-based architecture guarantees that the potentially costly computation of generating a mystery box does not affect the main thread's performance, enhancing user experience during the interaction.
+
+
 ***
 
 ### Kotlin
