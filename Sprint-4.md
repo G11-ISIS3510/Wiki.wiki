@@ -324,7 +324,7 @@ The micro-optimizations implemented improved the distribution of workload assign
 
 ## Local Storage Strategies
 
-To do - Per language
+# Kotlin
 
 ## Multi-threading/concurrency strategies
 
