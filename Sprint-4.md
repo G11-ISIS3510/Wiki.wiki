@@ -326,6 +326,15 @@ The micro-optimizations implemented improved the distribution of workload assign
 ### Flutter
 
 ### Kotlin
+####User Profile Information
+In Sprint 4, the Kotlin implementation of the local storage strategy was extended to support user profile persistence. This feature enables the application to locally store and retrieve critical user details such as name and phone number using SharedPreferences via a helper class named LocalStorage.
+
+####Use Cases:
+- Load user profile data (name and phone number) from local storage upon screen initialization.
+- Save updated profile data locally when the user edits their profile, regardless of remote update success.
+
+###Implementation Details
+
 
 ## Multi-threading/concurrency strategies
 
