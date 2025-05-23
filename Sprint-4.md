@@ -136,7 +136,38 @@ the app.
 
 ### Map Performance
 
+- Android Studio Profiler
+- Task: **Find CPU Hotspots (Callstack Sample)**
+- Flame Chart, Top Down, Thread View
 
+> `63 threads` ejecutando tareas concurrentes.
+
+![ThreadsMapaKotlin](https://github.com/user-attachments/assets/ebab7a61-f224-4d88-a2cf-ae9219708905)
+
+**Principales hilos involucrados**
+
+| Thread              | Actividad                          |
+|---------------------|-------------------------------------|
+| `RenderThread`      | Composición de UI + Renderizado mapa |
+| `OkHttp Dispatch`   | Transferencia de tiles de MapTiler |
+| `pi.maptiler.com`   | Solicitudes activas del mapa       |
+| `FirestoreWorker`   | Carga de datos del negocio         |
+| `DefaultExecutor`   | Posiblemente recomposición o tareas ViewModel |
+
+**Callstack y CPU Usage**
+- El uso de CPU directo por métodos Kotlin es bajo en el perfil actual.
+- El 100% del tiempo se atribuye a `CallStaticVoidMethod` y subprocesos relacionados con la invocación del framework Android.
+
+![FlameChartMapaKotlin](https://github.com/user-attachments/assets/d7d582bd-1621-447a-9e2d-e39c962713bf)
+
+## Conclusión del estado base
+
+| Métrica                         | Valor             |
+|----------------------------------|-------------------|
+| Duración del perfilado          | `13.77s`          |
+| Threads en ejecución            | `63`              |
+| Tiempo en renderizado (mapa/UI) | Significativo     |
+| Llamadas de red activas         | Relevantes (tiles y estilos) |
 
 ---
 
