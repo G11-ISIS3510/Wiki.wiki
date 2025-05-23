@@ -177,6 +177,28 @@ Also, the following images shows the status of the memory consumed by the applic
 
 As can be seen, there was a reduction (albeit small) in the memory used by the application, while a better user experience in loading times was evidenced. Although the reduction was small, with more data this would be more evident and, therefore, increases the performance of the application.
 
+The next aspect that was optimized was the rendering of the views, for this, several types of changes were made that improved the performance considerably. first, the way in which the viewmodels were injected as providers was changed, as can be seen in the following code fragment.
+
+```dart
+Widget _buildHeader() {
+    return Consumer<HomeViewModel>(
+        builder: (context, homeViewModel, _) {
+        return Consumer<AuthViewModel>(
+            builder: (context, authViewModel, _) {
+            return Padding(
+```
+
+```dart
+Widget _buildHeader() {
+    return Consumer2<HomeViewModel, AuthViewModel>(
+        builder: (context, homeViewModel, authViewModel, child) {
+        return Padding(
+
+```
+
+Similarly, several unchanging widgets were defined as constant widgets and microtask was implemented to handle asynchronous calls, thus ensuring that components are rendered only when they are ready and that unchanging components are not rendered again, as evidenced in the following code snippets.
+
+
 ***
 
 ### Kotlin
