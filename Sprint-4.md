@@ -376,6 +376,44 @@ By avoiding repeated access to local storage methods and minimizing unnecessary 
 
 Moreover, in the new profiling session, we observed an increase in active threads from 45 to 64, reflecting enhanced parallel task handling and asynchronous execution. This boost in thread usage allowed background tasks to run more independently without congesting the main UI thread, further improving perceived app responsiveness.
 
+#### Home Performance
+### **Use Case:**
+
+The `LazyRow` is utilized in the home screen to display a horizontally scrollable list of filtered products. The goal is to efficiently show products with smooth scrolling and minimal memory usage, while also offering quick navigation to product details upon user interaction.
+
+### **Implementation Details:**
+
+```kotlin
+LazyRow(
+    modifier = Modifier.fillMaxWidth(),
+    contentPadding = PaddingValues(horizontal = 16.dp),
+    horizontalArrangement = Arrangement.spacedBy(12.dp)
+) {
+    items(filteredProducts) { product ->
+        FoodCard(
+            image = product.image,
+            title = product.name,
+            discount = product.discount,
+            location = product.businessName,
+            price = product.price,
+            expanded = false,
+            onAddClick = {
+                searchViewModel.onProductClicked(product)
+                val productId = product.id
+                navController.navigate("productDetail/$productId")
+            }
+        )
+    }
+}
+```
+LazyRow is used to create a horizontally scrollable list that only loads items currently visible on the screen. This is a significant micro-optimization, as it prevents the app from loading all items at once, which could negatively impact performance, especially when dealing with large datasets. For example.by lazily loading the items, memory consumption is reduced, and the user interface remains smooth and responsive, even when the list of products grows.
+
+### Optimization Applied
+The primary reason for choosing LazyRow is its ability to load only the items visible to the user at any given time. This is an essential micro-optimization for the home screen, where many products may be shown in a horizontal scrollable list. Moreover. This approach minimizes the memory footprint and ensures that the app remains responsive, even with large datasets of products, which is particularly important for mobile performance.
+
+### Summary
+Using LazyRow in the home screen is an effective micro-optimization that improves performance, reduces memory usage, and ensures a smooth user experience when displaying a large list of products. This approach maximizes the app's efficiency while maintaining a high-quality interface that users will find responsive and pleasant to interact with.
+
 ## 5. Eventual Connectivity Strategies
 
 ### 1. Sign In
