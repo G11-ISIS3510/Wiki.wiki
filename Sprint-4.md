@@ -448,9 +448,82 @@ Moreover, in the new profiling session, we observed an increase in active thread
 | **Rationale**          | Ensures that if the internet is lost while viewing a location, the location is maintained by making use of the user's latest data, allowing them to maintain their experience in the application |
 
 ## 6. Local Storage Strategies
+
+The following is the general strategy for managing the storage of information relevant to the operation of the application. It should be noted that both information that is stored in external services and information that makes use of the device's local storage are mentioned.
+
+![image](https://github.com/user-attachments/assets/02c520ad-35e8-4d09-a418-a0d2e7588fd8)
+
 ### Flutter
 
-***
+In the Flutter implementation of BiteBack the local storage strategy is implemented using the shared preferences API. SharedPreferences is a simple key-value storage for saving small amounts of data locally on the user's device. It's commonly used for storing user preferences, settings, and other small pieces of persistent data that should be retained across app sessions.
+
+The main application of this strategy is in the search feature for saving the recent searches for products of the user. To do so, the home_viewmodel class define a couple of functions that manage this local storing mechanism. The first one this saveLastSearchResults() that after loading and parsing the SharedPreferences for the app from disk, saves a list of strings, represented a list of each id from the last searched products by the user to persistent storage in the background. We can appreciate the implementation as following.
+
+```dart
+Future<void> _saveLastSearchResults() async {
+    SharedPreferences prefs = await SharedPreferences.getInstance();
+    List<String> idList = _recentSearchResults.map((product) {
+        return product.id.toString();
+    }).toList();
+    await prefs.setStringList('lastSearchResults', idList);
+}
+```
+
+The second function is the related to loading the last search results from the persistent storage. This instruction retrieves a list of ids belonging to the last searched products and then use the ids to get the associated products by applying a filter on the list that has all the products listed in the application. We can appreciate the implementation as following.
+
+```dart
+Future<void> _loadLastSearchResults() async {
+    SharedPreferences prefs = await SharedPreferences.getInstance();
+    List<String>? idList = prefs.getStringList('lastSearchResults');
+
+    if (idList != null) {
+        _recentSearchResults = idList.map((id) {
+            try {
+                return _allProducts.firstWhere((r) => r.id == id);
+            } 
+            catch (_) {
+                return null; 
+            }
+        }).whereType<Product>().toList();
+    } 
+    else {
+        _recentSearchResults = [];
+    }
+    notifyListeners();
+}
+```
+
+### User Profile Information
+
+On the other hand, the user profile view (accessible via the bottom navigation menu) uses a local relational database to persist user data such as display name, phone number, and earned points. This allows the app to support full offline functionality for viewing and editing profile information.
+
+The local storage mechanism is implemented using the [Sqflite](https://pub.dev/packages/sqflite) package, which provides an SQLite-based database for structured storage. The profile information is saved under a table named `user_profile`, uniquely identified by the user’s UID. When the app is offline, this information is queried directly from the local database and populated in the UI. If the user updates their profile, the changes are immediately written to the local DB and later synchronized remotely when connectivity is restored.
+
+This approach ensures fast access, offline availability, and structured persistence of critical user information. It also supports efficient updating of records using `ConflictAlgorithm.replace`.
+
+> **Where it's stored:**  
+> `Local:` SQLite database via Sqflite
+
+#### Sample code excerpt (`core/local_user_db.dart`)
+```dart
+static Future<void> saveUserProfile(UserProfile profile) async {
+  final db = await getDb();
+  await db.insert('user_profile', profile.toMap(),
+      conflictAlgorithm: ConflictAlgorithm.replace);
+}
+
+static Future<UserProfile?> getUserProfile(String uid) async {
+  final db = await getDb();
+  final result =
+      await db.query('user_profile', where: 'uid = ?', whereArgs: [uid]);
+  if (result.isNotEmpty) {
+    return UserProfile.fromMap(result.first);
+  }
+  return null;
+}
+```
+This local persistence mechanism plays a key role in providing a seamless and responsive experience when viewing or updating user details.
+
 
 ### Kotlin
 
