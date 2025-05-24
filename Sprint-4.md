@@ -608,6 +608,55 @@ LocalStorage.saveUserPhone(context, userEmail, phone)
 ```
 To implement the local storage strategy in the User Profile feature, the Kotlin app leverages Android’s `SharedPreferences` through a custom utility class called `LocalStorage`. This class acts as a wrapper that simplifies reading and writing key-value pairs for each user based on their email. Upon initializing the `UserProfileViewModel`, the application retrieves the user's name and phone number directly from local storage using `LocalStorage.getUserName()` and `LocalStorage.getUserPhone()`. When the user updates their profile, these values are saved back to disk using `LocalStorage.saveUserName()` and `saveUserPhone()`. This ensures that the profile information is instantly available for offline usage and survives app restarts, even if remote synchronization with Firebase fails or is delayed. This approach enhances user experience and resilience by minimizing dependency on real-time connectivity.
 
+## Local Storage Strategy for MysteryBox Cart in Kotlin
+
+In Sprint 5, the Kotlin implementation was extended to support **persistent storage for MysteryBox products** in the cart using Android’s `DataStore`. Additionally, a lightweight **Least Recently Used (LRU) cache** strategy was introduced to retain quick access to the five most recently added MysteryBox items.
+
+This implementation allows the application to persist and retrieve custom `MysteryCart` objects from local storage using serialization via Kotlinx Serialization and Gson, ensuring seamless user experience even when offline.
+
+---
+
+### Use Cases:
+
+- Add a new `MysteryCart` object to the cart and persist the full list locally.
+- Retrieve all `MysteryCart` items stored in the cart.
+- Maintain a short LRU cache of the 5 most recently added mystery boxes.
+
+---
+
+### Add a new MysteryBox to the persistent cart
+
+```kotlin
+suspend fun addMysteryBoxToCart(context: Context, mysteryBox: MysteryCart) {
+    context.dataStore.edit { prefs ->
+        val currentList = prefs[MYSTERY_CART_KEY]?.let {
+            Json.decodeFromString<List<MysteryCart>>(it)
+        } ?: emptyList()
+
+        val updatedList = listOf(mysteryBox) + currentList
+        prefs[MYSTERY_CART_KEY] = Json.encodeToString(updatedList)
+    }
+}
+```
+This function allows the app to insert a new mystery box product into the persistent cart, serialized as a JSON string. It first loads the existing cart content (if any), adds the new item to the beginning of the list (newest first), and then encodes the updated list back into storage.
+```kotlin
+suspend fun saveRecentMysteryBox(context: Context, box: MysteryCart) {
+    val gson = Gson()
+    val prefs = context.dataStore.data.first()
+    val currentListJson = prefs[PreferencesKeys.RECENT_MYSTERY_BOXES] ?: "[]"
+    val currentList = gson.fromJson(currentListJson, object : TypeToken<List<MysteryCart>>() {}.type) as List<MysteryCart>
+
+    // Mantener solo los últimos 5
+    val updatedList = listOf(box) + currentList.take(4)
+    val updatedJson = gson.toJson(updatedList)
+
+    context.dataStore.edit { prefs ->
+        prefs[PreferencesKeys.RECENT_MYSTERY_BOXES] = updatedJson
+    }
+}
+```
+This function maintains a short LRU-style cache of the 5 most recent mystery boxes. It loads the previous list, adds the new box to the beginning, trims it to the latest five entries, and persists the result. This design enables features such as "Recently Viewed Boxes" or contextual suggestions based on recent activity.
+
 ## 7. Multi-threading/concurrency strategies
 
 ### Flutter
@@ -757,6 +806,9 @@ viewModelScope.launch {
 }
 ```
 By offloading these operations from the main thread, we improved both responsiveness and stability of the profile screen, especially when dealing with slow uploads or remote failures.
+
+
+
 
 ## 8. Caching Strategies
 
