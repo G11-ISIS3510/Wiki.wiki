@@ -276,6 +276,64 @@ As can be seen there is a better rendering time for the main view after the micr
 
 ### Micro-optimizations Implemented (Post-Profiler)
 
+The implemented micro-optimizations implemented consist of the use of multithreading with dispatcher as seen in the following snippet:
+
+```kotlin
+CoroutineScope(Dispatchers.IO).launch {
+    cacheMapTiles(context, businessLat, businessLng)
+}
+```
+
+Also, the use of caché to save previously-loaded map regions and local storage to download the tiles to give format to the map just as seen in the following snippets:
+
+```kotlin
+ val metadata = byteArrayOf()
+
+    offlineManager.createOfflineRegion(definition, metadata,
+        object : OfflineManager.CreateOfflineRegionCallback {
+            override fun onCreate(region: OfflineRegion) {
+                region.setDownloadState(OfflineRegion.STATE_ACTIVE)
+            }
+```
+```kotlin
+CoroutineScope(Dispatchers.IO).launch {
+    cacheMapTiles(context, businessLat, businessLng)
+}
+...
+private fun cacheMapTiles(context: Context, lat: Double, lng: Double) {
+    val offlineManager = OfflineManager.getInstance(context)
+
+    val bounds = LatLngBounds.Builder()
+        .include(LatLng(lat + 0.01, lng + 0.01))
+        .include(LatLng(lat - 0.01, lng - 0.01))
+        .build()
+
+    val definition = OfflineTilePyramidRegionDefinition(
+        "https://api.maptiler.com/maps/streets/style.json?key=oVWS2FelneSuNcAhLzee",
+        bounds,
+        10.0,
+        16.0,
+        context.resources.displayMetrics.density
+    )
+
+    val metadata = byteArrayOf()
+
+    offlineManager.createOfflineRegion(definition, metadata,
+        object : OfflineManager.CreateOfflineRegionCallback {
+            override fun onCreate(region: OfflineRegion) {
+                region.setDownloadState(OfflineRegion.STATE_ACTIVE)
+            }
+
+            override fun onError(error: String) {
+                Log.e("MapLibre", "Error creando región offline: $error")
+            }
+        }
+    )
+}
+```
+
+### This is the impact these optimizations had in the app performance:
+
 > Thread number increased from `63 to 66`
 
 ![PostThreadsMapaKotlin](https://github.com/user-attachments/assets/81f692c0-e8c8-4899-b7f6-2331a5130e10)
