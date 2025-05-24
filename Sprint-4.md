@@ -807,9 +807,38 @@ viewModelScope.launch {
 ```
 By offloading these operations from the main thread, we improved both responsiveness and stability of the profile screen, especially when dealing with slow uploads or remote failures.
 
+## **Concurrent Operations for MysteryBox in Kotlin**
 
+### **Use Cases:**
 
+- **Fetching recent mystery boxes from the cart**: Load and display the most recent mystery boxes added to the cart by the user.
+- **Adding new mystery box to the cart**: Add a new mystery box item to the cart and update the recent list.
+- **Fetching updated list of mystery boxes**: Retrieve the updated list of mystery boxes from the cart, reflecting all recent changes.
 
+### **Implementation Details**
+
+#### **Recent mystery boxes from the cart**
+
+The function `loadRecentMysteryBoxes()` is responsible for fetching the most recent mystery boxes stored in the cart repository. By using coroutines and `viewModelScope.launch`, this operation is offloaded to a background thread, preventing it from blocking the UI and ensuring the app remains responsive.
+
+```kotlin
+fun loadRecentMysteryBoxes() {
+    viewModelScope.launch {
+        val boxes = cartRepository.loadRecentMysteryBoxes()
+        _mysteryBoxes.value = boxes
+    }
+}
+```
+this coroutine launches an asynchronous operation to load the recent mystery boxes using cartRepository.loadRecentMysteryBoxes()
+
+```kotlin
+viewModelScope.launch {
+    DataStoreManager.addMysteryBoxToCart(context, item)
+    addRecentBox(context, item)
+    fetchMysteryBoxes()
+}
+```
+DataStoreManager.addMysteryBoxToCart(context, item): Adds the new mystery box to the cart. Also, addRecentBox(context, item): Updates the list of recently added mystery boxes. Finally, fetchMysteryBoxes(): Retrieves the updated list of mystery boxes from the cart to reflect the changes.
 ## 8. Caching Strategies
 
 ### Flutter
@@ -943,6 +972,34 @@ AsyncImage(
 )
 ```
 The above configuration tells Coil to store the image both in memory (for quick access during the session) and on disk (to survive app restarts). When the user reopens the profile view, Coil checks the cache first, drastically improving perceived performance. This approach is aligned with Android best practices for image handling and delivers a more responsive experience without requiring manual cache management logic.
+
+## 🗄️ **Using Cache in CartRepository with LruCache**
+
+The `CartRepository` class implements a **cache** system using the `LruCache` class to store and manage `MysteryCart` instances, which are the recent items in the shopping cart. This allows for quick access to recently loaded products without needing to repeatedly access the persistent data source.
+
+### **Implementation Details**
+
+```kotlin
+class CartRepository(private val context: Context) {
+
+    private val recentCache = LruCache<String, MysteryCart>(5)
+
+    suspend fun loadRecentMysteryBoxes(): List<MysteryCart> {
+        val stored = DataStoreManager.getRecentMysteryBoxes(context)
+        stored.forEach { recentCache.put(it.id, it) }
+        return recentCache.snapshot().values.toList()
+    }
+
+    fun addToRecent(mysteryBox: MysteryCart) {
+        recentCache.put(mysteryBox.id, mysteryBox)
+    }
+
+    fun getCachedRecent(): List<MysteryCart> {
+        return recentCache.snapshot().values.toList()
+    }
+}
+```
+Using LruCache allows quick access to the most recent products without the need to query the persistent storage or perform expensive operations over the network. Also, by limiting the number of stored items to 5, the cache ensures that only the most relevant products are kept in memory. If the 5 items limit is reached, the oldest ones are automatically removed. Moreover, the CartRepository class combines data persistence with in-memory caching, where data is first retrieved from DataStoreManager (or any other persistent source) and then stored in the cache for quick access in future requests. In general, the implementation of LruCache in CartRepository provides an efficient mechanism for storing recent shopping cart products in memory, optimizing data access, and improving the overall performance of the application. This approach reduces the need to frequently access persistent storage, resulting in a faster and more efficient user experience.
 
 
 ## 9. Ethics Video 
